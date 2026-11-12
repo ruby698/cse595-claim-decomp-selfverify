@@ -1,0 +1,19 @@
+# Core (analysis + data handling; runs on a laptop)
+numpy
+pandas
+scipy
+statsmodels
+tqdm
+
+# Models (GPU node)
+torch
+transformers
+accelerate
+huggingface_hub
+
+# VeriScore pipeline: claim extraction, Serper retrieval, verification.
+# After installing: python -m spacy download en_core_web_sm
+# The fine-tuned open-source extractor/verifier additionally need Unsloth;
+# follow https://github.com/unslothai/unsloth for the install matching your CUDA.
+veriscore
+spacy
