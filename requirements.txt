@@ -5,6 +5,10 @@ scipy
 statsmodels
 tqdm
 
+# Local generation and self-verification on Apple Silicon (src/generate.py).
+# Pinned to the version that produced results/responses/.
+mlx-lm==0.32.2; sys_platform == "darwin"
+
 # Models (GPU node)
 torch
 transformers

@@ -35,6 +35,8 @@ Each member also needs:
 
 ```
 scripts/prepare_fava.py   download FAVA, parse tags into spans, list unique prompts
+src/generate.py           responses to the 150 FAVA prompts from one generator (MLX, Apple Silicon)
+results/responses/        the generated responses, one JSONL file per generator (committed)
 data/                     git-ignored; rebuilt by scripts
 requirements.txt
 .env.example
@@ -43,7 +45,6 @@ requirements.txt
 Planned, added as the work lands:
 
 ```
-src/generate.py           responses to the 150 FAVA prompts from both generators
 src/extract.py            claim extraction (VeriScore extractor, generator-as-extractor)
 src/align.py              map claims to error spans: kept / dropped / corrected
 src/verify.py             self and cross verification, with and without evidence
@@ -51,6 +52,38 @@ src/stats.py              paired comparisons, bootstrap and permutation tests
 annotation/               guidelines and our human labels (committed)
 results/                  claims, verdicts, tables, figures
 ```
+
+## Generated responses
+
+`results/responses/qwen3-8b.jsonl` and `results/responses/llama-3.1-8b-instruct.jsonl` hold one response per FAVA prompt (150 each), generated on Nov 13 with `src/generate.py`. Nobody needs to regenerate them; to reproduce on an Apple Silicon Mac with about 20 GB of free memory:
+
+```bash
+pip install mlx-lm==0.32.2
+python src/generate.py --generator qwen3-8b                 # about 100 minutes
+python src/generate.py --generator llama-3.1-8b-instruct    # about 55 minutes
+```
+
+Settings, all saved in every output line together with the rendered prompt, seed, and model revision:
+
+- **Prompts go in verbatim**, with no system prompt and no length or format instruction, so the responses are comparable to FAVA's originals.
+- **Weights:** full-precision bf16 MLX conversions, `mlx-community/Qwen3-8B-bf16` and `mlx-community/Meta-Llama-3.1-8B-Instruct-bf16` (neither is gated). Self-verification must load these same weights.
+- **Sampling:** each developer's recommended values. Llama 3.1: temperature 0.6, top-p 0.9. Qwen3 with thinking mode off: temperature 0.7, top-p 0.8, top-k 20.
+- **Length cap:** 2,048 tokens. `finish_reason` is `length` when a response hit the cap.
+
+What came out:
+
+| | Median words | 10th-90th percentile | Hit the cap | Markdown |
+|---|---|---|---|---|
+| Qwen3-8B | 478 | 122-756 | 1 | headings in 121, lists in 135, tables in 29 |
+| Llama-3.1-8B | 280 | 24-494 | 3 | headings in 4, lists in 93, no tables |
+| FAVA Llama-2-Chat (157) | 304 | 111-471 | | plain text |
+| FAVA ChatGPT (128) | 168 | 56-288 | | plain text |
+
+Three things to handle before annotation and claim extraction:
+
+- **Four responses hit the cap.** Two are Llama repetition loops (`d0930380bb`, `ddea542082`); the other two are both models' answers to "List all of the Fields Medal awardee..." (`6e78d534a8`). Leave these three prompts out of the annotation sample.
+- **Llama declines or answers in one line on 20 prompts** (under 50 words; 8 of them are "I cannot verify..." with no content). Qwen declined none. 127 prompts have a complete response of at least 50 words from both models; draw the annotation sample from those.
+- **The responses contain Markdown.** Strip it to plain text before sentence splitting and span annotation, and keep the raw response.
 
 ## What the FAVA file actually contains
 
@@ -72,10 +105,11 @@ Roles follow the proposal: **A** data, generation, extraction, decomposition ana
 - [ ] All: request Llama-3.1 access, confirm Great Lakes GPU access, get a Serper key
 - [x] A: FAVA download and span parsing (`scripts/prepare_fava.py`)
 - [ ] A: decide how to merge multiple annotations per response and how to treat misaligned spans
-- [ ] A: generate responses to the 150 prompts with both models (300 total, about 200 words each, fixed decoding settings saved with the output, Qwen3 thinking mode off)
+- [x] A: generate responses to the 150 prompts with both models (300 total, prompts verbatim, decoding settings saved with the output, Qwen3 thinking mode off; see "Generated responses")
+- [ ] A: plain-text version of the generated responses with Markdown removed
 - [ ] A: smoke-test the VeriScore open-source extractor on 20 FAVA responses
 - [ ] B: verifier prompt and output parser; run on the same 20 responses and check that the 8B verifiers flag a reasonable share of known errors
-- [ ] C: annotation guidelines in FAVA tag format; draw the annotation sample (35 random prompts, both models' responses, 70 responses)
+- [ ] C: annotation guidelines in FAVA tag format; draw the annotation sample (35 random prompts out of the 127 usable ones, both models' responses, 70 responses; these average about 800 words per prompt pair, twice the original estimate, so settle the sample size after a calibration round)
 
 ### Phase 1: annotate and build (Nov 16-22)
 
