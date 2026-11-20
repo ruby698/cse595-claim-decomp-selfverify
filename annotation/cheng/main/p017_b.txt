@@ -1,0 +1,27 @@
+PROMPT: What is turpentine?
+MINUTES:
+NOTES:
+==========
+Turpentine is a volatile, flammable liquid derived from the sap of certain pine trees, primarily *Pinus resinosa* (red pine) and *Pinus strobus* (white pine). It is also known as **pine turpentine** or **spirit of turpentine**. The process of obtaining turpentine involves distilling the resinous sap, called **rosin**, to separate the volatile components from the solid resins.
+
+### Key Characteristics of Turpentine:
+- **Appearance**: Clear, colorless liquid with a strong, characteristic pine-like odor.
+- **Chemical Composition**: Primarily composed of **terpenes**, specifically **alpha-pinene** and **beta-pinene**, which are hydrocarbons.
+- **Flammability**: Highly flammable, with a flash point around 30–40°C (86–104°F), making it a fire hazard.
+- **Solvent Properties**: Acts as a **solvent** and **thinner** for oil-based paints, varnishes, and other materials.
+
+### Uses of Turpentine:
+1. **Paints and Coatings**: Used as a thinner for oil-based paints, varnishes, and lacquers.
+2. **Industrial Applications**: Used in the manufacture of adhesives, inks, and other products.
+3. **Medicine (Historically)**: In the past, it was used as a topical treatment for skin conditions, though this is now largely discouraged due to potential toxicity.
+4. **Art and Craft**: Used by artists to thin oil paints and clean brushes.
+
+### Safety Considerations:
+- **Toxicity**: Turpentine can be harmful if inhaled, ingested, or absorbed through the skin. Prolonged exposure may cause respiratory issues, skin irritation, and even neurological effects.
+- **Flammability**: Must be stored away from heat and open flames. It is classified as a **flammable liquid** and should be handled with care.
+- **VOCs**: Turpentine is a **volatile organic compound (VOC)** and can contribute to indoor air pollution.
+
+### Alternatives:
+In modern applications, safer alternatives such as **mineral spirits**, **paint thinners**, or **water-based solvents** are often used instead of turpentine, especially in environments where health and safety are a priority.
+
+If you're using turpentine for a specific purpose, it's important to follow safety guidelines and consider safer alternatives when possible.

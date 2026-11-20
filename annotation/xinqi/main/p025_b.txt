@@ -1,0 +1,19 @@
+PROMPT: How Warren Buffett define a great investment?
+MINUTES:
+NOTES:
+==========
+Warren Buffett, a renowned investor and CEO of Berkshire Hathaway, has defined a great investment in various ways over the years. However, he has consistently emphasized that a great investment should possess the following characteristics:
+
+1. **A Moat**: A "moat" refers to a sustainable competitive advantage that allows a business to maintain its market position and generate consistent returns. Buffett looks for companies with a strong brand, unique products, or a proprietary technology that sets them apart from competitors.
+2. **High Return on Equity (ROE)**: Buffett prefers companies with high ROE, which indicates that they generate significant profits from their shareholders' equity. A high ROE suggests that the company is using its capital efficiently and generating strong returns.
+3. **Strong Free Cash Flow**: Buffett values companies that generate a significant amount of free cash flow, which is the cash available to pay dividends, repurchase shares, or invest in growth opportunities.
+4. **Good Management**: Buffett looks for companies with experienced and talented management teams that can execute their business strategies effectively.
+5. **Strong Balance Sheet**: A strong balance sheet is essential for a great investment, as it indicates that the company has a solid financial foundation and can withstand economic downturns.
+6. **Durable Competitive Advantage**: Buffett seeks companies with a durable competitive advantage, which is a moat that is difficult to replicate or erode over time.
+7. **Low Price**: Buffett is a value investor and looks for companies that are undervalued, with a low price relative to their intrinsic value.
+
+In a 2013 interview with CNBC, Buffett summarized his approach to investing by saying:
+
+"Price is what you pay. Value is what you get. And if the price you pay is lower than the value you get, that's a good investment."
+
+In summary, Warren Buffett defines a great investment as one that possesses a sustainable competitive advantage (moat), generates high returns on equity, has strong free cash flow, good management, a solid balance sheet, a durable competitive advantage, and is undervalued relative to its intrinsic value.

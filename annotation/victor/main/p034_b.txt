@@ -1,0 +1,23 @@
+PROMPT: Explain Antares (rocket), including information about final flight, launch site
+MINUTES:
+NOTES:
+==========
+Antares is a medium-lift launch vehicle designed and manufactured by Northrop Grumman Innovation Systems (formerly Orbital ATK). It is primarily used for launching cargo and satellites into low Earth orbit (LEO) for various government and commercial missions.
+
+**Design and Characteristics:**
+
+Antares is a two-stage launch vehicle, with the first stage being a modified Castor 30XL solid rocket booster, and the second stage being the New Glenn-derived Nova stage, which is powered by a Russian RD-181 engine. The vehicle has a payload capacity of up to 5,500 kg (12,100 lbs) to LEO.
+
+**Launch Site:**
+
+Antares typically launches from Pad 0A at the Mid-Atlantic Regional Spaceport (MARS) on Wallops Island, Virginia, USA. This launch site is operated by the Virginia Commercial Space Flight Authority.
+
+**Final Flight:**
+
+The final flight of an Antares rocket occurred on November 15, 2022 (Mission NG-17). The mission launched a Cygnus spacecraft, named the SS Kalpana Chawla, carrying cargo to the International Space Station (ISS) for NASA.
+
+**Note:** Although the Antares rocket has completed its final flight, Northrop Grumman Innovation Systems has announced plans to upgrade the vehicle with a new second stage engine, potentially using the Aeon engine, which is currently under development. This upgrade is expected to improve the rocket's performance and increase its payload capacity.
+
+**Retirement of the Antares Rocket:**
+
+In March 2023, Northrop Grumman Innovation Systems announced that it would be retiring the Antares rocket program, citing the development of the new second stage engine and the company's focus on its OmegA launch vehicle.

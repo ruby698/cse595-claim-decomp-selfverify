@@ -1,0 +1,77 @@
+PROMPT: List all of the national parks in Hokkaido.
+MINUTES:
+NOTES:
+==========
+Hokkaido, the northernmost island of Japan, is home to several national parks that showcase its diverse natural landscapes, including mountains, forests, lakes, and wetlands. Here is a list of the national parks in Hokkaido:
+
+### 1. **Daisetsuzan National Park (大雪山国立公園)**
+- **Location:** Central Hokkaido
+- **Features:** 
+  - Contains Mount Daisetsuzan (the highest peak in Hokkaido, 2,290 meters)
+  - Includes the Daisetsuzan Volcanic Group
+  - Known for its alpine landscapes, forests, and the Daisetsuzan Lake
+- **Established:** 1934 (Japan's first national park)
+
+### 2. **Shikotsu-Tondoko National Park (択捉・とんどの国立公園)**
+- **Location:** Eastern Hokkaido
+- **Features:** 
+  - Includes Shikotsu Lake (the largest lake in Hokkaido)
+  - Tondoko Lake (a large crater lake)
+  - Volcanic landscapes and highland areas
+- **Established:** 1934
+
+### 3. **Shiretoko National Park (知床国立公園)**
+- **Location:** Eastern Hokkaido
+- **Features:** 
+  - Known for its pristine wilderness, including dense forests, rivers, and coastal areas
+  - Home to the endangered brown bears and sea otters
+  - Includes Shiretoko Peninsula
+- **Established:** 1964
+
+### 4. **Kushiro National Park (釧路国立公園)**
+- **Location:** Eastern Hokkaido
+- **Features:** 
+  - Includes Kushiro Marsh (a vast wetland area)
+  - Home to the Kushiro Sand Dunes and Kushiro Forest
+  - Rich in wildlife, including rare birds and the Japanese crane
+- **Established:** 1934
+
+### 5. **Hakone National Park (箱根国立公園)**
+- **Location:** Southern Hokkaido (near the border with Honshu)
+- **Features:** 
+  - Includes Hakone Mountains and the Hakone region
+  - Known for hot springs, volcanic activity, and scenic views
+  - Part of the Fuji-Hakone-Izu National Park, which spans three prefectures
+- **Established:** 1934
+
+### 6. **Nemuro National Park (根室国立公園)**
+- **Location:** Eastern Hokkaido
+- **Features:** 
+  - Includes the Nemuro Peninsula and the surrounding coastal areas
+  - Known for its marine biodiversity and scenic coastlines
+  - Part of the larger Shiretoko and Kushiro National Parks in terms of geography
+- **Established:** 1964
+
+### 7. **Otaru National Park (小樽国立公園)**
+- **Location:** Southern Hokkaido
+- **Features:** 
+  - A smaller, more recent national park
+  - Focuses on the area around Otaru, including the Otaru River and surrounding areas
+  - Includes some of the oldest buildings in Hokkaido
+- **Established:** 2004
+
+---
+
+### Summary Table:
+
+| National Park Name         | Location              | Established | Features |
+|---------------------------|-----------------------|-------------|----------|
+| Daisetsuzan National Park | Central Hokkaido      | 1934        | Volcanic, alpine, forests |
+| Shikotsu-Tondoko National Park | Eastern Hokkaido | 1934        | Lakes, volcanic, highlands |
+| Shiretoko National Park   | Eastern Hokkaido      | 1964        | Wilderness, wildlife, coastal |
+| Kushiro National Park     | Eastern Hokkaido      | 1934        | Wetlands, sand dunes, forests |
+| Hakone National Park      | Southern Hokkaido     | 1934        | Hot springs, volcanic, scenic |
+| Nemuro National Park      | Eastern Hokkaido      | 1964        | Coastal, marine, biodiversity |
+| Otaru National Park       | Southern Hokkaido     | 2004        | Historic, river, cultural |
+
+These national parks offer a wide range of outdoor activities, including hiking, wildlife observation, and cultural exploration, making Hokkaido a prime destination for nature lovers.

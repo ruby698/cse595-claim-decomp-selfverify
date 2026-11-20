@@ -1,0 +1,62 @@
+PROMPT: What is a Markov chain and how would you use one?
+MINUTES:
+NOTES:
+==========
+**What is a Markov Chain?**
+
+A Markov chain is a mathematical system that undergoes transitions from one state to another, where the probability of transitioning from one state to another is dependent solely on the current state. It is a random process that is memoryless, meaning that the future state of the system is dependent only on the current state and not on any of its past states.
+
+**Key Characteristics of a Markov Chain:**
+
+1.  **Random Process**: A Markov chain is a random process, meaning that the transitions between states are random and unpredictable.
+2.  **Memoryless**: The future state of the system is dependent only on the current state and not on any of its past states.
+3.  **Transition Probabilities**: The probability of transitioning from one state to another is dependent solely on the current state.
+
+**Example of a Markov Chain:**
+
+Consider a weather forecasting system that can be in one of three states: sunny, cloudy, or rainy. The system can transition from one state to another based on the current weather conditions. The transition probabilities are as follows:
+
+*   Sunny → Cloudy: 0.3
+*   Sunny → Rainy: 0.2
+*   Cloudy → Sunny: 0.4
+*   Cloudy → Rainy: 0.5
+*   Rainy → Sunny: 0.6
+*   Rainy → Cloudy: 0.3
+
+**How to Use a Markov Chain:**
+
+1.  **Define the States**: Identify the possible states of the system and define them clearly.
+2.  **Determine the Transition Probabilities**: Calculate the probability of transitioning from one state to another based on the current state.
+3.  **Apply the Markov Chain**: Use the Markov chain to predict the future state of the system based on the current state and the transition probabilities.
+
+**Example Code in Python:**
+
+```python
+import numpy as np
+
+class MarkovChain:
+    def __init__(self, transition_probabilities):
+        self.transition_probabilities = transition_probabilities
+
+    def predict_next_state(self, current_state):
+        next_state = np.random.choice(list(self.transition_probabilities[current_state].keys()),
+                                      p=self.transition_probabilities[current_state].values())
+        return next_state
+
+# Define the transition probabilities
+transition_probabilities = {
+    'sunny': {'cloudy': 0.3, 'rainy': 0.2},
+    'cloudy': {'sunny': 0.4, 'rainy': 0.5},
+    'rainy': {'sunny': 0.6, 'cloudy': 0.3}
+}
+
+# Create a Markov chain object
+markov_chain = MarkovChain(transition_probabilities)
+
+# Predict the next state
+current_state = 'sunny'
+next_state = markov_chain.predict_next_state(current_state)
+print(f'The next state is: {next_state}')
+```
+
+In this example, we define a Markov chain with three states: sunny, cloudy, and rainy. We then create a Markov chain object and use it to predict the next state based on the current state and the transition probabilities.

@@ -1,0 +1,5 @@
+PROMPT: Briefly summarize the history of Expedia Group in a few sentences.
+MINUTES:
+NOTES:
+==========
+Expedia Group is a travel technology company that has undergone significant changes over the years. The company was founded in 1996 by Michael Dell and Microsoft as a joint venture called Expedia. In 1999, Microsoft acquired a majority stake in Expedia, and the company went public in 1999. Expedia continued to expand through various acquisitions, including Travelocity, Orbitz, and Egencia. In 2019, Expedia Group spun off its core travel booking business, and Expedia Group Inc. was rebranded as Expedia Group, Inc. The company continues to operate several travel brands, including Expedia, Expedia Partner Solutions, Travelocity, Orbitz, and others.

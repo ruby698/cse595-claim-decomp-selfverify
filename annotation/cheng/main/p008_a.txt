@@ -1,0 +1,19 @@
+PROMPT: List all of the national parks in Hokkaido.
+MINUTES:
+NOTES:
+==========
+Hokkaido has several national parks that are worth visiting. Here are some of the national parks in Hokkaido:
+
+1. Akan National Park: This park is located in eastern Hokkaido and features lakes, mountains, and various wildlife.
+
+2. Daisetsuzan National Park: Located in central Hokkaido, it is the largest national park in Japan and is known for its rugged mountain landscapes.
+
+3. Kushiro Shitsugen National Park: This park is located in eastern Hokkaido and features a vast marshland and various plant and animal species.
+
+4. Rishiri-Rebun-Sarobetsu National Park: This park is located in northern Hokkaido and features scenic coastlines, mountains, and various wildlife.
+
+5. Shikotsu-Toya National Park: This park is located in central Hokkaido and features a caldera lake, volcanic landscapes, and various hot springs.
+
+6. Shiretoko National Park: Located in eastern Hokkaido, it is known for its rugged coastline, scenic hiking trails, and various wildlife, including brown bears and sea eagles.
+
+These national parks offer a range of outdoor activities and stunning natural scenery.

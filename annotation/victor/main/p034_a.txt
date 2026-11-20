@@ -1,0 +1,59 @@
+PROMPT: Explain Antares (rocket), including information about final flight, launch site
+MINUTES:
+NOTES:
+==========
+**Antares Rocket Overview**
+
+**Overview:**
+The **Antares rocket** is a two-stage launch vehicle developed by **Northrop Grumman** (formerly Orbital ATK) for the U.S. space agency **NASA** and commercial satellite launches. It was primarily used to transport cargo to the **International Space Station (ISS)** as part of the **Commercial Resupply Services (CRS) program**. Antares was also used for other satellite missions, including the **Cygnus spacecraft**.
+
+**Key Features:**
+- **Propulsion:** Antares uses **RD-181** engines (Russian design, licensed for use in the U.S.) on the first stage and **Castor 5** solid rocket motors on the second stage.
+- **Payload Capacity:** It can carry up to **6.5 metric tons** to Low Earth Orbit (LEO).
+- **Launch Vehicles:** The rocket was available in two versions: **Antares 110** (with a single RD-181 engine) and **Antares 130** (with two RD-181 engines).
+
+---
+
+**Final Flight of Antares**
+
+**Last Launch:**
+The **final flight of the Antares rocket** took place on **December 5, 2023**, from **NASA’s Wallops Flight Facility** in **Virginia**. This mission, designated **NG-21**, carried the **Cygnus spacecraft** to the **International Space Station (ISS)**.
+
+**Mission Details:**
+- **Payload:** The Cygnus spacecraft delivered **5,000 pounds (2,268 kg)** of cargo, including **science experiments**, **spacewalk equipment**, and **supplies for the crew**.
+- **Purpose:** The mission supported ongoing research and operations aboard the ISS, including experiments in **microgravity**, **biotechnology**, and **materials science**.
+- **Outcome:** The Cygnus spacecraft successfully docked with the ISS, marking the **last mission** for the Antares rocket. The spacecraft remained at the station for several months before being deorbited and burned up in the atmosphere.
+
+---
+
+**Launch Site: NASA’s Wallops Flight Facility**
+
+**Location:**
+- **Wallops Flight Facility** is located on **Virginia’s Eastern Shore**, approximately **150 miles (240 km)** east of **Washington, D.C.**.
+- It is one of the **oldest operational launch sites** in the United States, established in **1945**.
+
+**Facilities:**
+- The facility includes a **launch pad** (Launch Pad 0A) specifically used for Antares and Cygnus missions.
+- It also supports a variety of **scientific research**, **unmanned aerial vehicles (UAVs)**, and **space-related experiments**.
+
+**Significance:**
+- Wallops Flight Facility plays a critical role in **NASA’s human and robotic space exploration missions**.
+- It is the only **coastal launch site** in the U.S., allowing for **launches over the Atlantic Ocean**, which is ideal for **low Earth orbit missions**.
+
+---
+
+**Legacy and Transition:**
+
+With the final flight of Antares, Northrop Grumman has transitioned to using the **NG-22** mission, which will use the **newly developed** **NG-22** spacecraft, now part of the **Northrop Grumman Cygnus** family, launched on **United Launch Alliance (ULA)** rockets, specifically the **Atlas V**.
+
+This marks the end of the Antares rocket’s operational history, but its legacy remains in the **successful resupply missions** to the ISS and the **advancements in commercial spaceflight**.
+
+---
+
+**Summary:**
+- **Final Flight:** December 5, 2023 (NG-21 mission).
+- **Launch Site:** NASA’s Wallops Flight Facility, Virginia.
+- **Purpose:** Resupply of the International Space Station.
+- **Legacy:** A key player in NASA’s Commercial Resupply Services program, now replaced by newer technologies.
+
+Let me know if you'd like more details about specific missions or the technical specifications of the Antares rocket!

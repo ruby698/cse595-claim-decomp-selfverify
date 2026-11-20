@@ -17,9 +17,12 @@ venv/
 *.egg-info/
 .ipynb_checkpoints/
 
-# Cluster logs
+# Run logs
 slurm-*.out
 logs/
+
+# Course handouts, the proposal, personal notes
+private/
 
 # OS / editor
 .DS_Store
