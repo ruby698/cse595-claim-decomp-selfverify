@@ -1,4 +1,5 @@
 # Core (analysis + data handling; runs on a laptop)
+markdown-it-py  # src/plain_text.py
 numpy
 pandas
 scipy
@@ -17,7 +18,7 @@ huggingface_hub
 
 # VeriScore pipeline: claim extraction, Serper retrieval, verification.
 # After installing: python -m spacy download en_core_web_sm
-# The fine-tuned open-source extractor/verifier additionally need Unsloth;
-# follow https://github.com/unslothai/unsloth for the install matching your CUDA.
+# The fine-tuned extractor and verifier need an NVIDIA GPU. The environment that
+# produced results/claims/veriscore/ is pinned in results/claims/veriscore/runtime-lock.txt.
 veriscore
 spacy
