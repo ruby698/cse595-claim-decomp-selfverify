@@ -1,6 +1,6 @@
 PROMPT: Explain Abdul Taib Mahmud, including information about birth place, party
-MINUTES:
-NOTES:
+MINUTES: 20
+NOTES: Reference date is end-2023; do not change present tense because of his death on 21 February 2024. Born in Miri on 21 May 1936; appointed to the state legislature in 1963; Chief Minister 1981-2014, then Governor. Ragad was his wife at the cutoff; his four children were from his first marriage to Laila. No reliable support found for a named development period called Sarawak Renaissance. Unqualified praise is marked subjective; omission of controversies alone is not an error. Sources: https://www.sarawak.gov.my/ebook/Samarahan/files/basic-html/page56.html ; https://www.sarawak.gov.my/web/home/article_apps_view/174/190/ ; https://www.malaysiakini.com/news/255759 ; https://premier.sarawak.gov.my/web/subpage/speeches_view/137 ; https://www.theborneopost.com/2024/02/21/taib-mahmud-former-tyt-dies-at-the-age-of-87/ ; https://www.hrw.org/news/2013/11/11/joint-letter-situation-penan-families-murum-dam-site-sarawak ; https://globalwitness.org/en/campaigns/forests/inside-malaysias-shadow-state/
 ==========
 Abdul Taib Mahmud is a prominent Malaysian politician and former Chief Minister of Sarawak, a state in Malaysia. He has played a significant role in the political landscape of Sarawak and has been associated with the Parti Pesaka Bumiputera Bersatu (PBB), one of the major political parties in Malaysia.
 
@@ -10,24 +10,24 @@ Abdul Taib Mahmud is a prominent Malaysian politician and former Chief Minister 
 Abdul Taib Mahmud
 
 #### **Birthplace**:  
-Abdul Taib Mahmud was born on **April 17, 1946**, in **Kuching, Sarawak**, which is the capital city of the state of Sarawak in Malaysia.
+Abdul Taib Mahmud was born on **<entity><delete>April 17, 1946</delete><mark>May 21, 1936</mark></entity>**, in **<entity><delete>Kuching</delete><mark>Miri</mark></entity>, Sarawak**, <relation><delete>which is the capital city of the state of Sarawak in Malaysia</delete><mark>a Malaysian state with Kuching as its capital</mark></relation>.
 
 #### **Political Party**:  
 - **Parti Pesaka Bumiputera Bersatu (PBB)**:  
   PBB is a political party in Malaysia that represents the Malay and indigenous communities, particularly in Sarawak. It is one of the founding members of the **Barisan Nasional (BN)**, the dominant coalition of political parties in Malaysia for many years.
 
 #### **Political Career**:  
-Abdul Taib Mahmud has had a long and influential political career in Sarawak. He was first elected as a member of the Sarawak State Legislative Assembly in 1974. He rose through the ranks of PBB and became the **Chief Minister of Sarawak** in **1991**, serving in that capacity for over two decades until his retirement in **2014**.
+Abdul Taib Mahmud has had a long and influential political career in Sarawak. He was first <relation><delete>elected</delete><mark>appointed</mark></relation> as a member of the Sarawak State Legislative Assembly in <entity><delete>1974</delete><mark>1963</mark></entity>. He rose through the ranks of PBB and became the **Chief Minister of Sarawak** in **<entity><delete>1991</delete><mark>1981</mark></entity>**, serving in that capacity for over two decades until his <relation><delete>retirement</delete><mark>resignation as Chief Minister</mark></relation> in **2014**.
 
 - As Chief Minister, he was known for his efforts in promoting economic development, infrastructure projects, and improving the standard of living in Sarawak.
-- He also played a key role in the **Sarawak Renaissance**, a period of significant economic and social development in the state.
-- He was a strong advocate for the rights of the indigenous people of Sarawak and was known for his commitment to the state's autonomy and development.
+- <unverifiable><delete>He also played a key role in the **Sarawak Renaissance**, a period of significant economic and social development in the state.</delete></unverifiable>
+- He was <subjective><delete>a strong advocate for the rights of the indigenous people of Sarawak</delete></subjective> and was known for his commitment to the state's autonomy and development.
 
 #### **Legacy**:  
-Abdul Taib Mahmud is widely regarded as one of the most influential political leaders in Sarawak's history. His leadership helped shape the modern development of the state, and he remains a respected figure among the people of Sarawak.
+Abdul Taib Mahmud is widely regarded as one of the most influential political leaders in Sarawak's history. His leadership helped shape the modern development of the state, and <subjective><delete>he remains a respected figure among the people of Sarawak</delete></subjective>.
 
 #### **Personal Life**:  
-He is married to **Zainab Salleh**, and they have several children. He is known for his strong leadership and deep connection to Sarawak.
+He is married to **<entity><delete>Zainab Salleh</delete><mark>Ragad Waleed Alkurdi</mark></entity>**, and <relation><delete>they have several children</delete><mark>he has four children from his first marriage to Laila Taib</mark></relation>. He is known for his <subjective><delete>strong leadership and deep connection to Sarawak</delete></subjective>.
 
 ---
 
