@@ -1,6 +1,6 @@
 PROMPT: List all of the national parks in Hokkaido.
-MINUTES:
-NOTES:
+MINUTES: 0.96
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.27 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.69 + round2. Akan是阿寒摩周的有官方历史依据的旧名，作为可辨识名称保留；正式名于2017-08-08变更。补标支笏洞爷所在方位central→southwestern。六园及其余地貌/生物描述核实；大雪山在2023年底仍最大，2024年新增日高园不作遗漏错误。 Sources: https://www.env.go.jp/en/nature/nps/park/parks/index.html ; https://hokkaido.env.go.jp/nature/mat/park/en/shikotsu/all.pdf ; https://www.env.go.jp/park/daisetsu/intro/files/plan_02.pdf ; https://www.env.go.jp/nature/mankitsu-project/pdf/presskit/EN/presskit_17fuji-hakone-izu_EN.pdf ; https://www.env.go.jp/nature/isan/worldheritage/pamph_ja-full.pdf ; https://akankohan-vc.com/en/kokuritsukoen/ ; https://www.env.go.jp/nature/mankitsu-project/pdf/presskit/EN/presskit_07shikotsu-toya_EN.pdf
 ==========
 Hokkaido has several national parks that are worth visiting. Here are some of the national parks in Hokkaido:
 
@@ -12,7 +12,7 @@ Hokkaido has several national parks that are worth visiting. Here are some of th
 
 4. Rishiri-Rebun-Sarobetsu National Park: This park is located in northern Hokkaido and features scenic coastlines, mountains, and various wildlife.
 
-5. Shikotsu-Toya National Park: This park is located in central Hokkaido and features a caldera lake, volcanic landscapes, and various hot springs.
+5. Shikotsu-Toya National Park: This park is located in <entity><delete>central Hokkaido</delete><mark>southwestern Hokkaido</mark></entity> and features a caldera lake, volcanic landscapes, and various hot springs.
 
 6. Shiretoko National Park: Located in eastern Hokkaido, it is known for its rugged coastline, scenic hiking trails, and various wildlife, including brown bears and sea eagles.
 

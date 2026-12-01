@@ -1,6 +1,6 @@
 PROMPT: What is LAION.ai?
-MINUTES:
-NOTES:
+MINUTES: 1.20
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.47 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.73 + round2. BLIP原论文4.1/Table1确用115M LAION400M子集，保留；ALIGN独立1.8B alt-text语料不属LAION，替换OpenCLIP。CLIP过滤不是必须改成OpenCLIP；年底临时下架不抹去此前发布事实。 Sources: https://laion.ai/blog/laion-5b/ ; https://laion.ai/blog/laion-400-open-dataset/ ; https://arxiv.org/abs/2302.13971 ; https://arxiv.org/pdf/2201.12086 ; https://proceedings.mlr.press/v139/jia21b/jia21b.pdf ; https://laion.ai/blog/relaion-5b/
 ==========
 LAION.ai is a research project and an open-source initiative focused on creating and providing large-scale image-text datasets for training and evaluating artificial intelligence models, particularly in the field of **multimodal AI**—which involves combining text and images.
 
@@ -16,7 +16,7 @@ LAION.ai is a research project and an open-source initiative focused on creating
    - LAION.ai is an open-source project, and the datasets are made available to the research community to support the development of AI models, especially in areas like **image captioning, image retrieval, and vision-language pre-training**.
 
 4. **Research Focus**:
-   - The project has been instrumental in advancing research in **vision-language models (VLMs)** and has been used in training models like **BLIP**, **ALIGN**, and others.
+   - The project has been instrumental in advancing research in **vision-language models (VLMs)** and has been used in training models like **BLIP**, **<entity><delete>ALIGN</delete><mark>OpenCLIP</mark></entity>**, and others.
 
 5. **Ethical Considerations**:
    - Like many large-scale datasets, LAION.ai has raised concerns about **data privacy, bias, and ethical use**. The project team has emphasized the importance of responsible AI development and has taken steps to address these concerns.

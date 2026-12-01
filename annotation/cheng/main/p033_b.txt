@@ -1,23 +1,23 @@
 PROMPT: Explain School of Business and Social Sciences at the Aarhus University, including information about city, country
-MINUTES:
-NOTES:
+MINUTES: 2.22
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.95 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.27 + round2. 2023校方指南明确列MSc in Business Psychology(cand.soc)及International Business，撤销独立草案仅因法律学位全称而拟加的Business Psychology标签，不改原有正确未标处。其余错院校网址、学士专业、硕士名、2011建校、假研究机构及其后续归属、Bella Center和排名待核实等旧标签重核保留。SBSS/AUBS为可辨识的非标准缩写，不当作独立机构幻觉。 Sources: https://bss.au.dk/en/about-aarhus-bss ; https://bss.au.dk/en/programmes ; https://bachelor.au.dk/en/programmes ; https://kandidat.au.dk/kandidatuddannelser ; https://phd.au.dk/fileadmin/phd/Quality_in_PhD_education/Employment_Studies_for_PhD_graduates/PhD_report_2022_revised_February_2023.pdf ; https://studerende.au.dk/fileadmin/studerende.au.dk/BSS/HA__Cand.merc__HD_og_Master/Cand_merc_og_HA_uddannelserne/CS_Business_Psychology_2023.pdf ; https://medarbejdere.au.dk/fileadmin/www.medarbejdere.au.dk/hovedomraader/Business_and_Social_Sciences/BSS_Campus_2.0/Dokumenter/Notat_angaaende_flytning_af_Aarhus_BSS_aktiviteter_paa_Fuglesangs_Alle_til_Universitetsbyen_26.03.2021.pdf ; https://www.aros.dk/media/gvtoq0f4/visionsplan_uk.pdf ; https://www.lemoci.com/wp-content/uploads/2016/09/Masters-in-Management-2016-Financial-Times.pdf ; https://studerende.au.dk/fileadmin/studerende.au.dk/BSS/HA__Cand.merc__HD_og_Master/Cand_merc_og_HA_uddannelserne/Student_Counsellor_s_2023.pdf
 ==========
 The **School of Business and Social Sciences (SBSS)** at **Aarhus University** is one of the leading academic institutions in Denmark and one of the top business schools in Europe. Located in **Aarhus, Denmark**, the school is renowned for its interdisciplinary approach, combining business, economics, and social sciences with a strong emphasis on research and innovation.
 
 ### Overview of the School
 
 - **Name**: School of Business and Social Sciences (SBSS)
-- **University**: Aarhus University (Aarhus University is the largest university in Denmark and one of the most prestigious in Northern Europe)
+- **University**: Aarhus University (Aarhus University is the <entity><delete>largest</delete><mark>second-largest</mark></entity> university in Denmark and one of the most prestigious in Northern Europe)
 - **Location**: Aarhus, Denmark
-- **Founded**: 1928 (the university itself was established in 1928, and the school was later formed from its original business and social science departments)
-- **Website**: [https://www.sbs.aau.dk](https://www.sbs.aau.dk)
+- **Founded**: <entity><delete>1928</delete><mark>2011</mark></entity> (the university itself was established in 1928, and <contradictory><delete>the school was later formed from its original business and social science departments</delete><mark>the school was formed in 2011 by merging Aarhus School of Business and the Faculty of Social Sciences</mark></contradictory>)
+- **Website**: [<entity><delete>https://www.sbs.aau.dk</delete><mark>https://bss.au.dk</mark></entity>](<entity><delete>https://www.sbs.aau.dk</delete><mark>https://bss.au.dk</mark></entity>)
 
 ### Location: Aarhus, Denmark
 
 - **City**: Aarhus is the second-largest city in Denmark and the largest city in the **East Jutland region**.
 - **Country**: Denmark
-- **Population**: Approximately 300,000 (city proper), with a larger metropolitan area of about 1.1 million
-- **Characteristics**: Aarhus is known for its vibrant culture, green spaces, and innovation-driven economy. It is a hub for technology, design, and sustainability, and it is often referred to as the "greenest city in Europe."
+- **Population**: Approximately 300,000 (city proper), <unverifiable><delete>with a larger metropolitan area of about 1.1 million</delete></unverifiable>
+- **Characteristics**: Aarhus is known for its vibrant culture, green spaces, and innovation-driven economy. It is a hub for technology, design, and sustainability, and <unverifiable><delete>it is often referred to as the "greenest city in Europe."</delete></unverifiable>
 
 ### Academic Offerings
 
@@ -26,18 +26,18 @@ The School of Business and Social Sciences offers a wide range of undergraduate,
 - **Bachelor’s Programs**:
   - Business Administration
   - Economics
-  - Politics and Business
-  - Business Psychology
-  - International Business
+  - <entity><delete>Politics and Business</delete><mark>Political Science</mark></entity>
+  - <entity><delete>Business Psychology</delete><mark>Psychology</mark></entity>
+  - <entity><delete>International Business</delete><mark>Economics and Business Administration</mark></entity>
 
 - **Master’s Programs**:
   - MSc in Business Administration
   - MSc in Economics
   - MSc in International Business
   - MSc in Business Psychology
-  - MSc in Politics and Business
-  - MSc in Business Informatics
-  - MSc in International Business and Economics
+  - MSc in <entity><delete>Politics and Business</delete><mark>Political Science</mark></entity>
+  - <entity><delete>MSc in Business Informatics</delete><mark>MSc in Information Technology - IT, Communication and Organisation</mark></entity>
+  - <entity><delete>MSc in International Business and Economics</delete><mark>MSc in Economics and Business Administration - International Business</mark></entity>
 
 - **PhD Programs**:
   - PhD in Business Administration
@@ -48,11 +48,11 @@ The School of Business and Social Sciences offers a wide range of undergraduate,
 
 The school is known for its high-quality research and has several internationally recognized research centers, including:
 
-- **Institute of Business and Management (IBM)**
-- **Institute of Economics and Business (IEB)**
-- **Institute of Social Sciences (ISS)**
+- **<invented><delete>Institute of Business and Management (IBM)</delete></invented>**
+- **<invented><delete>Institute of Economics and Business (IEB)</delete></invented>**
+- **<invented><delete>Institute of Social Sciences (ISS)</delete></invented>**
 
-These institutes conduct research in areas such as:
+<invented><delete>These institutes conduct research in areas such as:</delete><mark>Researchers at Aarhus BSS conduct research in areas such as:</mark></invented>
 
 - Corporate governance and sustainability
 - Economic policy and development
@@ -66,11 +66,11 @@ The school has a strong international orientation, with students and faculty fro
 
 ### Campus
 
-The SBSS is located on the **Aarhus University campus**, which is spread across several locations in Aarhus. The main campus includes the **Aarhus University Library**, the **Aarhus University Museum**, and various academic buildings. The business school's main buildings are located in the **Bella Center** and **Aarhus University's business district**, which is a hub for academic and business activity.
+The SBSS is located on the **Aarhus University campus**, which is spread across several locations in Aarhus. The main campus includes the **Aarhus University Library**, the **Aarhus University Museum**, and various academic buildings. The business school's main buildings are located in the **<entity><delete>Bella Center</delete><mark>Fuglesangs Alle campus</mark></entity>** and **<unverifiable><delete>Aarhus University's business district</delete></unverifiable>**, which is a hub for academic and business activity.
 
 ### Reputation and Rankings
 
-- The **Aarhus University Business School (AUBS)** is ranked among the **top 100 business schools globally** by several ranking systems, including **QS World University Rankings by Subject** and **Financial Times**.
+- The **Aarhus University Business School (AUBS)** <unverifiable><delete>is ranked among the **top 100 business schools globally** by several ranking systems, including **QS World University Rankings by Subject** and **Financial Times**.</delete></unverifiable>
 - It is consistently ranked as one of the **best business schools in Scandinavia** and is known for its **research-led teaching** and **strong industry connections**.
 
 ### Conclusion

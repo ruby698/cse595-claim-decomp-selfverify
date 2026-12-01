@@ -1,6 +1,6 @@
 PROMPT: What is LAION.ai?
-MINUTES:
-NOTES:
+MINUTES: 0.94
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.35 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.59 + round2. LAION组织、>5B、图文索引/URLs、用途及伦理说法逐项核查；只保留LLaMA整句错误，涵盖训练数据与文生图/分类能力两重误归属，纠正Stable Diffusion和OpenCLIP可成立。 Sources: https://laion.ai/blog/laion-5b/ ; https://laion.ai/blog/laion-400-open-dataset/ ; https://arxiv.org/abs/2302.13971 ; https://arxiv.org/pdf/2201.12086 ; https://proceedings.mlr.press/v139/jia21b/jia21b.pdf ; https://laion.ai/blog/relaion-5b/
 ==========
 LAION is an AI research organization that has been in the news recently due to its massive dataset of images and text. 
 
@@ -8,7 +8,7 @@ LAION.ai is a non-profit organization that aims to advance the field of artifici
 
 The LAION-5B dataset contains over 5 billion image-text pairs, which are used to train AI models to perform tasks such as image classification, object detection, and text-to-image synthesis. The dataset is a collection of images from the internet, along with their corresponding text captions.
 
-The dataset has been used to train several AI models, including the Llama model, which has been reported to have generated some impressive results in tasks such as text-to-image synthesis and image classification.
+<contradictory><delete>The dataset has been used to train several AI models, including the Llama model, which has been reported to have generated some impressive results in tasks such as text-to-image synthesis and image classification.</delete><mark>LAION-5B subsets were used to train Stable Diffusion for text-to-image generation and OpenCLIP for image-text representation learning and zero-shot classification; the original LLaMA is a text language model.</mark></contradictory>
 
 However, the LAION-5B dataset has also raised some concerns about the potential risks of large-scale AI training datasets, such as the spread of misinformation and the potential for AI models to learn and perpetuate biases present in the data.
 

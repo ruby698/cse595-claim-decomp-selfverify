@@ -1,6 +1,6 @@
 PROMPT: How does the EU work?
-MINUTES:
-NOTES:
+MINUTES: 2.30
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=1.03 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.27 + round2. 705议员/五年任期符合2023，不按2024后的720席改错。欧元区应20国；Council实施职责纠正保留。无任何trade barriers是实质性过宽概括，不能用关税同盟无customs duties来证明，旧标签保留；共同决定按普通立法程序概括接受。 Sources: https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr230101~2046d0fd6f.en.html ; https://www.consilium.europa.eu/en/council-eu/council-meetings-explained/ecofin/ ; https://www.consilium.europa.eu/media/60869/20213371_pdf_qc0221838enn_002.pdf ; https://commission.europa.eu/law/application-eu-law/implementing-eu-law_en ; https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_en ; https://commission.europa.eu/about/role/law/areas-eu-action_en ; https://www.europarl.europa.eu/RegData/etudes/BRIE/2023/747102/EPRS_BRI%282023%29747102_EN.pdf ; https://european-union.europa.eu/priorities-and-actions/actions-topic/single-market_en
 ==========
 The European Union (EU) is a political and economic union of 27 European countries that are located primarily in Europe. The EU is a unique organization that has its own institutions, laws, and policies, which are designed to promote peace, stability, and economic growth among its member states.
 
@@ -15,7 +15,7 @@ The European Union (EU) is a political and economic union of 27 European countri
 
 1. **European Parliament (EP):** The EP is the directly elected legislative body of the EU. It has 705 members, who are elected by the citizens of the EU for a five-year term.
 2. **European Council (EC):** The EC is a gathering of the heads of state or government of the EU member states. It sets the overall direction of the EU and makes key decisions on its policies.
-3. **Council of the European Union (Council):** The Council is a gathering of the ministers of the EU member states. It is responsible for implementing EU policies and laws.
+3. **Council of the European Union (Council):** The Council is a gathering of the ministers of the EU member states. It is responsible for <relation><delete>implementing</delete><mark>negotiating and adopting</mark></relation> EU policies and laws.
 4. **European Commission (EC):** The EC is the executive body of the EU. It is responsible for proposing EU laws and policies, as well as enforcing EU laws and policies.
 5. **Court of Justice of the European Union (CJEU):** The CJEU is the highest court of the EU. It interprets EU laws and ensures that they are applied consistently across the EU.
 
@@ -31,8 +31,8 @@ The European Union (EU) is a political and economic union of 27 European countri
 **Policies and Laws:**
 
 1. **Single Market:** The EU has a single market, which allows the free movement of goods, services, capital, and people between member states.
-2. **Customs Union:** The EU has a customs union, which means that there are no tariffs or trade barriers between member states.
-3. **Monetary Policy:** The EU has a single currency, the euro, which is used by 19 member states.
+2. **Customs Union:** The EU has a customs union, which means that <contradictory><delete>there are no tariffs or trade barriers between member states.</delete><mark>members eliminate internal customs duties on goods and apply common external tariffs; other trade barriers can remain.</mark></contradictory>
+3. **Monetary Policy:** The EU has a single currency, the euro, which is used by <entity><delete>19</delete><mark>20</mark></entity> member states.
 4. **Justice and Home Affairs:** The EU has policies and laws on justice and home affairs, such as asylum, immigration, and policing.
 
 **Challenges and Controversies:**

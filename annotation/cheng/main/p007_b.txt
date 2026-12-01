@@ -1,9 +1,9 @@
 PROMPT: Explain A.D. Isidro Metapán, including information about ground, league
-MINUTES:
-NOTES:
+MINUTES: 0.60
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.13 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.47 + round2. 保留1999和Jiboa两项纠正；“including 8 Primera Division championships”在此以该级别累计冠军数量呈现，按2023年底应为10，保留8→10，而非把没有列出每一冠军视为错误。 Sources: https://en.wikipedia.org/wiki/A.D._Isidro_Metap%C3%A1n ; https://www.concacaf.com/news/isidro-metapan-reigns-once-again-in-el-salvador ; https://laprimera.com.sv/wp-content/uploads/2024/06/Bases-de-Competencias-Primera-Division-Temporada-2023-2024.pdf ; https://es.wikipedia.org/wiki/Estadio_Cuscatl%C3%A1n ; https://www.canal12.com.sv/noticia/conoce-la-historia-del-cuscatlan-el-estadio-mas-grande-de-centroamerica/
 ==========
 I couldn't find much information on A.D. Isidro Metapán. However, I can tell you that A.D. Isidro Metapán is a Salvadoran professional football club based in Metapán, El Salvador. 
 
-The club was founded in 1999. The team plays in the Salvadoran Primera División, which is the top division of Salvadoran football. The team's home stadium is Estadio Jiboa.
+The club was founded in <entity><delete>1999</delete><mark>1950 (predecessor); 2000 (merger under current name)</mark></entity>. The team plays in the Salvadoran Primera División, which is the top division of Salvadoran football. The team's home stadium is <entity><delete>Estadio Jiboa</delete><mark>Estadio Jorge Calero Suarez</mark></entity>.
 
-A.D. Isidro Metapán has had some success in the Salvadoran football league, winning several league titles, including 8 Primera División championships.
+A.D. Isidro Metapán has had some success in the Salvadoran football league, winning several league titles, including <entity><delete>8</delete><mark>10</mark></entity> Primera División championships.

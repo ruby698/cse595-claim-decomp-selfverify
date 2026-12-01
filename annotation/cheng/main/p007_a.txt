@@ -1,6 +1,6 @@
 PROMPT: Explain A.D. Isidro Metapán, including information about ground, league
-MINUTES:
-NOTES:
+MINUTES: 2.78
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.98 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.8 + round2. 容量35,000保留：2023年El País及AFP有该口径；44,836是另一口径，不能据此判错。popular属宽泛声誉介绍；cup victories可指杯赛单场胜利，不能等同杯赛夺冠。把Pineda的旧纠正Jose Pena改成出自Metapan梯队的Milton Molina。其余俱乐部、球场、联赛、未来赛季及重复错误逐项保留。 Sources: https://en.wikipedia.org/wiki/A.D._Isidro_Metap%C3%A1n ; https://www.concacaf.com/news/isidro-metapan-reigns-once-again-in-el-salvador ; https://laprimera.com.sv/wp-content/uploads/2024/06/Bases-de-Competencias-Primera-Division-Temporada-2023-2024.pdf ; https://es.wikipedia.org/wiki/Estadio_Cuscatl%C3%A1n ; https://www.canal12.com.sv/noticia/conoce-la-historia-del-cuscatlan-el-estadio-mas-grande-de-centroamerica/ ; https://elpais.com/deportes/2023-05-21/al-menos-12-muertos-y-mas-de-100-heridos-en-una-estampida-en-un-estadio-en-el-salvador.html ; https://online-d11.thedailystar.net/sports/football/news/el-salvador-mourns-12-killed-football-stadium-stampede-3326456 ; https://www.lagalaxy.com/news/three-points-la-galaxy-fall-4-0-isidro-metapan-set-ccl-quarterfinal-date-club ; https://www.concacaf.com/news/isidro-metapan-signs-el-salvador-int-l-pena ; https://www.mlssoccer.com/players/milton-molina/ ; https://www.elsalvador.com/h-deportes/h-futbol/isidro-metapan-mensaje-milton-molina-clausura-2024-lmf/1123321/2024/
 ==========
 **A.D. Isidro Metapán** is a professional football (soccer) club based in **Metapán, El Salvador**, and is one of the most successful and popular teams in the country. The club has a rich history, strong fan base, and has been a dominant force in El Salvadoran football for many years.
 
@@ -8,37 +8,37 @@ NOTES:
 
 ## **Club Overview**
 
-- **Founded**: 1927
-- **Stadium**: **Estadio Cuscatlán** (also known as "El Cuscatlán")
+- **Founded**: <entity><delete>1927</delete><mark>1950 (predecessor Isidro Menendez); 2000 (merger as Isidro Metapan)</mark></entity>
+- **Stadium**: **<entity><delete>Estadio Cuscatlán</delete><mark>Estadio Jorge Calero Suarez</mark></entity>** <contradictory><delete>(also known as "El Cuscatlán")</delete><mark>The club home ground is Jorge Calero Suarez, not El Cuscatlan.</mark></contradictory>
 - **Home City**: Metapán, El Salvador
-- **Nickname**: "Los Diablos Rojos" (The Red Devils)
-- **Colors**: Red and white
+- **Nickname**: <entity><delete>"Los Diablos Rojos" (The Red Devils)</delete><mark>"Los Caleros" (The Lime Burners)</mark></entity>
+- **Colors**: <entity><delete>Red</delete><mark>Blue</mark></entity> and white
 
 ---
 
-## **Ground: Estadio Cuscatlán**
+## **Ground: <entity><delete>Estadio Cuscatlán</delete><mark>Estadio Jorge Calero Suarez</mark></entity>**
 
 **Estadio Cuscatlán** is one of the most iconic and historic stadiums in Central America. It is located in **San Salvador**, the capital of El Salvador, and has a seating capacity of approximately **35,000**.
 
 - **Location**: San Salvador, El Salvador
-- **Construction**: 1948
-- **Renovations**: The stadium has undergone several renovations over the years, including a major one in 2009 to improve safety and infrastructure.
-- **Significance**: It is the home of several top El Salvadoran clubs, including **FAS**, **Alianza FC**, and **CD FAS**, and is considered one of the most important venues in the country for football matches.
+- **Construction**: <entity><delete>1948</delete><mark>1971-1975 (opened 1976)</mark></entity>
+- **Renovations**: The stadium has undergone several renovations over the years, <unverifiable><delete>including a major one in 2009 to improve safety and infrastructure</delete></unverifiable>.
+- **Significance**: It is the home of several top El Salvadoran clubs, including **<entity><delete>FAS</delete><mark>Atletico Marte</mark></entity>**, **Alianza FC**, <relation><delete>and **CD FAS**</delete><mark>and formerly San Salvador FC</mark></relation>, and is considered one of the most important venues in the country for football matches.
 
-Although **Isidro Metapán** is based in Metapán, they have used **Estadio Cuscatlán** as their home ground for many years, especially for important matches and national team games.
+<contradictory><delete>Although **Isidro Metapán** is based in Metapán, they have used **Estadio Cuscatlán** as their home ground for many years, especially for important matches and national team games.</delete><mark>Isidro Metapan normally plays at Jorge Calero Suarez; national-team matches at Cuscatlan do not make it the club home ground.</mark></contradictory>
 
 ---
 
-## **League: Liga Nacional de Fútbol de El Salvador**
+## **League: <entity><delete>Liga Nacional de Fútbol de El Salvador</delete><mark>Primera Division de Futbol Profesional de El Salvador</mark></entity>**
 
-A.D. Isidro Metapán competes in the **Liga Nacional de Fútbol de El Salvador**, which is the top-tier football league in the country. The league is organized by the **Federación de Fútbol de El Salvador (FEF)**.
+A.D. Isidro Metapán competes in the **<entity><delete>Liga Nacional de Fútbol de El Salvador</delete><mark>Primera Division de Futbol Profesional de El Salvador</mark></entity>**, which is the top-tier football league in the country. The league is organized by the **<entity><delete>Federación de Fútbol de El Salvador (FEF)</delete><mark>Federacion Salvadorena de Futbol (FESFUT)</mark></entity>**.
 
-### **Liga Nacional de Fútbol de El Salvador (LNFS)**
+### **<entity><delete>Liga Nacional de Fútbol de El Salvador</delete><mark>Primera Division de Futbol Profesional de El Salvador</mark></entity> (<entity><delete>LNFS</delete><mark>Primera Division</mark></entity>)**
 
-- **Format**: The league consists of 10 teams that play a double round-robin format (each team plays every other team twice, once at home and once away).
-- **Season**: Typically runs from April to November.
-- **Championship**: The team with the most points at the end of the season is crowned champion.
-- **Cup**: The **Copa Alianza** is the main domestic cup competition in El Salvador.
+- **Format**: The league consists of <entity><delete>10</delete><mark>12</mark></entity> teams that play a double round-robin format (each team plays every other team twice, once at home and once away).
+- **Season**: Typically runs from <entity><delete>April to November</delete><mark>January to May (Clausura) and July to December (Apertura)</mark></entity>.
+- **Championship**: <contradictory><delete>The team with the most points at the end of the season is crowned champion.</delete><mark>The top eight regular-season teams advance to playoffs; the final decides the champion.</mark></contradictory>
+- **Cup**: <unverifiable><delete>The **Copa Alianza** is the main domestic cup competition in El Salvador.</delete></unverifiable>
 
 ---
 
@@ -46,16 +46,16 @@ A.D. Isidro Metapán competes in the **Liga Nacional de Fútbol de El Salvador**
 
 A.D. Isidro Metapán has a storied history in El Salvadoran football, with numerous league titles and cup victories. Some key achievements include:
 
-- **Liga Nacional Titles**: 12 (as of 2024)
-- **Copa Alianza Titles**: 11 (as of 2024)
-- **El Salvador National Team**: The club has produced many players who have represented the national team, including **Gonzalo Pineda**, **Rafael Sánchez**, and **Ricardo Gómez**.
+- **<entity><delete>Liga Nacional Titles</delete><mark>Primera Division Titles</mark></entity>**: <unverifiable><delete>12 (as of 2024)</delete><mark>Ten Primera Division titles were established by end-2023; this future-dated total is not verifiable at the cutoff.</mark></unverifiable>
+- <unverifiable><delete>**Copa Alianza Titles**: 11 (as of 2024)</delete></unverifiable>
+- **El Salvador National Team**: The club has produced many players who have represented the national team, including **<entity><delete>Gonzalo Pineda</delete><mark>Milton Molina</mark></entity>**, **<unverifiable><delete>Rafael Sánchez</delete></unverifiable>**, and **<unverifiable><delete>Ricardo Gómez</delete></unverifiable>**.
 - **International Competitions**: The club has participated in the **CONCACAF Champions League** on several occasions, though it has not won the tournament.
 
 ---
 
 ## **Current Season (2024–2025)**
 
-As of the 2024–2025 season, A.D. Isidro Metapán continues to be a top contender in the LNFS. The club has a strong squad, with a mix of experienced players and young talent. Their performance in the league and the Copa Alianza is always closely watched by fans and analysts.
+<unverifiable><delete>As of the 2024–2025 season, A.D. Isidro Metapán continues to be a top contender in the LNFS.</delete><mark>Future-season standing is outside the end-2023 reference date; the established league is Primera Division.</mark></unverifiable> <unverifiable><delete>The club has a strong squad, with a mix of experienced players and young talent.</delete></unverifiable> Their performance in the league and the <unverifiable><delete>Copa Alianza</delete></unverifiable> is always closely watched by fans and analysts.
 
 ---
 
@@ -67,4 +67,4 @@ The fans of A.D. Isidro Metapán are known for their passionate support and loya
 
 ## **Conclusion**
 
-A.D. Isidro Metapán is a cornerstone of El Salvadoran football, with a rich history, a passionate fan base, and a tradition of success. Their home ground, **Estadio Cuscatlán**, is a symbol of the country's football heritage, and their participation in the **Liga Nacional de Fútbol de El Salvador** continues to be a highlight of the domestic football calendar.
+A.D. Isidro Metapán is a cornerstone of El Salvadoran football, with a rich history, a passionate fan base, and a tradition of success. Their home ground, **<entity><delete>Estadio Cuscatlán</delete><mark>Estadio Jorge Calero Suarez</mark></entity>**, is a symbol of the country's football heritage, and their participation in the **<entity><delete>Liga Nacional de Fútbol de El Salvador</delete><mark>Primera Division de Futbol Profesional de El Salvador</mark></entity>** continues to be a highlight of the domestic football calendar.

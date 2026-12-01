@@ -1,6 +1,6 @@
 PROMPT: Explain how neural networks work in Layman's terms
-MINUTES:
-NOTES:
+MINUTES: 1.67
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.69 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.98 + round2. 保留反传与参数更新概念纠正。输入拆分在layman语境可指数字表示/预处理，不能仅因不展开流水线另标错；一般图像例子同时说明训练过程，非部署自动学习的断言。架构类型和全部应用已核实。 Sources: https://github.com/cs231n/cs231n.github.io/blob/master/neural-networks-1.md ; https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/ ; https://www.teach.cs.toronto.edu/~csc311notes/neural_networks/backpropagation.html
 ==========
 **What is a Neural Network?**
 
@@ -15,7 +15,7 @@ Here's a step-by-step explanation:
 1. **Input Layer**: The neural network receives data from the outside world, like images, text, or sounds. This data is fed into the input layer, which breaks it down into smaller pieces.
 2. **Hidden Layers**: The input layer sends the data to the hidden layers, which are like the brain's thinking centers. These layers process the data, using complex calculations to identify patterns and features.
 3. **Output Layer**: The hidden layers send the processed data to the output layer, which makes a prediction or decision based on the input data.
-4. **Learning**: The neural network learns from its mistakes by adjusting the connections between neurons. This process is called backpropagation.
+4. **Learning**: The neural network learns from its mistakes by adjusting the connections between neurons. This process is called <entity><delete>backpropagation</delete><mark>gradient-based training, using backpropagation to compute gradients and an optimizer to update the weights</mark></entity>.
 5. **Repeat**: The neural network repeats the process, adjusting its connections and improving its performance with each iteration.
 
 **How Do Neural Networks Make Decisions?**

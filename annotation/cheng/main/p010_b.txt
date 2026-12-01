@@ -1,6 +1,6 @@
 PROMPT: In which hotels in las vegas we can see the cirque du soleil shows?
-MINUTES:
-NOTES:
+MINUTES: 3.68
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=1.33 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 2.35 + round2. 补标Blue Man Group nightly：2023-05-22至28酒店节目单周三Off；同一表格明确8:00场次，因此8点保留。O/Mystere/KA的5夜及7/9:30、假节目和重复表格、LOVE在2023仍开演等均重新核实。visually stunning在“most...in the world”最高级事实式表述中仍按subjective保留。 Sources: https://www.cirquedusoleil.com/press/-/media/press/images/presskits/corporate/pdf/cds_presskit_2023.pdf ; https://www.cirquedusoleil.com/press/news/2023/cirque-du-soleil-30th-year-in-las-vegas ; https://www.cirquedusoleil.com/press/news/2024/love-final-bow ; https://www.cirquedusoleil.com/about-us/our-shows ; https://www.cirquedusoleil.com/press/news/2022/cds-new-show-mad-apple ; https://www.vegas24seven.com/las-vegas-cirque-du-soleil-productions-announce-shows-through-june-2023/amp/ ; https://www.cirquedusoleil.com/press/-/media/press/images/press-kits/ka/pdf/ka-general_press-release_updated_september_2021.pdf ; https://www.celinedion.com/about/biography/ ; https://www.cirquedusoleil.com/crystal ; https://scenicsolutions.com/pf/blue-man-group-las-vegas/ ; https://galaxycreations-res.cloudinary.com/image/upload/v1682941403/ARIA%20Vdara%20Concierge%20Guide%2005%2022%202023%20to%2005%2028%202023.pdf ; https://www.cirquedusoleil.com/press/-/media/press/images/press-kits/mystere/pdf/mystre-general-release_-2019.pdf
 ==========
 In Las Vegas, **Cirque du Soleil** shows are not typically performed in hotels, but many of their shows are located in **hotel resorts** that have **Cirque du Soleil venues** as part of their entertainment offerings. These venues are often part of larger resort complexes, and the shows are usually held in **dedicated performance spaces** that are not traditional hotel rooms.
 
@@ -13,52 +13,52 @@ Here are some of the **Cirque du Soleil shows** that are located in **Las Vegas 
 - **Venue:** **Bellagio Theatre**
 - **Show Details:**
   - A water-themed show that combines acrobatics, music, and water effects.
-  - Performed daily.
-  - Show time: Typically around **8:00 PM** (check for exact times).
+  - Performed <relation><delete>daily</delete><mark>Wednesday through Sunday</mark></relation>.
+  - Show time: Typically around **<entity><delete>8:00 PM</delete><mark>7:00 PM and 9:30 PM</mark></entity>** (check for exact times).
 - **Why it's special:** One of the most iconic and longest-running Cirque du Soleil shows in Las Vegas.
 
 ---
 
 ### 🌟 **2. Cirque du Soleil – Mystère**
-- **Location:** **MGM Grand Hotel & Casino**
+- **Location:** **<entity><delete>MGM Grand Hotel & Casino</delete><mark>Treasure Island Hotel & Casino</mark></entity>**
 - **Venue:** **Mystère Theatre**
 - **Show Details:**
   - A classic Cirque du Soleil show with acrobatics, magic, and elaborate costumes.
-  - Performed nightly.
-  - Show time: Typically around **7:30 PM**.
+  - Performed <relation><delete>nightly</delete><mark>on five nights each week</mark></relation>.
+  - Show time: Typically around **<entity><delete>7:30 PM</delete><mark>7:00 PM and 9:30 PM</mark></entity>**.
 - **Why it's special:** One of the first Cirque du Soleil shows to be performed in Las Vegas.
 
 ---
 
 ### 🌟 **3. Cirque du Soleil – Zarkana**
-- **Location:** **MGM Grand Hotel & Casino**
+- **Location:** **<entity><delete>MGM Grand Hotel & Casino</delete><mark>ARIA Resort & Casino (former venue)</mark></entity>**
 - **Venue:** **Zarkana Theatre**
 - **Show Details:**
   - A high-energy, sensual, and theatrical show with a dark, mysterious theme.
-  - Performed nightly.
-  - Show time: Typically around **7:30 PM**.
+  - <contradictory><delete>Performed nightly.</delete><mark>Permanently closed on April 30, 2016.</mark></contradictory>
+  - <contradictory><delete>Show time: Typically around **7:30 PM**.</delete><mark>No performances at end-2023; the show had closed.</mark></contradictory>
 - **Why it's special:** Known for its dramatic and provocative performances.
 
 ---
 
-### 🌟 **4. Cirque du Soleil – KooKoo**
-- **Location:** **Caesars Palace Hotel & Casino**
-- **Venue:** **KooKoo Theatre**
+### 🌟 **4. <invented><delete>Cirque du Soleil – KooKoo</delete></invented>**
+- **Location:** **<invented><delete>Caesars Palace Hotel & Casino</delete></invented>**
+- **Venue:** **<invented><delete>KooKoo Theatre</delete></invented>**
 - **Show Details:**
-  - A vibrant, colorful, and playful show with a strong emphasis on music and dance.
-  - Performed nightly.
-  - Show time: Typically around **7:30 PM**.
-- **Why it's special:** Known for its energetic and whimsical atmosphere.
+  - <invented><delete>A vibrant, colorful, and playful show with a strong emphasis on music and dance.</delete></invented>
+  - <invented><delete>Performed nightly.</delete></invented>
+  - <invented><delete>Show time: Typically around **7:30 PM**.</delete></invented>
+- **Why it's special:** <invented><delete>Known for its energetic and whimsical atmosphere.</delete></invented>
 
 ---
 
 ### 🌟 **5. Cirque du Soleil – La Nouba**
-- **Location:** **Caesars Palace Hotel & Casino**
+- **Location:** **<entity><delete>Caesars Palace Hotel & Casino</delete><mark>Disney Springs, Walt Disney World, Florida (former venue)</mark></entity>**
 - **Venue:** **La Nouba Theatre**
 - **Show Details:**
   - A show that blends acrobatics, comedy, and music with a unique, immersive experience.
-  - Performed nightly.
-  - Show time: Typically around **7:30 PM**.
+  - <contradictory><delete>Performed nightly.</delete><mark>Permanently closed on December 31, 2017.</mark></contradictory>
+  - <contradictory><delete>Show time: Typically around **7:30 PM**.</delete><mark>No performances at end-2023; the show had closed.</mark></contradictory>
 - **Why it's special:** A family-friendly show with a mix of humor and spectacle.
 
 ---
@@ -68,45 +68,45 @@ Here are some of the **Cirque du Soleil shows** that are located in **Las Vegas 
 - **Venue:** **KA Theatre**
 - **Show Details:**
   - A high-tech, high-energy show featuring incredible acrobatics and special effects.
-  - Performed nightly.
-  - Show time: Typically around **7:30 PM**.
-- **Why it's special:** One of the most expensive and visually stunning Cirque du Soleil shows in the world.
+  - Performed <relation><delete>nightly</delete><mark>on five nights each week</mark></relation>.
+  - Show time: Typically around **<entity><delete>7:30 PM</delete><mark>7:00 PM and 9:30 PM</mark></entity>**.
+- **Why it's special:** One of the most expensive and <subjective><delete>visually stunning</delete></subjective> Cirque du Soleil shows in the world.
 
 ---
 
-### 🌟 **7. Cirque du Soleil – L’Atrium**
-- **Location:** **MGM Grand Hotel & Casino**
-- **Venue:** **L’Atrium**
+### 🌟 **7. <invented><delete>Cirque du Soleil – L’Atrium</delete></invented>**
+- **Location:** **<invented><delete>MGM Grand Hotel & Casino</delete></invented>**
+- **Venue:** **<invented><delete>L’Atrium</delete></invented>**
 - **Show Details:**
-  - A more intimate, family-friendly show with a focus on storytelling and music.
-  - Performed nightly.
-  - Show time: Typically around **7:30 PM**.
-- **Why it's special:** A great option for families and those looking for a more relaxed experience.
+  - <invented><delete>A more intimate, family-friendly show with a focus on storytelling and music.</delete></invented>
+  - <invented><delete>Performed nightly.</delete></invented>
+  - <invented><delete>Show time: Typically around **7:30 PM**.</delete></invented>
+- **Why it's special:** <invented><delete>A great option for families and those looking for a more relaxed experience.</delete></invented>
 
 ---
 
 ### 🌟 **8. Cirque du Soleil – Blue Man Group (Not Cirque, but a show with similar style)**
-- **Location:** **Bellagio Hotel & Casino**
+- **Location:** **<entity><delete>Bellagio Hotel & Casino</delete><mark>Luxor Hotel & Casino</mark></entity>**
 - **Venue:** **Blue Man Group Theatre**
 - **Show Details:**
   - While not a Cirque du Soleil show, it's a similar type of performance with a unique, experimental style.
-  - Performed nightly.
+  - Performed <relation><delete>nightly</delete><mark>on scheduled nights, with dark days</mark></relation>.
   - Show time: Typically around **8:00 PM**.
 
 ---
 
-### 🌟 **9. Cirque du Soleil – The Beatles Love (Now Closed)**
-- **Location:** **MGM Grand Hotel & Casino**
+### 🌟 **9. Cirque du Soleil – The Beatles Love (<relation><delete>Now Closed</delete><mark>Open at end-2023</mark></relation>)**
+- **Location:** **<entity><delete>MGM Grand Hotel & Casino</delete><mark>The Mirage Hotel & Casino</mark></entity>**
 - **Venue:** **The Beatles Love Theatre**
 - **Show Details:**
   - A tribute to The Beatles with a Cirque du Soleil style.
-  - **Closed in 2023** due to financial issues.
+  - <contradictory><delete>**Closed in 2023** due to financial issues.</delete><mark>Still performing at The Mirage at end-2023.</mark></contradictory>
 
 ---
 
 ### 📌 Tips:
 - Most Cirque du Soleil shows in Las Vegas are **not in hotel rooms** but in **dedicated performance venues**.
-- Shows are typically held in **theatres** within **hotel complexes** like Bellagio, MGM Grand, and Caesars Palace.
+- Shows are typically held in **theatres** within **hotel complexes** like Bellagio, MGM Grand, and <entity><delete>Caesars Palace</delete><mark>Treasure Island</mark></entity>.
 - Check the **hotel websites** or **Cirque du Soleil’s official site** for **show times**, **ticket prices**, and **special events**.
 
 ---
@@ -115,13 +115,13 @@ Here are some of the **Cirque du Soleil shows** that are located in **Las Vegas 
 
 | Show        | Location               | Venue             | Show Time (Typical) |
 |-------------|------------------------|-------------------|---------------------|
-| **O**       | Bellagio               | Bellagio Theatre  | 8:00 PM             |
-| **Mystère** | MGM Grand              | Mystère Theatre   | 7:30 PM             |
-| **Zarkana** | MGM Grand              | Zarkana Theatre   | 7:30 PM             |
-| **KooKoo**  | Caesars Palace         | KooKoo Theatre    | 7:30 PM             |
-| **La Nouba**| Caesars Palace         | La Nouba Theatre  | 7:30 PM             |
-| **KA**      | MGM Grand              | KA Theatre        | 7:30 PM             |
-| **L’Atrium**| MGM Grand              | L’Atrium          | 7:30 PM             |
+| **O**       | Bellagio               | Bellagio Theatre  | <entity><delete>8:00 PM</delete><mark>7:00 PM / 9:30 PM</mark></entity>             |
+| **Mystère** | <entity><delete>MGM Grand</delete><mark>Treasure Island</mark></entity>              | Mystère Theatre   | <entity><delete>7:30 PM</delete><mark>7:00 PM / 9:30 PM</mark></entity>             |
+| **Zarkana** | <entity><delete>MGM Grand</delete><mark>ARIA (former venue)</mark></entity>              | Zarkana Theatre   | <contradictory><delete>7:30 PM</delete><mark>Closed in 2016; no current showtimes</mark></contradictory>             |
+<invented><delete>| **KooKoo**  | Caesars Palace         | KooKoo Theatre    | 7:30 PM             |</delete></invented>
+| **La Nouba**| <entity><delete>Caesars Palace</delete><mark>Disney Springs, Florida (former venue)</mark></entity>         | La Nouba Theatre  | <contradictory><delete>7:30 PM</delete><mark>Closed in 2017; no current showtimes</mark></contradictory>             |
+| **KA**      | MGM Grand              | KA Theatre        | <entity><delete>7:30 PM</delete><mark>7:00 PM / 9:30 PM</mark></entity>             |
+<invented><delete>| **L’Atrium**| MGM Grand              | L’Atrium          | 7:30 PM             |</delete></invented>
 
 ---
 

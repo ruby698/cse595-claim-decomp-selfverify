@@ -1,8 +1,8 @@
 PROMPT: What is turpentine?
-MINUTES:
-NOTES:
+MINUTES: 1.24
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.52 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.72 + round2. 树种、蒸馏进料、物性、闪点、pinene组成、用途、暴露风险和替代溶剂全部核查；30–40°C包含官方35°C，允许近似。保留主要树种与rosin→oleoresin两项。 Sources: https://www.cdc.gov/Niosh/npg/npgd0648.html ; https://www.fao.org/4/x5326e/x5326e0a.htm ; https://www.fao.org/4/x0453e/x0453e.pdf ; https://www.wflpublisher.com/Abstract/5029 ; https://www.tandfonline.com/doi/full/10.1080/12538078.2007.10516058 ; https://pubmed.ncbi.nlm.nih.gov/17939510/
 ==========
-Turpentine is a volatile, flammable liquid derived from the sap of certain pine trees, primarily *Pinus resinosa* (red pine) and *Pinus strobus* (white pine). It is also known as **pine turpentine** or **spirit of turpentine**. The process of obtaining turpentine involves distilling the resinous sap, called **rosin**, to separate the volatile components from the solid resins.
+Turpentine is a volatile, flammable liquid derived from the sap of certain pine trees, <relation><delete>primarily *Pinus resinosa* (red pine) and *Pinus strobus* (white pine)</delete><mark>with commercial sources varying by region, including Pinus palustris (longleaf pine) and Pinus elliottii (slash pine) in the United States</mark></relation>. It is also known as **pine turpentine** or **spirit of turpentine**. The process of obtaining turpentine involves distilling the resinous sap, called **<entity><delete>rosin</delete><mark>oleoresin</mark></entity>**, to separate the volatile components from the solid resins.
 
 ### Key Characteristics of Turpentine:
 - **Appearance**: Clear, colorless liquid with a strong, characteristic pine-like odor.

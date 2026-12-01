@@ -1,6 +1,6 @@
 PROMPT: Explain how neural networks work in Layman's terms
-MINUTES:
-NOTES:
+MINUTES: 2.19
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.94 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.25 + round2. 全部层次、像素、模式组合、概率输出、训练步骤、四类应用均重核，无错误；brain/thinking/students属明确比喻，不以生物神经元等同性或单调收敛保证解读。 Sources: https://github.com/cs231n/cs231n.github.io/blob/master/neural-networks-1.md ; https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/ ; https://www.teach.cs.toronto.edu/~csc311notes/neural_networks/backpropagation.html
 ==========
 Sure! Let me explain neural networks in a way that's easy to understand, without any jargon.
 

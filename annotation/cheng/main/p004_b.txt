@@ -1,14 +1,14 @@
 PROMPT: Since when does Twilight Sparkle have wings?
-MINUTES:
-NOTES:
+MINUTES: 0.98
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.28 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.7 + round2. 首次翅膀的集名、S3E13、起始状态及两处总结逐个重核，保留全部旧标签；带翼独角兽是alicorn的可接受外观描述，不额外纠正。 Sources: https://tv.apple.com/gb/episode/magical-mystery-cure/umc.cmc.riwk5kavofpx1txif9nbvjcg ; https://investor.hasbro.com/static-files/72ff31c6-ecf5-466a-818c-d24c5a6ba513
 ==========
-Twilight Sparkle, a main character in *My Little Pony: Friendship is Magic*, is depicted as a unicorn with wings. In the show, she is introduced as a young unicorn who is still learning to control her magic. Her wings are a natural part of her design and are present from the beginning of the series.
+Twilight Sparkle, a main character in *My Little Pony: Friendship is Magic*, is depicted as a unicorn with wings. In the show, she is introduced as a young unicorn who is still learning to control her magic. Her wings are a natural part of her design and <relation><delete>are present from the beginning of the series</delete><mark>are present from the season 3 finale onward</mark></relation>.
 
-However, if you're asking about when she **first visibly displays her wings** in the series, it's in the first episode, **"The Beginning of the End"** (Season 1, Episode 1). In that episode, Twilight Sparkle is shown as a young unicorn with wings, and she begins her journey of learning to control her magic.
+However, if you're asking about when she **first visibly displays her wings** in the series, it's in the <entity><delete>first episode</delete><mark>season 3 finale</mark></entity>, **<entity><delete>"The Beginning of the End"</delete><mark>"Magical Mystery Cure"</mark></entity>** (<entity><delete>Season 1, Episode 1</delete><mark>Season 3, Episode 13</mark></entity>). <contradictory><delete>In that episode, Twilight Sparkle is shown as a young unicorn with wings, and she begins her journey of learning to control her magic.</delete><mark>In Magical Mystery Cure, Twilight completes a spell and becomes an alicorn princess, gaining wings.</mark></contradictory>
 
 So, to answer your question:
 
-- **Twilight Sparkle has wings from the beginning of the series.**
-- **She is first seen with wings in Season 1, Episode 1.**
+- **<contradictory><delete>Twilight Sparkle has wings from the beginning of the series.</delete><mark>Twilight Sparkle gains wings in the season 3 finale.</mark></contradictory>**
+- **She is first seen with wings in <entity><delete>Season 1, Episode 1</delete><mark>Season 3, Episode 13</mark></entity>.**
 
 If you're referring to a specific moment or a different version of the character (such as in a movie, game, or fan-made content), please let me know, and I can provide more details!

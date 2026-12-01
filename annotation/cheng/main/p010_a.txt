@@ -1,18 +1,18 @@
 PROMPT: In which hotels in las vegas we can see the cirque du soleil shows?
-MINUTES:
-NOTES:
+MINUTES: 1.54
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.5 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.04 + round2. 逐项核实10项演出、酒店、主题及已停演状态；旧标签范围较独立草案更能保留真实历史描述，因此保留。Cristal的Luxor驻演和水晶布景叙述无依据，但真实巡演CRYSTAL存在；两者不混为同一驻演。 Sources: https://www.cirquedusoleil.com/press/-/media/press/images/presskits/corporate/pdf/cds_presskit_2023.pdf ; https://www.cirquedusoleil.com/press/news/2023/cirque-du-soleil-30th-year-in-las-vegas ; https://www.cirquedusoleil.com/press/news/2024/love-final-bow ; https://www.cirquedusoleil.com/about-us/our-shows ; https://www.cirquedusoleil.com/press/news/2022/cds-new-show-mad-apple ; https://www.vegas24seven.com/las-vegas-cirque-du-soleil-productions-announce-shows-through-june-2023/amp/ ; https://www.cirquedusoleil.com/press/-/media/press/images/press-kits/ka/pdf/ka-general_press-release_updated_september_2021.pdf ; https://www.celinedion.com/about/biography/ ; https://www.cirquedusoleil.com/crystal ; https://scenicsolutions.com/pf/blue-man-group-las-vegas/
 ==========
 Cirque du Soleil has multiple resident shows in Las Vegas, and some of them can be seen at various hotels. Here are a few options:
 
-1. **A New Day...** by Britney Spears - Mandalay Bay: Although Britney Spears has recently announced that she is retiring, this show has been on hiatus for some time.
+1. <contradictory><delete>**A New Day...** by Britney Spears - Mandalay Bay</delete><mark>A New Day... was a Celine Dion show at Caesars Palace, closed in 2007, and was not a Cirque du Soleil production</mark></contradictory>: Although <unverifiable><delete>Britney Spears has recently announced that she is retiring</delete></unverifiable>, <contradictory><delete>this show has been on hiatus for some time.</delete><mark>A New Day... permanently ended in December 2007.</mark></contradictory>
 2. **Mystere** - Treasure Island: Mystere is a classic Cirque du Soleil show that features a mix of acrobatics, dance, and music.
 3. **O** - Bellagio: O is a water-themed show that features acrobats, synchronized swimmers, and other performers.
 4. **KA** - MGM Grand: KA is a martial arts-themed show that features acrobatics, puppetry, and other elements.
 5. **Michael Jackson ONE** - Mandalay Bay: This show is a tribute to the music and dance of Michael Jackson.
 6. **The Beatles LOVE** - Mirage Hotel and Casino: This show is a tribute to the music of the Beatles, featuring Cirque du Soleil's signature style.
-7. **Zumanity** - New York-New York: Zumanity is a cabaret-style show that features adult-oriented content and a focus on seduction and desire.
-8. **R.U.N** - Luxor: R.U.N is an action-packed show that combines Cirque du Soleil's signature style with a focus on high-energy action and stunts.
-9. **Cristal** - Luxor: Cristal is a new show that features a mix of acrobatics, dance, and music, with a focus on crystal-inspired costumes and sets.
-10. **Mad Apple** - New York-New York: Mad Apple is a new show that features a mix of comedy, music, and dance, with a focus on a 1920s speakeasy-style setting.
+7. <contradictory><delete>**Zumanity** - New York-New York</delete><mark>Zumanity formerly played at New York-New York but permanently closed in 2020</mark></contradictory>: Zumanity is a cabaret-style show that features adult-oriented content and a focus on seduction and desire.
+8. <contradictory><delete>**R.U.N** - Luxor</delete><mark>R.U.N formerly played at Luxor but permanently closed in March 2020</mark></contradictory>: R.U.N is an action-packed show that combines Cirque du Soleil's signature style with a focus on high-energy action and stunts.
+9. <invented><delete>**Cristal** - Luxor: Cristal is a new show that features a mix of acrobatics, dance, and music, with a focus on crystal-inspired costumes and sets.</delete></invented>
+10. **Mad Apple** - New York-New York: Mad Apple is a new show that features a mix of comedy, music, and dance, with a focus on <contradictory><delete>a 1920s speakeasy-style setting</delete><mark>contemporary New York City nightlife</mark></contradictory>.
 
 Please note that show schedules and availability are subject to change, and some shows may be on hiatus or closed due to circumstances. It's always best to check with the hotel or Cirque du Soleil's website for the most up-to-date information.

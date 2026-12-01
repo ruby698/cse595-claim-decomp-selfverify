@@ -1,22 +1,22 @@
 PROMPT: Explain 1634: The Ram Rebellion, including information about author, media type
-MINUTES:
-NOTES:
+MINUTES: 2.11
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.9 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.21 + round2. 作者、每处重复归属、弗兰肯农民运动、跨时空起点/终点、系列关系、初版及格式均重核。保留Virginia DeMarce、1631、Franconia、2000/2006等纠正；seventh published是含早期Gazette卷的有效顺序，不强行改成唯一编号。Davy Cravens、1984前身故事及Steve Berry未署名幕后贡献仍unverifiable，不能仅据未署名推断绝对未参与。colonists可宽泛指移居居民，不另判来自殖民时代。 Sources: https://www.baen.com/1634-the-ram-rebellion.html ; https://www.simonandschuster.net/books/1634-The-Ram-Rebellion/Eric-Flint/Ring-of-Fire/9781416520603 ; https://1632magazine.com/ ; https://www.audiobooksnow.com/audiobook/1634/850055/ ; https://www.thriftbooks.com/w/1634-the-ram-rebellion_eric-flint_virginia-demarce/304754/ ; https://sf-encyclopedia.com/entry/demarce_virginia
 ==========
 **Title:** *1634: The Ram Rebellion*  
-**Author:** Eric Flint and Steve Berry  
+**Author:** Eric Flint and <entity><delete>Steve Berry</delete><mark>Virginia DeMarce</mark></entity>
 **Media Type:** Science Fiction Novel (Book)  
 
 ---
 
 ### **Overview**
 
-*1634: The Ram Rebellion* is the twelfth book in the *1632* series, a popular alternate history science fiction series written by Eric Flint and various co-authors. The series is set in an alternate timeline where a small group of American colonists, including the protagonist David "Davy" Cravens, are transported back to 1632 in the Holy Roman Empire after a mysterious explosion. The story explores the impact of 20th-century technology and culture on 17th-century Europe, creating a unique blend of historical fiction and science fiction.
+*1634: The Ram Rebellion* is the <entity><delete>twelfth</delete><mark>seventh published</mark></entity> book in the *1632* series, a popular alternate history science fiction series written by Eric Flint and various co-authors. The series is set in an alternate timeline where a small group of American colonists, <unverifiable><delete>including the protagonist David "Davy" Cravens</delete></unverifiable>, are transported back to <entity><delete>1632</delete><mark>1631</mark></entity> in the Holy Roman Empire after a mysterious explosion. The story explores the impact of 20th-century technology and culture on 17th-century Europe, creating a unique blend of historical fiction and science fiction.
 
 ---
 
 ### **Plot Summary**
 
-In *The Ram Rebellion*, the focus shifts to the growing influence of the American colonists in the Holy Roman Empire, particularly in the region of Alsace. The novel follows the efforts of the colonists to establish a new society, protect their interests, and navigate the complex political landscape of the time. A key event is the rebellion led by a group of colonists known as the "Rams," who are determined to resist the growing power of the Habsburg Empire and the local nobility.
+In *The Ram Rebellion*, the focus shifts to the growing influence of the American colonists in the Holy Roman Empire, particularly in the region of <entity><delete>Alsace</delete><mark>Franconia</mark></entity>. The novel follows the efforts of the colonists to establish a new society, protect their interests, and navigate the complex political landscape of the time. <contradictory><delete>A key event is the rebellion led by a group of colonists known as the "Rams," who are determined to resist the growing power of the Habsburg Empire and the local nobility.</delete><mark>A Franconian peasant movement, inspired by the Americans, challenges feudal privilege under a ram-head symbol associated with Brillo the ram.</mark></contradictory>
 
 The story delves into themes of rebellion, self-determination, and the clash between old-world traditions and new-world ideals. It also explores the challenges of building a stable society in a foreign land, dealing with internal conflicts, and the threat of external forces seeking to suppress their way of life.
 
@@ -24,9 +24,9 @@ The story delves into themes of rebellion, self-determination, and the clash bet
 
 ### **Author Information**
 
-- **Eric Flint**: The primary author of the *1632* series, Eric Flint is a science fiction writer known for his alternate history novels. He began the series in 1999 with *1632*, which was inspired by a short story he wrote in 1984. Flint has written many of the books in the series, often with the help of co-authors.
+- **Eric Flint**: The primary author of the *1632* series, Eric Flint is a science fiction writer known for his alternate history novels. He began the series in <entity><delete>1999</delete><mark>2000</mark></entity> with *1632*, <unverifiable><delete>which was inspired by a short story he wrote in 1984</delete></unverifiable>. Flint has written many of the books in the series, often with the help of co-authors.
   
-- **Steve Berry**: A co-author of *The Ram Rebellion*, Steve Berry is an American author known for his historical fiction and thriller novels, including the "The Da Vinci Code" series by Dan Brown. He contributed to the book's development and helped shape the narrative and characters.
+- **Steve Berry**: <relation><delete>A co-author of *The Ram Rebellion*</delete><mark>Not a co-author of *The Ram Rebellion*</mark></relation>, Steve Berry is an American author known for his historical fiction and thriller novels, <relation><delete>including the "The Da Vinci Code" series by Dan Brown</delete><mark>including his Cotton Malone thrillers</mark></relation>. <unverifiable><delete>He contributed to the book's development and helped shape the narrative and characters.</delete></unverifiable>
 
 ---
 
@@ -34,9 +34,9 @@ The story delves into themes of rebellion, self-determination, and the clash bet
 
 - **Type**: Book (Novel)
 - **Genre**: Science Fiction, Alternate History, Historical Fiction
-- **Series**: *1632* (also known as *The Grantville Gazette* series)
+- **Series**: *1632* (<relation><delete>also known as</delete><mark>with related short fiction collected in</mark></relation> *The Grantville Gazette* series)
 - **Format**: Paperback and hardcover editions, available in print and digital formats
-- **Publication Date**: *The Ram Rebellion* was first published in 2008
+- **Publication Date**: *The Ram Rebellion* was first published in <entity><delete>2008</delete><mark>2006</mark></entity>
 
 ---
 
@@ -51,4 +51,4 @@ The story delves into themes of rebellion, self-determination, and the clash bet
 
 ### **Conclusion**
 
-*1634: The Ram Rebellion* is a compelling entry in the *1632* series that continues to explore the fascinating intersection of history and science fiction. Written by Eric Flint and Steve Berry, it offers readers a richly detailed narrative that blends historical setting with speculative fiction, making it a must-read for fans of the genre.
+*1634: The Ram Rebellion* is a compelling entry in the *1632* series that continues to explore the fascinating intersection of history and science fiction. Written by Eric Flint and <entity><delete>Steve Berry</delete><mark>Virginia DeMarce</mark></entity>, it offers readers a richly detailed narrative that blends historical setting with speculative fiction, making it a must-read for fans of the genre.

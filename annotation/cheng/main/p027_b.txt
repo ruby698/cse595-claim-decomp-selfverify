@@ -1,6 +1,6 @@
 PROMPT: What is the relationship between constructivism and realism in international relations?
-MINUTES:
-NOTES:
+MINUTES: 2.32
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=1.0 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.32 + round2. 保留建构主义普遍偏好合作这一错误。初读对“some realists”身份/制度例子的待核实疑点经Schweller/Priess《A Tale of Two Realisms》(1997)共同群体认同与制度持续性论述解除，不新增标签；Wendt也说明冲突/合作均可由社会身份构造。 Sources: https://files.cercomp.ufg.br/weby/up/339/o/Wendt_-_Anarchy_is_what_states_make.pdf ; https://academic.oup.com/isr/article-abstract/6/2/348/1799536 ; https://assets.cambridge.org/97805211/98714/frontmatter/9780521198714_frontmatter.pdf ; https://www.cambridge.org/core/books/abs/war-and-change-in-world-politics/introduction/14055B1E045EEEE12E6CD05A05423305 ; https://assets.cambridge.org/97805215/92291/sample/9780521592291wsc00.pdf ; https://citeseerx.ist.psu.edu/document?doi=66e3cb8106270a17d91e9d865fa39266be8fb8ef&repid=rep1&type=pdf
 ==========
 In the field of international relations, constructivism and realism are two distinct theoretical approaches that offer different perspectives on the nature of international relations, the behavior of states, and the role of international institutions.
 
@@ -29,6 +29,6 @@ On the other hand, some constructivists have criticized realism for its focus on
 1. **Focus on power vs. focus on ideas:** Realism focuses on the role of power and security in shaping state behavior, while constructivism emphasizes the role of ideas and norms.
 2. **Assumptions about human nature:** Realism assumes that humans are primarily motivated by self-interest and a desire for power, while constructivism assumes that humans are shaped by their cultural, historical, and social contexts.
 3. **View of international institutions:** Realism sees international institutions as secondary to the pursuit of national interests, while constructivism sees them as reflecting shared values and norms.
-4. **Predictions about state behavior:** Realism predicts that states will engage in competition and conflict to achieve their interests, while constructivism predicts that states will be shaped by their cultural, historical, and social contexts, and that they will often prioritize cooperation and institution-building over competition and conflict.
+4. **Predictions about state behavior:** Realism predicts that states will engage in competition and conflict to achieve their interests, while constructivism predicts that states will be shaped by their cultural, historical, and social contexts, <contradictory><delete>and that they will often prioritize cooperation and institution-building over competition and conflict</delete><mark>with either cooperation or conflict possible depending on the ideas, identities and norms produced through social interaction</mark></contradictory>.
 
 In summary, the relationship between constructivism and realism is complex and multifaceted, with both approaches offering different perspectives on the nature of international relations and the behavior of states. While realists and constructivists differ in their assumptions and predictions, they also share some commonalities and can learn from each other's insights.

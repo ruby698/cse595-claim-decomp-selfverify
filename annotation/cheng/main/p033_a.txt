@@ -1,8 +1,8 @@
 PROMPT: Explain School of Business and Social Sciences at the Aarhus University, including information about city, country
-MINUTES:
-NOTES:
+MINUTES: 1.88
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.79 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.09 + round2. 新增small class sizes/high interaction整段unverifiable：2018本校教师原始研究pp40–41显示所研项目常见60–350人大班且互动困难，不足以核实全院声誉断言，亦不否认存在小班。撤销结尾“对humanities感兴趣学生的选择”标签（建议不是再声称开设专业）；首段humanities课程归属错误仍保留。270,000是过时城市人口估计，2023为290,598，保留纠正；190km有188km公路/轮渡口径依据，不假定直线距离。sociology可指实际社科教学领域，保留。 Sources: https://bss.au.dk/en/about-aarhus-bss ; https://bss.au.dk/en/programmes ; https://bachelor.au.dk/en/programmes ; https://kandidat.au.dk/kandidatuddannelser ; https://phd.au.dk/fileadmin/phd/Quality_in_PhD_education/Employment_Studies_for_PhD_graduates/PhD_report_2022_revised_February_2023.pdf ; https://studerende.au.dk/fileadmin/studerende.au.dk/BSS/HA__Cand.merc__HD_og_Master/Cand_merc_og_HA_uddannelserne/CS_Business_Psychology_2023.pdf ; https://medarbejdere.au.dk/fileadmin/www.medarbejdere.au.dk/hovedomraader/Business_and_Social_Sciences/BSS_Campus_2.0/Dokumenter/Notat_angaaende_flytning_af_Aarhus_BSS_aktiviteter_paa_Fuglesangs_Alle_til_Universitetsbyen_26.03.2021.pdf ; https://www.aros.dk/media/gvtoq0f4/visionsplan_uk.pdf ; https://www.lemoci.com/wp-content/uploads/2016/09/Masters-in-Management-2016-Financial-Times.pdf ; https://tidsskrift.dk/dut/article/download/103062/158881/224323 ; https://pure.au.dk/portal/en/publications/it-takes-two-to-tango-the-interaction-paradox-in-management-educa/ ; https://dk.afstande.himmera.com/afstande_mellem-aarhus_c-kobenhavn-koreplan_km-185630.html ; https://bachelor.au.dk/en/supplementary-subject/sociology ; https://studerende.au.dk/fileadmin/studerende.au.dk/KA_statskundskab.pdf
 ==========
-The School of Business and Social Sciences (BSS) at Aarhus University (AU) is one of the university's largest schools, offering a wide range of academic programs in business, economics, social sciences, and humanities. Here's an overview:
+The School of Business and Social Sciences (BSS) at Aarhus University (AU) is one of the university's largest schools, offering a wide range of academic programs in business, economics, social sciences, and <entity><delete>humanities</delete><mark>law</mark></entity>. Here's an overview:
 
 **About Aarhus University**
 
@@ -10,7 +10,7 @@ Aarhus University is a public research university located in Aarhus, Denmark. It
 
 **About Aarhus City**
 
-Aarhus is the second-largest city in Denmark, with a population of around 270,000 people. It is situated on the east coast of the Jutland peninsula, about 190 km (118 miles) northwest of Copenhagen. Aarhus is a vibrant and cosmopolitan city with a rich cultural scene, beautiful architecture, and a strong sense of community. The city is known for its:
+Aarhus is the second-largest city in Denmark, with a population of around <entity><delete>270,000</delete><mark>290,598 (2023 urban-area population)</mark></entity> people. It is situated on the east coast of the Jutland peninsula, about 190 km (118 miles) northwest of Copenhagen. Aarhus is a vibrant and cosmopolitan city with a rich cultural scene, beautiful architecture, and a strong sense of community. The city is known for its:
 
 * Beautiful old town with narrow streets and historic buildings
 * Aarhus Cathedral, a stunning Gothic church
@@ -22,7 +22,7 @@ Aarhus is the second-largest city in Denmark, with a population of around 270,00
 The School of Business and Social Sciences (BSS) at Aarhus University is a leading institution in Denmark for business and social sciences education. The school offers a wide range of academic programs at the undergraduate, graduate, and doctoral levels, including:
 
 * Bachelor's and Master's programs in business, economics, finance, management, marketing, and international business
-* Bachelor's and Master's programs in social sciences, such as sociology, psychology, anthropology, and political science
+* Bachelor's and Master's programs in social sciences, such as sociology, psychology, <entity><delete>anthropology</delete><mark>public administration</mark></entity>, and political science
 * Ph.D. programs in business, economics, and social sciences
 * Executive education programs for professionals
 
@@ -30,7 +30,7 @@ The BSS school is known for its:
 
 * Research excellence, with a focus on innovation, entrepreneurship, and sustainability
 * Strong international connections, with partnerships with universities worldwide
-* Collaborative learning environment, with small class sizes and a high level of student-teacher interaction
+* Collaborative learning environment, <unverifiable><delete>with small class sizes and a high level of student-teacher interaction</delete></unverifiable>
 * Career support, with a strong focus on preparing students for the job market
 
 **Why study at the School of Business and Social Sciences at Aarhus University?**

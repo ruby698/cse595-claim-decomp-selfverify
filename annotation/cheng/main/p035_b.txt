@@ -1,8 +1,8 @@
 PROMPT: Explain 1634: The Ram Rebellion, including information about author, media type
-MINUTES:
-NOTES:
+MINUTES: 1.23
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.49 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.74 + round2. 独立草案曾疑具体情节概括过宽，但Grantville人物/17世纪背景与主题均属真实的总体介绍，遗漏Franconia主线不另判错。第五编号有Recorded Books/AudiobooksNow元数据；小说为常见目录体裁，Weber确写Honor Harrington/Safehold并合著1633和Baltic War。保留两项实质错误（本书作者、Ring of Fire/1632别名关系）。 Sources: https://www.baen.com/1634-the-ram-rebellion.html ; https://www.simonandschuster.net/books/1634-The-Ram-Rebellion/Eric-Flint/Ring-of-Fire/9781416520603 ; https://1632magazine.com/ ; https://www.audiobooksnow.com/audiobook/1634/850055/ ; https://www.thriftbooks.com/w/1634-the-ram-rebellion_eric-flint_virginia-demarce/304754/ ; https://sf-encyclopedia.com/entry/demarce_virginia ; https://davidweber.net/book/1633/ ; https://davidweber.net/book/1634-the-baltic-war/
 ==========
-1634: The Ram Rebellion is a science fiction novel by David Weber and Eric Flint. It is the fifth book in the Ring of Fire series, which is a subset of the larger 1632 series.
+1634: The Ram Rebellion is a science fiction novel by <entity><delete>David Weber</delete><mark>Virginia DeMarce</mark></entity> and Eric Flint. It is the fifth book in the Ring of Fire series, which is <relation><delete>a subset of the larger</delete><mark>another name for the</mark></relation> 1632 series.
 
 **Series Overview:**
 The 1632 series is an alternate history series that begins with the novel "1632," where a small West Virginia town is transported through time and space to the midst of the Thirty Years War in Europe. The series explores the consequences of this event and the interactions between the people from the 20th century and those from the 17th century.

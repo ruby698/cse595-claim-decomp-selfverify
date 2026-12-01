@@ -1,6 +1,6 @@
 PROMPT: What is the relationship between constructivism and realism in international relations?
-MINUTES:
-NOTES:
+MINUTES: 2.33
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=1.0 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.33 + round2. 新增表格Realism的Rare and gradual：Gilpin《War and Change》(1981)明确讨论剧烈/迅速系统变化，不能把现实主义总体限制为罕见渐变。人性/权力最大化按古典/进攻现实主义代表性概述接受，社会建构的无政府意义、共享安全议题及Barkin综合均有依据。 Sources: https://files.cercomp.ufg.br/weby/up/339/o/Wendt_-_Anarchy_is_what_states_make.pdf ; https://academic.oup.com/isr/article-abstract/6/2/348/1799536 ; https://assets.cambridge.org/97805211/98714/frontmatter/9780521198714_frontmatter.pdf ; https://www.cambridge.org/core/books/abs/war-and-change-in-world-politics/introduction/14055B1E045EEEE12E6CD05A05423305 ; https://assets.cambridge.org/97805215/92291/sample/9780521592291wsc00.pdf ; https://citeseerx.ist.psu.edu/document?doi=66e3cb8106270a17d91e9d865fa39266be8fb8ef&repid=rep1&type=pdf
 ==========
 The relationship between **constructivism** and **realism** in international relations is one of **tension and contrast**, as they offer fundamentally different perspectives on the causes of international behavior, the nature of international politics, and the role of ideas and structures in shaping state actions.
 
@@ -32,7 +32,7 @@ The relationship between **constructivism** and **realism** in international rel
 | **Nature of the International System** | Anarchic (material condition) | Anarchic (social construct) |
 | **Human Nature** | Inherently selfish and competitive | Malleable and shaped by social interaction |
 | **Determinants of Behavior** | Material power and security | Ideas, norms, identities, and institutions |
-| **Change in International Relations** | Rare and gradual | Possible and significant due to shifts in ideas and norms |
+| **Change in International Relations** | <contradictory><delete>Rare and gradual</delete><mark>Realist theories also explain major and rapid changes, including power transitions and hegemonic war.</mark></contradictory> | Possible and significant due to shifts in ideas and norms |
 
 ---
 

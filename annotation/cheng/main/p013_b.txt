@@ -1,6 +1,6 @@
 PROMPT: How does the EU work?
-MINUTES:
-NOTES:
+MINUTES: 3.00
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=1.38 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.62 + round2. 全部10节已核实：三主要机构指立法三角而非声称仅有三个机构；QMV、欧委会、法院、EIB、EEAS、ECI、成员权益概述可成立。保留20国、欧洲理事会每年至少4次、ECOFIN名称及预算采纳职责纠正；some local elections为不穷尽描述，非遗漏错误。 Sources: https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr230101~2046d0fd6f.en.html ; https://www.consilium.europa.eu/en/council-eu/council-meetings-explained/ecofin/ ; https://www.consilium.europa.eu/media/60869/20213371_pdf_qc0221838enn_002.pdf ; https://commission.europa.eu/law/application-eu-law/implementing-eu-law_en ; https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_en ; https://commission.europa.eu/about/role/law/areas-eu-action_en ; https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_en ; https://www.europarl.europa.eu/at-your-service/en/be-heard/citizen-s-initiative
 ==========
 The European Union (EU) is a unique political and economic partnership between 27 European countries. It is one of the most complex and influential international organizations in the world. Here's a simplified explanation of how the EU works:
 
@@ -46,7 +46,7 @@ The EU uses a **qualified majority voting (QMV)** system in many areas, which me
 ## **3. Key Policies and Areas of Cooperation**
 The EU operates in several key areas, including:
 
-- **Economic and Monetary Union (EMU)**: 19 of the 27 member states use the **euro** as their currency.
+- **Economic and Monetary Union (EMU)**: <entity><delete>19</delete><mark>20</mark></entity> of the 27 member states use the **euro** as their currency.
 - **Single Market**: Allows the free movement of goods, services, people, and capital.
 - **Common Agricultural Policy (CAP)**: Supports farmers and rural areas.
 - **Environmental Protection**: Sets standards for air, water, and climate change.
@@ -79,15 +79,15 @@ EU citizens have certain rights and benefits:
 - **Responsibilities**:
   - Sets the EU’s overall political direction.
   - Defines the EU’s long-term priorities.
-- **Composition**: One head of state or government per member state, meeting twice a year.
+- **Composition**: One head of state or government per member state, meeting <entity><delete>twice a year</delete><mark>at least four times a year</mark></entity>.
 
 ---
 
-## **7. The European Economic and Monetary Affairs Council (ECOFIN)**
+## **7. The <entity><delete>European Economic and Monetary Affairs Council</delete><mark>Economic and Financial Affairs Council</mark></entity> (ECOFIN)**
 - **Role**: Focuses on economic and financial matters.
 - **Responsibilities**:
   - Coordinates economic policies.
-  - Manages the EU budget.
+  - <relation><delete>Manages the EU budget.</delete><mark>Helps adopt the EU budget jointly with the European Parliament.</mark></relation>
   - Oversees the eurozone.
 
 ---

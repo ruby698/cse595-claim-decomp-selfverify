@@ -1,6 +1,6 @@
 PROMPT: What is a Markov chain and how would you use one?
-MINUTES:
-NOTES:
+MINUTES: 2.76
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=1.25 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 1.51 + round2. 定义、全部公式、所有应用和矩阵每一步已核查；直接算得两日分布(0.72,0.28)。可数状态/齐次离散时间入门约定可接受；aperiodic不等于任意时刻可回返，旧纠正保留。 Sources: https://www.rle.mit.edu/rgallager/documents/6.262chap-vbv4.pdf ; https://courses.csail.mit.edu/6.856/21/Notes/n25-markov-chains.html ; https://numpy.org/doc/1.26/reference/random/generated/numpy.random.choice.html
 ==========
 A **Markov chain** is a mathematical system that undergoes transitions from one state to another according to certain probabilistic rules. The defining characteristic of a Markov chain is that the future state depends only on the current state and not on the sequence of events that preceded it. This is known as the **Markov property**.
 
@@ -79,7 +79,7 @@ Markov chains are used in a wide variety of applications, including:
 - **Stationary Distribution**: A probability distribution that remains unchanged over time. It is important in long-term behavior analysis.
 - **Absorbing States**: States that, once entered, cannot be left.
 - **Irreducible Chain**: A chain where all states communicate (i.e., you can get from any state to any other state).
-- **Periodic vs. Aperiodic**: A state is periodic if it can only be revisited at regular intervals; aperiodic if it can be revisited at any time.
+- **Periodic vs. Aperiodic**: A state is periodic if it can only be revisited at regular intervals; <contradictory><delete>aperiodic if it can be revisited at any time</delete><mark>aperiodic if the greatest common divisor of its possible positive return times is 1</mark></contradictory>.
 
 ---
 

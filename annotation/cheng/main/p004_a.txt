@@ -1,5 +1,5 @@
 PROMPT: Since when does Twilight Sparkle have wings?
-MINUTES:
-NOTES:
+MINUTES: 0.52
+NOTES: Reference: 2023-12-31. 独立第二轮26/26；先还原原文并冻结独立判断，再对比旧标签。 AI-assisted elapsed wall-clock round2=0.1 min (whole-session elapsed allocated by raw word count; not human annotator time); MINUTES=previous 0.42 + round2. S3E13/2013-02-16变alicorn；真实Sci-Twi及EG魔法翅膀存在，另一个Twilight和人类形态句按存在性陈述保留。两项旧标签正确。 Sources: https://tv.apple.com/gb/episode/magical-mystery-cure/umc.cmc.riwk5kavofpx1txif9nbvjcg ; https://investor.hasbro.com/static-files/72ff31c6-ecf5-466a-818c-d24c5a6ba513
 ==========
-Twilight Sparkle is a main character in the animated TV series 'My Little Pony: Friendship is Magic.' She is a unicorn pony. In the series, Twilight Sparkle does not have wings. However, there is another character named Twilight Sparkle in the spin-off series 'My Little Pony: Equestria Girls.' In Equestria Girls, Twilight Sparkle transforms into a human and has wings.
+Twilight Sparkle is a main character in the animated TV series 'My Little Pony: Friendship is Magic.' She is a <entity><delete>unicorn</delete><mark>alicorn</mark></entity> pony. In the series, Twilight Sparkle <relation><delete>does not have</delete><mark>has, from the season 3 finale onward,</mark></relation> wings. However, there is another character named Twilight Sparkle in the spin-off series 'My Little Pony: Equestria Girls.' In Equestria Girls, Twilight Sparkle transforms into a human and has wings.
