@@ -1,20 +1,20 @@
 PROMPT: Explain Abdul Taib Mahmud, including information about birth place, party
-MINUTES:
-NOTES:
+MINUTES: 50
+NOTES: Use facts through 2023. Taib was born in Miri in 1936, was Melanau, and studied law at the University of Adelaide. He was governor through 2023 and died in 2024. His wife was Ragad; he had four children with his first wife, Laila. Adenan Satem was his former brother-in-law, not his son.
 ==========
-Abdul Taib Mahmud is a Malaysian politician who served as the 7th Chief Minister of Sarawak from 1981 to 2014 and as the 4th Governor of Sarawak from 2014 to 2017. Here are some key facts about him:
+Abdul Taib Mahmud is a Malaysian politician who served as the <entity><delete>7th</delete><mark>4th</mark></entity> Chief Minister of Sarawak from 1981 to 2014 and as the <entity><delete>4th</delete><mark>7th</mark></entity> Governor of Sarawak from 2014 to <entity><delete>2017</delete><mark>the end of 2023</mark></entity>. Here are some key facts about him:
 
 **Early Life and Education:**
 
-Abdul Taib Mahmud was born on July 21, 1936, in Kuching, Sarawak, Malaysia. He is a member of the Kayan ethnic group. He attended St. Thomas' School in Kuching and later studied at the University of Singapore (now known as the National University of Singapore), where he earned a Bachelor of Arts degree in History and a Bachelor of Laws degree.
+Abdul Taib Mahmud was born on <entity><delete>July</delete><mark>May</mark></entity> 21, 1936, in <entity><delete>Kuching</delete><mark>Miri</mark></entity>, Sarawak, Malaysia. He is a member of the <entity><delete>Kayan</delete><mark>Melanau</mark></entity> ethnic group. He attended <entity><delete>St. Thomas' School</delete><mark>St. Joseph's Secondary School</mark></entity> in Kuching and later studied at the <entity><delete>University of Singapore (now known as the National University of Singapore)</delete><mark>University of Adelaide in Australia</mark></entity>, where he earned <unverifiable><delete>a Bachelor of Arts degree in History and </delete></unverifiable>a Bachelor of Laws degree.
 
 **Party Affiliation:**
 
-Abdul Taib Mahmud is a member of the Parti Pesaka Bumiputera Bersatu (PBB), which is a component party of the Barisan Nasional (BN) coalition. He is also a senior member of the United Malays National Organisation (UMNO), the dominant party in the BN coalition.
+Abdul Taib Mahmud is a member of the Parti Pesaka Bumiputera Bersatu (PBB), which <relation><delete>is a component party of the Barisan Nasional (BN) coalition</delete><mark>was a component party of the Barisan Nasional (BN) coalition until 2018 and is now part of Gabungan Parti Sarawak (GPS)</mark></relation>. <contradictory><delete>He is also a senior member of the United Malays National Organisation (UMNO)</delete></contradictory>, the dominant party in the BN coalition.
 
 **Political Career:**
 
-Abdul Taib Mahmud joined politics in the 1960s and became a member of the Sarawak State Legislative Assembly in 1969. He rose through the ranks and became the Chief Minister of Sarawak in 1981, a position he held for over 33 years. During his tenure, he implemented various development projects and policies to modernize Sarawak and improve the lives of its people. He also played a key role in the formation of the BN coalition and was a key figure in Malaysian politics for many years.
+Abdul Taib Mahmud joined politics in the 1960s and became a member of the Sarawak State Legislative Assembly in <entity><delete>1969</delete><mark>1963</mark></entity>. He rose through the ranks and became the Chief Minister of Sarawak in 1981, a position he held for <relation><delete>over</delete><mark>nearly</mark></relation> 33 years. During his tenure, he implemented various development projects and policies to modernize Sarawak and improve the lives of its people. <unverifiable><delete>He also played a key role in the formation of the BN coalition</delete></unverifiable> and was a key figure in Malaysian politics for many years.
 
 **Controversies and Criticisms:**
 
@@ -22,8 +22,8 @@ Abdul Taib Mahmud has been embroiled in several controversies and criticisms thr
 
 **Personal Life:**
 
-Abdul Taib Mahmud is married to Sharizat Abdul Khalid, a former Malaysian minister. He has five children, including his son, Jamilah Taib Murray, who has been involved in various business ventures and has been accused of corruption.
+<contradictory><delete>Abdul Taib Mahmud is married to Sharizat Abdul Khalid, a former Malaysian minister.</delete><mark>Taib was married to Ragad Waleed Alkurdi at the end of 2023.</mark></contradictory> He has <entity><delete>five</delete><mark>four</mark></entity> children, including his <relation><delete>son</delete><mark>daughter</mark></relation>, Jamilah Taib Murray, who has been involved in various business ventures and has been accused of corruption.
 
 **Retirement:**
 
-Abdul Taib Mahmud stepped down as Chief Minister of Sarawak in 2014 and was succeeded by his son, Adenan Satem. He was later appointed as the 4th Governor of Sarawak, a position he held until 2017.
+Abdul Taib Mahmud stepped down as Chief Minister of Sarawak in 2014 and was succeeded by his <relation><delete>son</delete><mark>former brother-in-law</mark></relation>, Adenan Satem. He was later appointed as the <entity><delete>4th</delete><mark>7th</mark></entity> Governor of Sarawak, a position he <relation><delete>held until 2017</delete><mark>still held at the end of 2023</mark></relation>.
