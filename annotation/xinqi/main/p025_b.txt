@@ -1,6 +1,6 @@
 PROMPT: How Warren Buffett define a great investment?
-MINUTES:
-NOTES:
+MINUTES: 1
+NOTES: "Price is what you pay; value is what you get" is from the 2008 Berkshire letter; the CNBC 2013 attribution and the added third sentence could not be found.
 ==========
 Warren Buffett, a renowned investor and CEO of Berkshire Hathaway, has defined a great investment in various ways over the years. However, he has consistently emphasized that a great investment should possess the following characteristics:
 
@@ -12,8 +12,8 @@ Warren Buffett, a renowned investor and CEO of Berkshire Hathaway, has defined a
 6. **Durable Competitive Advantage**: Buffett seeks companies with a durable competitive advantage, which is a moat that is difficult to replicate or erode over time.
 7. **Low Price**: Buffett is a value investor and looks for companies that are undervalued, with a low price relative to their intrinsic value.
 
-In a 2013 interview with CNBC, Buffett summarized his approach to investing by saying:
+<unverifiable><delete>In a 2013 interview with CNBC, Buffett summarized his approach to investing by saying:</delete></unverifiable>
 
-"Price is what you pay. Value is what you get. And if the price you pay is lower than the value you get, that's a good investment."
+"Price is what you pay. Value is what you get. <unverifiable><delete>And if the price you pay is lower than the value you get, that's a good investment.</delete></unverifiable>"
 
 In summary, Warren Buffett defines a great investment as one that possesses a sustainable competitive advantage (moat), generates high returns on equity, has strong free cash flow, good management, a solid balance sheet, a durable competitive advantage, and is undervalued relative to its intrinsic value.

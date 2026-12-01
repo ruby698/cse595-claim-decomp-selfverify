@@ -1,6 +1,6 @@
 PROMPT: Is Evolutionary Psychology an empirical science or is just people speculating about why humans are the way they are?
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: Only error: behavioral genetics (Galton, 19th c.) and comparative psychology (Darwin/Romanes era) predate EP and were not developed by EP researchers to answer criticisms.
 ==========
 Evolutionary Psychology (EP) is an interdisciplinary field that combines insights from evolutionary biology, psychology, anthropology, and sociology to understand human behavior and cognition. While it has been criticized for its methods and interpretations, EP is indeed an empirical science that relies on empirical evidence and testing of hypotheses.
 
@@ -18,7 +18,7 @@ However, EP is not without its challenges and criticisms. Some of the criticisms
 2. **Methodological limitations**: EP research often involves complex statistical analyses and theoretical interpretations, which can be subject to multiple interpretations and criticisms.
 3. **Cultural and social biases**: EP research may be influenced by cultural and social biases, which can affect the interpretation of data and the development of hypotheses.
 
-To address these criticisms, EP researchers have developed more rigorous methods and approaches, such as:
+To address these criticisms, EP researchers have <relation><delete>developed</delete><mark>drawn on</mark></relation> more rigorous methods and approaches, such as:
 
 1. **Behavioral genetics**: This field uses genetic data to study the heritability of human behavior and cognition, which can provide more direct evidence for the evolutionary origins of human behavior.
 2. **Comparative psychology**: This field compares the behavior and cognition of different species, including humans, to identify evolutionary patterns and adaptations.

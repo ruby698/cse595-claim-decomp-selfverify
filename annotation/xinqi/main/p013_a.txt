@@ -1,6 +1,6 @@
 PROMPT: How does the EU work?
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: Euro count judged at end of 2023 (20 members after Croatia joined on 1 Jan 2023; 21 in 2026).
 ==========
 The European Union (EU) is a political and economic union of 27 European countries that are located primarily in Europe. The EU is a unique organization that has its own institutions, laws, and policies, which are designed to promote peace, stability, and economic growth among its member states.
 
@@ -15,7 +15,7 @@ The European Union (EU) is a political and economic union of 27 European countri
 
 1. **European Parliament (EP):** The EP is the directly elected legislative body of the EU. It has 705 members, who are elected by the citizens of the EU for a five-year term.
 2. **European Council (EC):** The EC is a gathering of the heads of state or government of the EU member states. It sets the overall direction of the EU and makes key decisions on its policies.
-3. **Council of the European Union (Council):** The Council is a gathering of the ministers of the EU member states. It is responsible for implementing EU policies and laws.
+3. **Council of the European Union (Council):** The Council is a gathering of the ministers of the EU member states. It is responsible for <relation><delete>implementing</delete><mark>adopting (together with the European Parliament)</mark></relation> EU policies and laws.
 4. **European Commission (EC):** The EC is the executive body of the EU. It is responsible for proposing EU laws and policies, as well as enforcing EU laws and policies.
 5. **Court of Justice of the European Union (CJEU):** The CJEU is the highest court of the EU. It interprets EU laws and ensures that they are applied consistently across the EU.
 
@@ -32,7 +32,7 @@ The European Union (EU) is a political and economic union of 27 European countri
 
 1. **Single Market:** The EU has a single market, which allows the free movement of goods, services, capital, and people between member states.
 2. **Customs Union:** The EU has a customs union, which means that there are no tariffs or trade barriers between member states.
-3. **Monetary Policy:** The EU has a single currency, the euro, which is used by 19 member states.
+3. **Monetary Policy:** The EU has a single currency, the euro, which is used by <entity><delete>19</delete><mark>20</mark></entity> member states.
 4. **Justice and Home Affairs:** The EU has policies and laws on justice and home affairs, such as asylum, immigration, and policing.
 
 **Challenges and Controversies:**

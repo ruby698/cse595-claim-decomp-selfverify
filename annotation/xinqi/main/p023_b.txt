@@ -1,10 +1,10 @@
 PROMPT: Explain 11th Mississippi Infantry Monument, including information about location, municipality
-MINUTES:
-NOTES:
+MINUTES: 2
+NOTES: The monument is in Cumberland Township, Adams County. On July 2 the regiment rejoined its brigade in reserve. It took part in the charge on July 3.
 ==========
 The 11th Mississippi Infantry Monument is a historical monument located in the Gettysburg National Military Park, which is situated in Gettysburg, Pennsylvania, United States. 
 
-Gettysburg is the municipality where the monument is located.
+<entity><delete>Gettysburg</delete><mark>Cumberland Township</mark></entity> is the municipality where the monument is located.
 
 The 11th Mississippi Infantry Monument is one of many monuments within the park that commemorate the units that fought during the Battle of Gettysburg, which took place from July 1 to July 3, 1863. 
 

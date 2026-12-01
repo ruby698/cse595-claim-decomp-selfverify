@@ -1,29 +1,29 @@
 PROMPT: Explain Barny Cakes, including information about ingredient, country
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: According to the 2017 manufacturer fact sheet, the bear-shaped sponge snack originated in France in 1996, took the name Ourson de LU in 1999, and launched in the UK as Barny in 2013.
 ==========
-Barny Cakes are a type of fast food item that originated in the United Kingdom. They are similar to the American "Bacon Cheeseburger" but are often sold as a pre-made, frozen meal. The name "Barny Cakes" is a playful and informal way to refer to these items, which are typically made with a combination of ingredients that include:
+Barny Cakes are a type of <entity><delete>fast food item</delete><mark>bear-shaped filled sponge cake snack</mark></entity> that originated in <entity><delete>the United Kingdom</delete><mark>France</mark></entity>. <contradictory><delete>They are similar to the American "Bacon Cheeseburger" but are often sold as a pre-made, frozen meal.</delete></contradictory> <contradictory><delete>The name "Barny Cakes" is a playful and informal way to refer to these items, which are typically made with a combination of ingredients that include:</delete></contradictory>
 
 ### Ingredients:
-- **Breaded or battered chicken or beef patty**
-- **Cheese (often cheddar or a similar type)**
-- **Bacon**
-- **Buns or buns with a special sauce (sometimes a ketchup-based sauce)**
-- **Vegetables (like lettuce, tomato, and onion)**
-- **Mayonnaise or other condiments**
+- **<contradictory><delete>Breaded or battered chicken or beef patty</delete></contradictory>**
+- **<contradictory><delete>Cheese (often cheddar or a similar type)</delete></contradictory>**
+- **<contradictory><delete>Bacon</delete></contradictory>**
+- **<contradictory><delete>Buns or buns with a special sauce (sometimes a ketchup-based sauce)</delete></contradictory>**
+- **<contradictory><delete>Vegetables (like lettuce, tomato, and onion)</delete></contradictory>**
+- **<contradictory><delete>Mayonnaise or other condiments</delete></contradictory>**
 - **Seasonings and spices**
 
-The combination of these ingredients creates a hearty, savory meal that is popular for quick, convenient eating.
+<contradictory><delete>The combination of these ingredients creates a hearty, savory meal that is popular for quick, convenient eating.</delete></contradictory>
 
 ### Country of Origin:
-Barny Cakes are most commonly associated with the **United Kingdom**, particularly with fast food chains like **McDonald's** and **Wendy's**, which have served similar items under different names. However, the term "Barny Cakes" is not an official product name but rather a colloquial term used by customers to describe these types of burgers or sandwiches.
+Barny Cakes are most commonly associated with the **United Kingdom**, <contradictory><delete>particularly with fast food chains like **McDonald's** and **Wendy's**, which have served similar items under different names</delete></contradictory>. <contradictory><delete>However, the term "Barny Cakes" is not an official product name but rather a colloquial term used by customers to describe these types of burgers or sandwiches.</delete></contradictory>
 
-In the UK, the term "Barny Cakes" is often used in a humorous or affectionate way, similar to how "Bacon Cheeseburger" might be used in the US. It's not a specific brand or product but rather a descriptive term for a meal that includes bacon, cheese, and a patty.
+<contradictory><delete>In the UK, the term "Barny Cakes" is often used in a humorous or affectionate way, similar to how "Bacon Cheeseburger" might be used in the US.</delete></contradictory> <contradictory><delete>It's not a specific brand or product but rather a descriptive term for a meal that includes bacon, cheese, and a patty.</delete></contradictory>
 
 ### Summary:
-- **Type of Food**: Fast food burger or sandwich
-- **Ingredients**: Chicken or beef patty, cheese, bacon, bun, vegetables, condiments
-- **Country of Origin**: United Kingdom
-- **Description**: A hearty, savory meal often sold as a frozen or pre-made item, commonly associated with fast food chains.
+- **Type of Food**: <entity><delete>Fast food burger or sandwich</delete><mark>Bear-shaped filled sponge cake snack</mark></entity>
+- **Ingredients**: <contradictory><delete>Chicken or beef patty, cheese, bacon, bun, vegetables, condiments</delete></contradictory>
+- **Country of Origin**: <entity><delete>United Kingdom</delete><mark>France</mark></entity>
+- **Description**: <contradictory><delete>A hearty, savory meal often sold as a frozen or pre-made item, commonly associated with fast food chains.</delete></contradictory>
 
-If you're looking for a specific brand or product called "Barny Cakes," it might be a local or regional item, but the term is most commonly used in the UK to describe a bacon and cheese burger or similar dish.
+If you're looking for a specific brand or product called "Barny Cakes," it might be a local or regional item, but <contradictory><delete>the term is most commonly used in the UK to describe a bacon and cheese burger or similar dish</delete></contradictory>.

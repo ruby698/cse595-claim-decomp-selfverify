@@ -1,6 +1,6 @@
 PROMPT: How does the EU work?
-MINUTES:
-NOTES:
+MINUTES: 5
+NOTES: At the end of 2023, 20 member states used the euro. EU citizens residing in another member state have municipal voting rights there under the same conditions as its nationals. “Some member states” is read as a nonexclusive statement.
 ==========
 The European Union (EU) is a unique political and economic partnership between 27 European countries. It is one of the most complex and influential international organizations in the world. Here's a simplified explanation of how the EU works:
 
@@ -46,7 +46,7 @@ The EU uses a **qualified majority voting (QMV)** system in many areas, which me
 ## **3. Key Policies and Areas of Cooperation**
 The EU operates in several key areas, including:
 
-- **Economic and Monetary Union (EMU)**: 19 of the 27 member states use the **euro** as their currency.
+- **Economic and Monetary Union (EMU)**: <entity><delete>19</delete><mark>20</mark></entity> of the 27 member states use the **euro** as their currency.
 - **Single Market**: Allows the free movement of goods, services, people, and capital.
 - **Common Agricultural Policy (CAP)**: Supports farmers and rural areas.
 - **Environmental Protection**: Sets standards for air, water, and climate change.
@@ -79,15 +79,15 @@ EU citizens have certain rights and benefits:
 - **Responsibilities**:
   - Sets the EU’s overall political direction.
   - Defines the EU’s long-term priorities.
-- **Composition**: One head of state or government per member state, meeting twice a year.
+- **Composition**: One head of state or government per member state, meeting <entity><delete>twice a year</delete><mark>at least four times a year (at least twice every six months)</mark></entity>.
 
 ---
 
-## **7. The European Economic and Monetary Affairs Council (ECOFIN)**
+## **7. The <entity><delete>European Economic and Monetary Affairs Council</delete><mark>Economic and Financial Affairs Council</mark></entity> (ECOFIN)**
 - **Role**: Focuses on economic and financial matters.
 - **Responsibilities**:
   - Coordinates economic policies.
-  - Manages the EU budget.
+  - <relation><delete>Manages</delete><mark>Prepares and adopts (together with the European Parliament)</mark></relation> the EU budget.
   - Oversees the eurozone.
 
 ---
@@ -109,13 +109,13 @@ EU citizens have certain rights and benefits:
 ---
 
 ## **10. EU Citizens' Participation**
-- **European Citizens’ Initiative (ECI)**: Allows citizens to propose new legislation if they gather one million signatures from at least seven member states.
+- **European Citizens’ Initiative (ECI)**: Allows citizens to <relation><delete>propose new legislation</delete><mark>invite the European Commission to propose legislation</mark></relation> if they gather one million signatures from at least seven member states.
 - **EU elections**: Direct voting by citizens for the European Parliament.
 - **Public consultations**: The European Commission often seeks public input on new policies.
 
 ---
 
 ## **Summary**
-The EU is a complex but well-organized system that combines **democratic governance** with **supranational cooperation**. It is designed to promote peace, stability, and prosperity across Europe, while also addressing global challenges like climate change, trade, and security.
+The EU is a complex but <subjective><delete>well-organized</delete></subjective> system that combines **democratic governance** with **supranational cooperation**. It is designed to promote peace, stability, and prosperity across Europe, while also addressing global challenges like climate change, trade, and security.
 
 Would you like to know more about a specific aspect of the EU, such as its history, current issues, or member states?

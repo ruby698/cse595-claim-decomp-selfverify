@@ -1,6 +1,6 @@
 PROMPT: How Warren Buffett define a great investment?
-MINUTES:
-NOTES:
+MINUTES: 2
+NOTES: The 1977 shareholder letter supports the investment criteria in the final quotation. Its wording as a direct quotation could not be verified.
 ==========
 Warren Buffett, one of the most successful investors in history, has defined a great investment in terms of **long-term value creation** and **understanding of business fundamentals**. He emphasizes investing in businesses that are **simple, understandable, and have durable competitive advantages**—often referred to as a **"moat."**
 
@@ -28,14 +28,14 @@ A great investment is in a business with a **durable competitive advantage**—a
 
 He has said:
 
-> **"The best business is one that is a business with a moat that is wide enough to allow the owner to take a lot of money out of it and not be attacked."**
+> **<unverifiable><delete>"The best business is one that is a business with a moat that is wide enough to allow the owner to take a lot of money out of it and not be attacked."</delete></unverifiable>**
 
 ---
 
 ### **3. Strong Management**
 Buffett values **management quality** highly. He looks for companies with **intelligent, honest, and capable** leaders who act in the long-term interest of shareholders.
 
-> **"Price is what you pay. Value is what you get."** — He often says that **management** is the most important factor in determining whether a business is a great investment.
+> **"Price is what you pay. Value is what you get."** — <contradictory><delete>He often says that **management** is the most important factor in determining whether a business is a great investment.</delete></contradictory>
 
 ---
 
@@ -60,7 +60,7 @@ He focuses on **compounding returns** over time and avoids trying to time the ma
 ### **6. Return on Equity (ROE)**
 Buffett looks for companies with **high and consistent returns on equity (ROE)**. He prefers businesses that **reinvest earnings** and **generate strong returns** for shareholders.
 
-> **"We look for companies with high returns on equity, and we look for companies that have a history of paying dividends."**
+> **<unverifiable><delete>"We look for companies with high returns on equity, and we look for companies that have a history of paying dividends."</delete></unverifiable>**
 
 ---
 
@@ -83,7 +83,7 @@ A great investment is one that:
 ---
 
 ### **Quote from Buffett on Great Investments**
-> **"If you’re going to be an investor, you should look for businesses that are easy to understand, that have a long-term competitive advantage, and that have a strong management team."**
+> **<unverifiable><delete>"If you’re going to be an investor, you should look for businesses that are easy to understand, that have a long-term competitive advantage, and that have a strong management team."</delete></unverifiable>**
 
 ---
 

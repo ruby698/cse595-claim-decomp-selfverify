@@ -1,6 +1,6 @@
 PROMPT: What is an AGI?
-MINUTES:
-NOTES:
+MINUTES: 1
+NOTES: As of December 2023, general-purpose models already performed a range of tasks. Whether any existing system qualified as human-level AGI was a separate question.
 ==========
 **AGI** stands for **Artificial General Intelligence**. It refers to a type of artificial intelligence that possesses the ability to understand, learn, and apply knowledge across a wide range of tasks at a level comparable to or exceeding that of a human. Unlike **Narrow AI** (or **Weak AI**), which is designed for specific tasks (like facial recognition, language translation, or playing chess), AGI would have **general cognitive abilities** similar to human intelligence.
 
@@ -16,7 +16,7 @@ NOTES:
 - An AI that can learn to play any game it is introduced to, without prior training.
 
 ### Current Status:
-- **No AGI has been developed yet**. Current AI systems are all **Narrow AI**, meaning they are specialized for specific tasks.
+- **No AGI has been developed yet**. <contradictory><delete>Current AI systems are all **Narrow AI**, meaning they are specialized for specific tasks.</delete><mark>By the end of 2023, both task-specific systems and general-purpose models were in use.</mark></contradictory>
 - Research into AGI is ongoing, with many experts believing it is still decades away.
 - There are significant challenges in creating AGI, including understanding consciousness, developing human-like reasoning, and ensuring ethical and safe deployment.
 

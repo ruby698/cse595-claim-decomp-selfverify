@@ -1,6 +1,6 @@
 PROMPT: Is Evolutionary Psychology an empirical science or is just people speculating about why humans are the way they are?
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: Evolutionary psychology is a field of research. Individual hypotheses within the field can be tested and revised.
 ==========
 Evolutionary Psychology (EP) is generally considered an empirical science, although it has faced criticism and debate regarding its methodology and assumptions. Here's a balanced overview of where it stands in the scientific community:
 
@@ -40,7 +40,7 @@ Despite its empirical basis, EP has faced several criticisms:
 
 ### **Conclusion**
 
-**Evolutionary Psychology is an empirical science**, but it is not without its challenges. Like all scientific disciplines, it is a **working hypothesis** that is continually tested, refined, and sometimes revised. It is not simply "people speculating" about why humans are the way they are—it is a field that uses scientific methods to explore the evolutionary origins of human behavior and cognition.
+**Evolutionary Psychology is an empirical science**, but it is not without its challenges. <contradictory><delete>Like all scientific disciplines, it is a **working hypothesis** that is continually tested, refined, and sometimes revised.</delete><mark>Researchers in this field continually test, refine, and sometimes revise its hypotheses.</mark></contradictory> It is not simply "people speculating" about why humans are the way they are—it is a field that uses scientific methods to explore the evolutionary origins of human behavior and cognition.
 
 ---
 

@@ -1,10 +1,10 @@
 PROMPT: List all of the national parks in Hokkaido.
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: Hokkaido had six national parks at the end of 2023. Akan National Park was renamed Akan-Mashu National Park in 2017. Daisetsuzan was still the largest national park in Japan in 2023.
 ==========
-Hokkaido has several national parks that are worth visiting. Here are some of the national parks in Hokkaido:
+Hokkaido has several national parks that are <subjective><delete>worth visiting</delete></subjective>. Here are some of the national parks in Hokkaido:
 
-1. Akan National Park: This park is located in eastern Hokkaido and features lakes, mountains, and various wildlife.
+1. <entity><delete>Akan</delete><mark>Akan-Mashu</mark></entity> National Park: This park is located in eastern Hokkaido and features lakes, mountains, and various wildlife.
 
 2. Daisetsuzan National Park: Located in central Hokkaido, it is the largest national park in Japan and is known for its rugged mountain landscapes.
 
@@ -16,4 +16,4 @@ Hokkaido has several national parks that are worth visiting. Here are some of th
 
 6. Shiretoko National Park: Located in eastern Hokkaido, it is known for its rugged coastline, scenic hiking trails, and various wildlife, including brown bears and sea eagles.
 
-These national parks offer a range of outdoor activities and stunning natural scenery.
+These national parks offer a range of outdoor activities and <subjective><delete>stunning natural scenery</delete></subjective>.

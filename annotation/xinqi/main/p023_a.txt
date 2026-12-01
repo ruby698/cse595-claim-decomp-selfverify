@@ -1,20 +1,20 @@
 PROMPT: Explain 11th Mississippi Infantry Monument, including information about location, municipality
-MINUTES:
-NOTES:
+MINUTES: 7
+NOTES: The monument stands on West Confederate Avenue (Seminary Ridge) in Cumberland Township, Adams County, outside the borough of Gettysburg; the loose 'located in Gettysburg, Pennsylvania' is left unmarked, the explicit municipality claims are tagged.
 ==========
 The **11th Mississippi Infantry Monument** is a historical marker and memorial located in **Gettysburg, Pennsylvania**, near the site of the **Battle of Gettysburg**, which took place during the American Civil War (1861–1865). This monument honors the soldiers of the **11th Mississippi Infantry Regiment**, a unit that was part of the Confederate Army during the war.
 
 ### Location and Municipality
 
-- **Location:** The monument is situated along **Cemetery Hill**, near the **Harrisburg Pike** (also known as the **Harrisburg Road**), approximately **0.5 miles (0.8 km)** west of the **Gettysburg National Military Park Visitor Center**. It is near the **Gettysburg Battlefield**, which is a major historical site in Pennsylvania.
+- **Location:** The monument is situated along **<entity><delete>Cemetery Hill</delete><mark>Seminary Ridge</mark></entity>**, <entity><delete>near the **Harrisburg Pike** (also known as the **Harrisburg Road**)</delete><mark>on **West Confederate Avenue**</mark></entity>, approximately **<entity><delete>0.5 miles (0.8 km)</delete><mark>1.3 miles (2 km)</mark></entity>** west of the **Gettysburg National Military Park Visitor Center**. It is near the **Gettysburg Battlefield**, which is a major historical site in Pennsylvania.
   
-- **Municipality:** The monument is located in the town of **Gettysburg**, which is in **Franklin County**, Pennsylvania. Gettysburg is a small town with a rich Civil War history, and it is home to the **Gettysburg National Military Park**, the **Gettysburg Battlefield**, and the **Gettysburg National Cemetery**.
+- **Municipality:** The monument is located in <entity><delete>the town of **Gettysburg**</delete><mark>**Cumberland Township**</mark></entity>, which is in **<entity><delete>Franklin County</delete><mark>Adams County</mark></entity>**, Pennsylvania. Gettysburg is a small town with a rich Civil War history, and it is home to the **Gettysburg National Military Park**, the **Gettysburg Battlefield**, and the **Gettysburg National Cemetery**.
 
 ### About the 11th Mississippi Infantry Regiment
 
-The **11th Mississippi Infantry Regiment** was organized in **1861** and served in the **Confederate Army** during the Civil War. The regiment was part of the **First Mississippi Infantry** and was known for its service in several major battles, including the **Battle of Gettysburg**, where it was involved in the **Second Day's fighting** (July 2, 1863).
+The **11th Mississippi Infantry Regiment** was organized in **1861** and served in the **Confederate Army** during the Civil War. The regiment was part of the **<entity><delete>First Mississippi Infantry</delete><mark>Davis's Brigade</mark></entity>** and was known for its service in several major battles, including the **Battle of Gettysburg**, where it was involved in the **<entity><delete>Second Day's</delete><mark>Third Day's</mark></entity> fighting** (<entity><delete>July 2</delete><mark>July 3</mark></entity>, 1863).
 
-The regiment was commanded by **Colonel William H. H. H. Johnson** and was part of the **Second Mississippi Infantry** during the Battle of Gettysburg. The unit suffered heavy casualties during the battle, and many of its soldiers were buried on the battlefield.
+The regiment was commanded by **Colonel <entity><delete>William H. H. H. Johnson</delete><mark>Francis M. Green</mark></entity>** and was part of the **<entity><delete>Second Mississippi Infantry</delete><mark>Davis's Brigade</mark></entity>** during the Battle of Gettysburg. The unit suffered heavy casualties during the battle, and many of its soldiers were buried on the battlefield.
 
 ### The Monument
 
@@ -25,10 +25,10 @@ The monument is often visited by Civil War enthusiasts, historians, and school g
 ### Summary
 
 - **Name:** 11th Mississippi Infantry Monument  
-- **Location:** Cemetery Hill, Gettysburg, Pennsylvania  
-- **Municipality:** Gettysburg, Franklin County, Pennsylvania  
+- **Location:** <entity><delete>Cemetery Hill</delete><mark>Seminary Ridge (West Confederate Avenue)</mark></entity>, Gettysburg, Pennsylvania  
+- **Municipality:** <entity><delete>Gettysburg</delete><mark>Cumberland Township</mark></entity>, <entity><delete>Franklin County</delete><mark>Adams County</mark></entity>, Pennsylvania  
 - **Significance:** Honors the soldiers of the 11th Mississippi Infantry Regiment who fought in the Battle of Gettysburg  
 - **Type of Monument:** Stone marker  
 - **Maintained By:** National Park Service  
 
-This monument is a key part of the historical landscape of Gettysburg and provides a tangible connection to the events of the Civil War in the region.
+This monument is <subjective><delete>a key part of the historical landscape of Gettysburg</delete></subjective> and provides a tangible connection to the events of the Civil War in the region.

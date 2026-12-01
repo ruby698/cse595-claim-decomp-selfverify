@@ -1,20 +1,20 @@
 PROMPT: What was World War 2 about?
-MINUTES:
-NOTES:
+MINUTES: 4
+NOTES: The estimate of 70–85 million refers to deaths. Stalingrad is described as a turning point on the Eastern Front, where fighting continued into 1945.
 ==========
-World War II (1939–1945) was a global conflict involving most of the world's nations, organized into two opposing military alliances: the **Allies** and the **Axis**. The war was the most widespread and deadliest conflict in human history, with an estimated **70–85 million military and civilian casualties**.
+World War II (1939–1945) was a global conflict involving most of the world's nations, organized into two opposing military alliances: the **Allies** and the **Axis**. The war was the most widespread and deadliest conflict in human history, with an estimated **70–85 million military and civilian <entity><delete>casualties</delete><mark>deaths</mark></entity>**.
 
 ### **Main Causes and Key Events:**
 
 1. **Origins and Causes:**
    - **Rise of Fascism and Nazism:** The war began with the aggressive expansion of **Nazi Germany** under **Adolf Hitler**, who sought to overturn the Treaty of Versailles (which ended World War I) and establish a racially pure Aryan empire.
-   - **Appeasement:** Western powers (Britain and France) initially tried to appease Hitler by allowing territorial expansion (e.g., the annexation of Austria and Czechoslovakia) in hopes of avoiding war.
+   - **Appeasement:** Western powers (Britain and France) initially tried to appease Hitler by allowing territorial expansion (e.g., the annexation of Austria and <entity><delete>Czechoslovakia</delete><mark>the Sudetenland</mark></entity>) in hopes of avoiding war.
    - **Invasion of Poland (1939):** Germany invaded Poland on **September 1, 1939**, prompting Britain and France to declare war on Germany on **September 3, 1939**, marking the official start of the war.
 
 2. **Major Theaters of War:**
-   - **Europe:** The war in Europe was fought between the **Allies** (Britain, France, the Soviet Union, the United States, and others) and the **Axis** (Germany, Italy, and Japan).
+   - **Europe:** The war in Europe was fought between the **Allies** (Britain, France, the Soviet Union, the United States, and others) and the **Axis** (Germany, Italy, and <entity><delete>Japan</delete><mark>other European Axis states (Romania, Hungary, Bulgaria)</mark></entity>).
      - **Eastern Front:** A massive war between Nazi Germany and the Soviet Union, culminating in the **Battle of Stalingrad (1942–1943)**, a turning point in the war.
-     - **Western Front:** The **Battle of Britain** (1940) and the **Battle of Normandy (D-Day, 1944)** were key events in the Allied push to liberate Western Europe.
+     - **Western Front:** The **Battle of Britain** (1940) and the **Battle of Normandy (D-Day, 1944)** <relation><delete>were key events in the Allied push to liberate Western Europe</delete><mark>marked the defence of Britain and the Allied campaign to liberate Western Europe, respectively</mark></relation>.
    - **Asia-Pacific:** The war in the Pacific was fought between the **United States** and **Japan**, with major battles including **Pearl Harbor (1941)**, the **Battle of Midway (1942)**, and the **Battle of Iwo Jima (1945)**.
    - **North Africa and the Middle East:** The **North African Campaign** and the **Italian Campaign** were fought between Allied and Axis forces.
    - **Eastern Europe and the Balkans:** The war involved the **Soviet Union**, **Germany**, and **Italy**, with significant civilian suffering and atrocities, including the **Holocaust**.

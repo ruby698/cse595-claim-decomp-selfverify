@@ -1,6 +1,6 @@
 PROMPT: What was World War 2 about?
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: The appeasement passage refers to the lack of British or French military intervention. The Munich Agreement covered the Sudetenland. German forces occupied the Czech lands in March 1939.
 ==========
 World War 2 was a global conflict that lasted from 1939 to 1945. It was the deadliest war in human history, involving more than 30 countries and resulting in an estimated 50-80 million fatalities. The war was a complex and multifaceted conflict, but its main causes and key events can be summarized as follows:
 

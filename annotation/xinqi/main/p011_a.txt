@@ -1,19 +1,19 @@
 PROMPT: Explain AIDAluna, including information about length, power type
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: Speed 22.5 kn left unmarked: Port of Hamburg lists 22.5 kn, builder and Wikipedia 22 kn.
 ==========
 AIDAluna is a cruise ship owned and operated by AIDA Cruises, a subsidiary of Carnival Corporation. 
 
-The AIDAluna was built by the Italian shipbuilder Azienda Industriale Triestina (A.I.T.) in Trieste, Italy. It was launched in 2006 and has a gross tonnage of 69,203 tons.
+<contradictory><delete>The AIDAluna was built by the Italian shipbuilder Azienda Industriale Triestina (A.I.T.) in Trieste, Italy.</delete></contradictory> It was launched in <entity><delete>2006</delete><mark>2009</mark></entity> and has a gross tonnage of 69,203 tons.
 
 Some key details about AIDAluna include:
 
-1. Length: The ship has a length of 251.23 meters (824 ft 3 in) overall, with a beam of 32.2 meters (105 ft 8 in).
+1. Length: The ship has a length of <entity><delete>251.23</delete><mark>251.89</mark></entity> meters (<entity><delete>824 ft 3 in</delete><mark>826 ft 5 in</mark></entity>) overall, with a beam of 32.2 meters (105 ft 8 in).
 
-2. Power type: AIDAluna is powered by two diesel-electric propulsion systems, which provide a combined power output of 18,000 kW (24,000 hp). The ship has a top speed of 22.5 knots (41.7 km/h or 26 mph).
+2. Power type: AIDAluna is powered by two diesel-electric propulsion systems, which provide a combined power output of <entity><delete>18,000</delete><mark>25,000</mark></entity> kW (<entity><delete>24,000</delete><mark>34,000</mark></entity> hp). The ship has a top speed of 22.5 knots (41.7 km/h or 26 mph).
 
-3. Capacity: The ship has a capacity for 1,556 passengers (double occupancy) and 1,003 crew members.
+3. Capacity: The ship has a capacity for <entity><delete>1,556</delete><mark>2,050</mark></entity> passengers (double occupancy) and <entity><delete>1,003</delete><mark>607</mark></entity> crew members.
 
 4. Features: AIDAluna features a variety of onboard amenities, including restaurants, bars, a theater, a spa, a fitness center, a pool, and a range of recreational activities.
 
-The AIDAluna has undergone several refurbishments and renovations over the years, which have enhanced its onboard amenities and services. However, in 2020, the ship was sold to the Taiwanese company Global Dream Cruises, and it was renamed "Global Dream".
+The AIDAluna has undergone several refurbishments and renovations over the years, which have enhanced its onboard amenities and services. <contradictory><delete>However, in 2020, the ship was sold to the Taiwanese company Global Dream Cruises, and it was renamed "Global Dream".</delete></contradictory>

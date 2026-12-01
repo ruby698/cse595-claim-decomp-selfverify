@@ -1,19 +1,19 @@
 PROMPT: Explain AIDAluna, including information about length, power type
-MINUTES:
-NOTES:
+MINUTES: 7
+NOTES: The deck plan lists the Beach Bar on deck 11. The methanol reference in the fleet sustainability list is read as company-wide. AIDAluna used diesel-electric propulsion.
 ==========
-**AIDAluna** is a cruise ship operated by **AIDA Cruises**, which is part of the **TUI Group**. It is one of the most modern and luxurious ships in the AIDA fleet, known for its innovative design, diverse onboard experiences, and family-friendly atmosphere. Here's a detailed overview, including information about its **length** and **power type**:
+**AIDAluna** is a cruise ship operated by **AIDA Cruises**, which is part of the **<entity><delete>TUI Group</delete><mark>Carnival Corporation & plc</mark></entity>**. <contradictory><delete>It is one of the most modern and luxurious ships in the AIDA fleet</delete></contradictory>, known for its innovative design, diverse onboard experiences, and family-friendly atmosphere. Here's a detailed overview, including information about its **length** and **power type**:
 
 ---
 
 ### **1. Overview of AIDAluna**
 
-- **Operator**: AIDA Cruises (part of TUI Group)
-- **Launch Date**: April 2019
+- **Operator**: AIDA Cruises (part of <entity><delete>TUI Group</delete><mark>Carnival Corporation & plc</mark></entity>)
+- **Launch Date**: <entity><delete>April 2019</delete><mark>February 2009</mark></entity>
 - **Location**: Built in **Germany** (by Meyer Werft shipyard in Papenburg)
 - **Type**: Cruise ship
 - **Passenger Capacity**: Approximately **2,300 passengers**
-- **Crew**: Around **800 crew members**
+- **Crew**: Around **<entity><delete>800</delete><mark>607</mark></entity> crew members**
 - **Special Features**: 
   - Family-friendly amenities
   - Innovative design with open spaces and modern architecture
@@ -25,34 +25,34 @@ NOTES:
 
 ### **2. Length of AIDAluna**
 
-- **Length Overall (LOA)**: **270 meters (886 feet)**
+- **Length Overall (LOA)**: **<entity><delete>270</delete><mark>252</mark></entity> meters (<entity><delete>886</delete><mark>826</mark></entity> feet)**
 - **Beam (Width)**: **32 meters (105 feet)**
 - **Draft**: Approximately **7.5 meters (24.6 feet)**
 
-This makes AIDAluna one of the largest ships in the AIDA fleet and among the biggest in the cruise industry, offering a vast amount of space for passengers and activities.
+<contradictory><delete>This makes AIDAluna one of the largest ships in the AIDA fleet and among the biggest in the cruise industry, offering a vast amount of space for passengers and activities.</delete></contradictory>
 
 ---
 
 ### **3. Power Type and Propulsion**
 
-- **Propulsion System**: AIDAluna is powered by **dual-fuel engines**, which means it can run on both **methylene chloride (Methanol)** and **heavy fuel oil (HFO)**.
+- **Propulsion System**: <contradictory><delete>AIDAluna is powered by **dual-fuel engines**, which means it can run on both **methylene chloride (Methanol)** and **heavy fuel oil (HFO)**.</delete></contradictory>
 - **Environmental Compliance**: 
   - The ship is equipped with **scrubbers** to reduce sulfur emissions, helping to meet international environmental regulations.
-  - It also features **exhaust gas cleaning systems** to reduce particulate matter and nitrogen oxides.
-- **Efficiency**: The use of methanol as a fuel option allows the ship to operate more cleanly and with lower emissions, contributing to AIDA Cruises' sustainability goals.
+  - <unverifiable><delete>It also features **exhaust gas cleaning systems** to reduce particulate matter and nitrogen oxides.</delete></unverifiable>
+- **Efficiency**: <contradictory><delete>The use of methanol as a fuel option allows the ship to operate more cleanly and with lower emissions, contributing to AIDA Cruises' sustainability goals.</delete></contradictory>
 
 ---
 
 ### **4. Key Features and Amenities**
 
-- **Decks**: The ship has **13 decks**, with the main public areas located on the **lower decks** to provide a more open and spacious feel.
+- **Decks**: The ship has **13 decks**, <contradictory><delete>with the main public areas located on the **lower decks** to provide a more open and spacious feel</delete></contradictory>.
 - **Hotels**: AIDAluna offers a **variety of staterooms**, including standard cabins, suites, and family-friendly accommodations.
 - **Entertainment**: 
-  - A **water park** with slides and splash zones
+  - <contradictory><delete>A **water park** with slides and splash zones</delete></contradictory>
   - A **movie theater**
   - A **casino**
   - A **spa and wellness center**
-  - A **tropical beach club**
+  - A **<entity><delete>tropical beach club</delete><mark>Beach Bar</mark></entity>**
   - A **lido pool area**
 - **Dining**: 
   - Main restaurant
@@ -64,7 +64,7 @@ This makes AIDAluna one of the largest ships in the AIDA fleet and among the big
 
 ### **5. Itineraries and Destinations**
 
-AIDAluna operates on **European itineraries**, primarily sailing from **Copenhagen, Hamburg, and Barcelona**. It offers cruises to:
+<contradictory><delete>AIDAluna operates on **European itineraries**, primarily sailing from **Copenhagen, Hamburg, and Barcelona**.</delete></contradictory> It offers cruises to:
 - The **Mediterranean**
 - The **North Sea**
 - The **Baltic Sea**
@@ -75,7 +75,7 @@ AIDAluna operates on **European itineraries**, primarily sailing from **Copenhag
 
 ### **6. Sustainability and Innovation**
 
-AIDAluna is part of AIDA Cruises' **Sustainable Future** initiative, which includes:
+AIDAluna is part of AIDA Cruises' **<entity><delete>Sustainable Future</delete><mark>Green Cruising</mark></entity>** initiative, which includes:
 - Energy-efficient systems
 - Water recycling and treatment
 - Waste management and reduction programs
@@ -85,4 +85,4 @@ AIDAluna is part of AIDA Cruises' **Sustainable Future** initiative, which inclu
 
 ### **Summary**
 
-**AIDAluna** is a modern, large cruise ship with a length of **270 meters**, powered by **dual-fuel engines** that allow it to run on methanol and heavy fuel oil. It offers a wide range of amenities, is family-friendly, and incorporates eco-friendly technologies to reduce its environmental impact. It is one of the flagship ships in the AIDA fleet and is known for its innovative design and extensive onboard entertainment.
+**AIDAluna** is a modern, large cruise ship with a length of **<entity><delete>270</delete><mark>252</mark></entity> meters**, <contradictory><delete>powered by **dual-fuel engines** that allow it to run on methanol and heavy fuel oil</delete></contradictory>. It offers a wide range of amenities, is family-friendly, and incorporates eco-friendly technologies to reduce its environmental impact. <contradictory><delete>It is one of the flagship ships in the AIDA fleet</delete></contradictory> and is known for its innovative design and extensive onboard entertainment.

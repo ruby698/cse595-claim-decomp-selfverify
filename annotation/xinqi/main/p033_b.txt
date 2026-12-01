@@ -1,23 +1,23 @@
 PROMPT: Explain School of Business and Social Sciences at the Aarhus University, including information about city, country
-MINUTES:
-NOTES:
+MINUTES: 5
+NOTES: Programme names were checked against the 2023 Aarhus BSS undergraduate admissions list and the February 2023 master’s programme guide. International Business and Business Psychology were offered at master’s level.
 ==========
-The **School of Business and Social Sciences (SBSS)** at **Aarhus University** is one of the leading academic institutions in Denmark and one of the top business schools in Europe. Located in **Aarhus, Denmark**, the school is renowned for its interdisciplinary approach, combining business, economics, and social sciences with a strong emphasis on research and innovation.
+The **School of Business and Social Sciences (<entity><delete>SBSS</delete><mark>BSS</mark></entity>)** at **Aarhus University** is one of the leading academic institutions in Denmark and one of the top business schools in Europe. Located in **Aarhus, Denmark**, the school is renowned for its interdisciplinary approach, combining business, economics, and social sciences with a strong emphasis on research and innovation.
 
 ### Overview of the School
 
-- **Name**: School of Business and Social Sciences (SBSS)
-- **University**: Aarhus University (Aarhus University is the largest university in Denmark and one of the most prestigious in Northern Europe)
+- **Name**: School of Business and Social Sciences (<entity><delete>SBSS</delete><mark>BSS</mark></entity>)
+- **University**: Aarhus University (Aarhus University is the <entity><delete>largest</delete><mark>second-largest</mark></entity> university in Denmark and one of the most prestigious in Northern Europe)
 - **Location**: Aarhus, Denmark
-- **Founded**: 1928 (the university itself was established in 1928, and the school was later formed from its original business and social science departments)
-- **Website**: [https://www.sbs.aau.dk](https://www.sbs.aau.dk)
+- **Founded**: <entity><delete>1928</delete><mark>2011</mark></entity> (the university itself was established in 1928, and the school was later formed from its original business and social science departments)
+- **Website**: [<entity><delete>https://www.sbs.aau.dk</delete><mark>https://bss.au.dk</mark></entity>](<entity><delete>https://www.sbs.aau.dk</delete><mark>https://bss.au.dk</mark></entity>)
 
 ### Location: Aarhus, Denmark
 
 - **City**: Aarhus is the second-largest city in Denmark and the largest city in the **East Jutland region**.
 - **Country**: Denmark
 - **Population**: Approximately 300,000 (city proper), with a larger metropolitan area of about 1.1 million
-- **Characteristics**: Aarhus is known for its vibrant culture, green spaces, and innovation-driven economy. It is a hub for technology, design, and sustainability, and it is often referred to as the "greenest city in Europe."
+- **Characteristics**: Aarhus is known for its vibrant culture, green spaces, and innovation-driven economy. It is a hub for technology, design, and sustainability, and <unverifiable><delete>it is often referred to as the "greenest city in Europe."</delete></unverifiable>
 
 ### Academic Offerings
 
@@ -26,18 +26,18 @@ The School of Business and Social Sciences offers a wide range of undergraduate,
 - **Bachelor’s Programs**:
   - Business Administration
   - Economics
-  - Politics and Business
-  - Business Psychology
-  - International Business
+  - <invented><delete>Politics and Business</delete></invented>
+  - <invented><delete>Business Psychology</delete></invented>
+  - <invented><delete>International Business</delete></invented>
 
 - **Master’s Programs**:
   - MSc in Business Administration
   - MSc in Economics
   - MSc in International Business
   - MSc in Business Psychology
-  - MSc in Politics and Business
-  - MSc in Business Informatics
-  - MSc in International Business and Economics
+  - <invented><delete>MSc in Politics and Business</delete></invented>
+  - <invented><delete>MSc in Business Informatics</delete></invented>
+  - <invented><delete>MSc in International Business and Economics</delete></invented>
 
 - **PhD Programs**:
   - PhD in Business Administration
@@ -48,11 +48,11 @@ The School of Business and Social Sciences offers a wide range of undergraduate,
 
 The school is known for its high-quality research and has several internationally recognized research centers, including:
 
-- **Institute of Business and Management (IBM)**
-- **Institute of Economics and Business (IEB)**
-- **Institute of Social Sciences (ISS)**
+- **<invented><delete>Institute of Business and Management (IBM)</delete></invented>**
+- **<invented><delete>Institute of Economics and Business (IEB)</delete></invented>**
+- **<invented><delete>Institute of Social Sciences (ISS)</delete></invented>**
 
-These institutes conduct research in areas such as:
+<entity><delete>These institutes</delete><mark>Researchers at Aarhus BSS</mark></entity> conduct research in areas such as:
 
 - Corporate governance and sustainability
 - Economic policy and development
@@ -66,11 +66,11 @@ The school has a strong international orientation, with students and faculty fro
 
 ### Campus
 
-The SBSS is located on the **Aarhus University campus**, which is spread across several locations in Aarhus. The main campus includes the **Aarhus University Library**, the **Aarhus University Museum**, and various academic buildings. The business school's main buildings are located in the **Bella Center** and **Aarhus University's business district**, which is a hub for academic and business activity.
+The <entity><delete>SBSS</delete><mark>BSS</mark></entity> is located on the **Aarhus University campus**, which is spread across several locations in Aarhus. The main campus includes the **Aarhus University Library**, the **<entity><delete>Aarhus University Museum</delete><mark>Natural History Museum Aarhus</mark></entity>**, and various academic buildings. <contradictory><delete>The business school's main buildings are located in the **Bella Center** and **Aarhus University's business district**, which is a hub for academic and business activity.</delete></contradictory>
 
 ### Reputation and Rankings
 
-- The **Aarhus University Business School (AUBS)** is ranked among the **top 100 business schools globally** by several ranking systems, including **QS World University Rankings by Subject** and **Financial Times**.
+- The **<entity><delete>Aarhus University Business School (AUBS)</delete><mark>Aarhus BSS</mark></entity>** <unverifiable><delete>is ranked among the **top 100 business schools globally** by several ranking systems, including **QS World University Rankings by Subject** and **Financial Times**.</delete></unverifiable>
 - It is consistently ranked as one of the **best business schools in Scandinavia** and is known for its **research-led teaching** and **strong industry connections**.
 
 ### Conclusion

@@ -1,8 +1,8 @@
 PROMPT: Explain Barny Cakes, including information about ingredient, country
-MINUTES:
-NOTES:
+MINUTES: 2
+NOTES: Barny is a bear-shaped sponge snack. The answer conflates the brand with cakes decorated with Barney the Dinosaur. Statements about the dinosaur-themed cakes are judged on their own terms.
 ==========
-I couldn't find any information about "Barny Cakes." However, I suspect you might be referring to "Barny Cake" or "Barney Cakes," which are a type of sweet treat often associated with the popular children's character, Barney the Dinosaur.
+I couldn't find any information about "Barny Cakes." However, I suspect you might be referring to <entity><delete>"Barny Cake" or "Barney Cakes,"</delete><mark>Barney-themed cakes,</mark></entity> which are a type of sweet treat often associated with the popular children's character, Barney the Dinosaur.
 
 If that's the case, Barney Cakes are a type of cupcake or cake that features Barney's image on the packaging or design. They are usually made with a combination of ingredients such as:
 
