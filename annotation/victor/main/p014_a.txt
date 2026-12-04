@@ -1,6 +1,6 @@
 PROMPT: Why is white phosphorous so dangerous?
-MINUTES:
-NOTES:
+MINUTES: 7
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 White phosphorus (WP) is a highly toxic and volatile chemical element that has been used in various military applications, including incendiary devices, smoke screens, and illumination devices. Its dangers can be attributed to several factors:
 
@@ -8,8 +8,8 @@ White phosphorus (WP) is a highly toxic and volatile chemical element that has b
 2. **Toxicity**: White phosphorus is a potent poison that can cause severe burns, charring, and necrosis (tissue death) upon contact with skin. It can also cause systemic poisoning, leading to symptoms like nausea, vomiting, diarrhea, and abdominal pain.
 3. **Respiratory problems**: Inhaling white phosphorus fumes can cause severe respiratory issues, including bronchitis, pneumonia, and lung damage.
 4. **Ignition risk**: When white phosphorus comes into contact with oxygen, it ignites, releasing a large amount of heat and light. This can cause fires, explosions, and burns.
-5. **Persistent and bioaccumulative**: White phosphorus can persist in the environment for extended periods, contaminating soil, water, and air. It can also bioaccumulate in the food chain, posing a long-term risk to human health and the environment.
+5. **Persistent and bioaccumulative**: White phosphorus can persist in the environment for extended periods, contaminating soil, water, and air. <contradictory><delete>It can also bioaccumulate in the food chain, posing a long-term risk to human health and the environment.</delete></contradictory>
 6. **Lack of antidote**: There is no specific antidote for white phosphorus poisoning, making treatment challenging and often ineffective.
-7. **Long-term effects**: Exposure to white phosphorus has been linked to various long-term health effects, including cancer, reproductive issues, and neurological damage.
+7. **Long-term effects**: <unverifiable><delete>Exposure to white phosphorus has been linked to various long-term health effects, including cancer, reproductive issues, and neurological damage.</delete></unverifiable>
 
-Due to its high toxicity and volatility, the use of white phosphorus in military applications has been criticized and regulated by various international agreements, including the Chemical Weapons Convention.
+Due to its high toxicity and volatility, the use of white phosphorus in military applications has been criticized and regulated by various international agreements, including <entity><delete>the Chemical Weapons Convention</delete><mark>Protocol III of the Convention on Certain Conventional Weapons</mark></entity>.

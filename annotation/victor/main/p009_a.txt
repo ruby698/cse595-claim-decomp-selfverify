@@ -1,6 +1,6 @@
 PROMPT: What is the main difference between Star Wars and Star Trek? Is one more popular than the other? And which ones the best one according to you?
-MINUTES:
-NOTES:
+MINUTES: 6
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 **Main Difference:**
 
@@ -14,8 +14,8 @@ The main difference between Star Wars and Star Trek lies in their approach to sc
 
 Both franchises have their own dedicated fan bases, and it's difficult to say which one is more popular overall. However, here are some rough estimates based on box office performance and cultural impact:
 
-* Star Wars: The Star Wars franchise has grossed over $42 billion at the box office, with a dedicated fan base that spans generations. The franchise has also had a significant impact on popular culture, with references to Star Wars appearing in everything from music to memes.
-* Star Trek: The Star Trek franchise has grossed over $15 billion at the box office, with a dedicated fan base that is known for its passion and loyalty. While Star Trek may not have the same level of mainstream recognition as Star Wars, it has had a significant impact on science fiction and popular culture.
+* Star Wars: The Star Wars franchise has <entity><delete>grossed over $42 billion at the box office</delete><mark>grossed over $10 billion at the box office</mark></entity>, with a dedicated fan base that spans generations. The franchise has also had a significant impact on popular culture, with references to Star Wars appearing in everything from music to memes.
+* Star Trek: The Star Trek franchise has <entity><delete>grossed over $15 billion at the box office</delete><mark>grossed about $2 billion at the box office</mark></entity>, with a dedicated fan base that is known for its passion and loyalty. While Star Trek may not have the same level of mainstream recognition as Star Wars, it has had a significant impact on science fiction and popular culture.
 
 **Which one is the best?**
 

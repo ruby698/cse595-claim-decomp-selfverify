@@ -1,6 +1,6 @@
 PROMPT: Why is white phosphorous so dangerous?
-MINUTES:
-NOTES:
+MINUTES: 7
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 White phosphorus is highly dangerous due to a combination of its chemical properties, physical characteristics, and toxic effects on living organisms. Here's a detailed explanation of why it is so dangerous:
 
@@ -8,7 +8,7 @@ White phosphorus is highly dangerous due to a combination of its chemical proper
 
 ### 1. **High Reactivity and Flammability**
 - **Spontaneous Combustion**: White phosphorus ignites spontaneously in air at room temperature. It reacts violently with oxygen, leading to combustion without an external flame source.
-- **Flammability**: It is highly flammable and can ignite other materials easily. It can also burn in water, which makes it even more hazardous in certain environments.
+- **Flammability**: It is highly flammable and can ignite other materials easily. <contradictory><delete>It can also burn in water, which makes it even more hazardous in certain environments.</delete></contradictory>
 
 ---
 
@@ -22,7 +22,7 @@ White phosphorus is highly dangerous due to a combination of its chemical proper
 
 ### 3. **Lethal Dose and Long-Term Effects**
 - **Low Lethal Dose**: Even small amounts of white phosphorus can be fatal, especially when inhaled or ingested.
-- **Chronic Toxicity**: Prolonged exposure can lead to chronic health issues, including liver and kidney failure, neurological damage, and increased cancer risk.
+- **Chronic Toxicity**: Prolonged exposure can lead to chronic health issues, including liver and kidney failure, neurological damage, and <unverifiable><delete>increased cancer risk.</delete></unverifiable>
 - **Poisoning from Ingestion**: It can also be used as a poison, as seen in historical cases where it was used in suicide or murder.
 
 ---
@@ -35,13 +35,13 @@ White phosphorus is highly dangerous due to a combination of its chemical proper
 
 ### 5. **Military Use and Ethical Concerns**
 - **Use in Warfare**: White phosphorus is used in military applications (e.g., smoke screens, incendiary devices) due to its bright orange flame and ability to create smoke. However, its use is controversial due to its potential to cause severe burns and harm civilians.
-- **UN Regulation**: The United Nations has classified white phosphorus as a chemical weapon in some contexts, though it is not universally banned under international law. Its use in warfare is often debated due to its potential to cause non-lethal but severe injuries.
+- **UN Regulation**: <contradictory><delete>The United Nations has classified white phosphorus as a chemical weapon in some contexts, though it is not universally banned under international law.</delete></contradictory> Its use in warfare is often debated due to its potential to cause non-lethal but severe injuries.
 
 ---
 
 ### 6. **Chemical Structure and Reactivity**
 - **Phosphorus Allotropes**: White phosphorus is one of the several allotropes of phosphorus. It has a tetrahedral molecular structure and is highly unstable compared to other forms like red or black phosphorus.
-- **High Energy Content**: Its high reactivity and energy content make it a powerful oxidizer and fuel, contributing to its dangerous nature.
+- **High Energy Content**: Its high reactivity and energy content make it <entity><delete>a powerful oxidizer</delete><mark>a combustible material</mark></entity> and fuel, contributing to its dangerous nature.
 
 ---
 

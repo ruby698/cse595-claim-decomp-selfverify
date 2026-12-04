@@ -1,6 +1,6 @@
 PROMPT: Which languages are spoken in Costa Rica?
-MINUTES:
-NOTES:
+MINUTES: 5
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 Costa Rica is a multilingual country in Central America, and the languages spoken there reflect its diverse cultural and historical background. The main languages spoken in Costa Rica are:
 
@@ -12,10 +12,10 @@ Costa Rica is a multilingual country in Central America, and the languages spoke
    - **Maleku**
    - **Térraba**
    - **Brunca**
-   - **Lincubir**
-   - **Barva**
+   - <invented><delete>**Lincubir**</delete></invented>
+   - <invented><delete>**Barva**</delete></invented>
    - **Boruca**
-   - **Munduruku** (though this is more commonly associated with Brazil, it is also spoken by some groups in Costa Rica)
+   - <contradictory><delete>**Munduruku** (though this is more commonly associated with Brazil, it is also spoken by some groups in Costa Rica)</delete></contradictory>
 
    These languages are often spoken in rural areas and are part of the cultural heritage of the indigenous communities.
 

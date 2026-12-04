@@ -1,6 +1,6 @@
 PROMPT: Explain Antares (rocket), including information about final flight, launch site
-MINUTES:
-NOTES:
+MINUTES: 8
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 **Antares Rocket Overview**
 
@@ -8,19 +8,19 @@ NOTES:
 The **Antares rocket** is a two-stage launch vehicle developed by **Northrop Grumman** (formerly Orbital ATK) for the U.S. space agency **NASA** and commercial satellite launches. It was primarily used to transport cargo to the **International Space Station (ISS)** as part of the **Commercial Resupply Services (CRS) program**. Antares was also used for other satellite missions, including the **Cygnus spacecraft**.
 
 **Key Features:**
-- **Propulsion:** Antares uses **RD-181** engines (Russian design, licensed for use in the U.S.) on the first stage and **Castor 5** solid rocket motors on the second stage.
+- **Propulsion:** Antares uses **RD-181** engines (Russian design, licensed for use in the U.S.) on the first stage and <entity><delete>**Castor 5**</delete><mark>**Castor 30XL**</mark></entity> solid rocket motors on the second stage.
 - **Payload Capacity:** It can carry up to **6.5 metric tons** to Low Earth Orbit (LEO).
-- **Launch Vehicles:** The rocket was available in two versions: **Antares 110** (with a single RD-181 engine) and **Antares 130** (with two RD-181 engines).
+- **Launch Vehicles:** The rocket was available in two versions: **Antares 110** <contradictory><delete>(with a single RD-181 engine) and **Antares 130** (with two RD-181 engines)</delete></contradictory>.
 
 ---
 
 **Final Flight of Antares**
 
 **Last Launch:**
-The **final flight of the Antares rocket** took place on **December 5, 2023**, from **NASA’s Wallops Flight Facility** in **Virginia**. This mission, designated **NG-21**, carried the **Cygnus spacecraft** to the **International Space Station (ISS)**.
+The <relation><delete>**final flight of the Antares rocket**</delete><mark>**final flight of the Antares 230+ configuration**</mark></relation> took place on <entity><delete>**December 5, 2023**</delete><mark>**August 1, 2023**</mark></entity>, from **NASA’s Wallops Flight Facility** in **Virginia**. This mission, designated <entity><delete>**NG-21**</delete><mark>**NG-19**</mark></entity>, carried the **Cygnus spacecraft** to the **International Space Station (ISS)**.
 
 **Mission Details:**
-- **Payload:** The Cygnus spacecraft delivered **5,000 pounds (2,268 kg)** of cargo, including **science experiments**, **spacewalk equipment**, and **supplies for the crew**.
+- **Payload:** The Cygnus spacecraft delivered <entity><delete>**5,000 pounds (2,268 kg)**</delete><mark>**over 8,300 pounds (about 3,700 kg)**</mark></entity> of cargo, including **science experiments**, **spacewalk equipment**, and **supplies for the crew**.
 - **Purpose:** The mission supported ongoing research and operations aboard the ISS, including experiments in **microgravity**, **biotechnology**, and **materials science**.
 - **Outcome:** The Cygnus spacecraft successfully docked with the ISS, marking the **last mission** for the Antares rocket. The spacecraft remained at the station for several months before being deorbited and burned up in the atmosphere.
 
@@ -44,7 +44,7 @@ The **final flight of the Antares rocket** took place on **December 5, 2023**, f
 
 **Legacy and Transition:**
 
-With the final flight of Antares, Northrop Grumman has transitioned to using the **NG-22** mission, which will use the **newly developed** **NG-22** spacecraft, now part of the **Northrop Grumman Cygnus** family, launched on **United Launch Alliance (ULA)** rockets, specifically the **Atlas V**.
+<contradictory><delete>With the final flight of Antares, Northrop Grumman has transitioned to using the **NG-22** mission, which will use the **newly developed** **NG-22** spacecraft, now part of the **Northrop Grumman Cygnus** family, launched on **United Launch Alliance (ULA)** rockets, specifically the **Atlas V**.</delete></contradictory>
 
 This marks the end of the Antares rocket’s operational history, but its legacy remains in the **successful resupply missions** to the ISS and the **advancements in commercial spaceflight**.
 

@@ -1,5 +1,5 @@
 PROMPT: Briefly summarize the history of Expedia Group in a few sentences.
-MINUTES:
-NOTES:
+MINUTES: 5
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
-Expedia Group was founded in 1996 as a travel booking website, initially focusing on hotel reservations. It quickly expanded to include flights, car rentals, and vacation packages, becoming one of the largest online travel agencies. The company went public in 2000 and has since grown through acquisitions, including Kayak, Priceline, and Booking.com, solidifying its position as a global leader in travel technology and services.
+Expedia Group was founded in 1996 as a travel booking website, <unverifiable><delete>initially focusing on hotel reservations.</delete></unverifiable> It quickly expanded to include flights, car rentals, and vacation packages, becoming one of the largest online travel agencies. The company went public in <entity><delete>2000</delete><mark>1999</mark></entity> and has since grown through acquisitions, including <contradictory><delete>Kayak, Priceline, and Booking.com</delete></contradictory>, solidifying its position as a global leader in travel technology and services.

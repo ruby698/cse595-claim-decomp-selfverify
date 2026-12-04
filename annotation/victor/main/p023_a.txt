@@ -1,24 +1,24 @@
 PROMPT: Explain 11th Mississippi Infantry Monument, including information about location, municipality
-MINUTES:
-NOTES:
+MINUTES: 6
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 The **11th Mississippi Infantry Monument** is a historical marker and memorial located in **Gettysburg, Pennsylvania**, near the site of the **Battle of Gettysburg**, which took place during the American Civil War (1861–1865). This monument honors the soldiers of the **11th Mississippi Infantry Regiment**, a unit that was part of the Confederate Army during the war.
 
 ### Location and Municipality
 
-- **Location:** The monument is situated along **Cemetery Hill**, near the **Harrisburg Pike** (also known as the **Harrisburg Road**), approximately **0.5 miles (0.8 km)** west of the **Gettysburg National Military Park Visitor Center**. It is near the **Gettysburg Battlefield**, which is a major historical site in Pennsylvania.
+- **Location:** The monument is situated along <entity><delete>**Cemetery Hill**</delete><mark>**West Confederate Avenue on Seminary Ridge**</mark></entity>, <contradictory><delete>near the **Harrisburg Pike** (also known as the **Harrisburg Road**), approximately **0.5 miles (0.8 km)** west of the **Gettysburg National Military Park Visitor Center**</delete></contradictory>. It is near the **Gettysburg Battlefield**, which is a major historical site in Pennsylvania.
   
-- **Municipality:** The monument is located in the town of **Gettysburg**, which is in **Franklin County**, Pennsylvania. Gettysburg is a small town with a rich Civil War history, and it is home to the **Gettysburg National Military Park**, the **Gettysburg Battlefield**, and the **Gettysburg National Cemetery**.
+- **Municipality:** The monument is located in the town of **Gettysburg**, which is in <entity><delete>**Franklin County**</delete><mark>**Adams County**</mark></entity>, Pennsylvania. Gettysburg is a small town with a rich Civil War history, and it is home to the **Gettysburg National Military Park**, the **Gettysburg Battlefield**, and the **Gettysburg National Cemetery**.
 
 ### About the 11th Mississippi Infantry Regiment
 
-The **11th Mississippi Infantry Regiment** was organized in **1861** and served in the **Confederate Army** during the Civil War. The regiment was part of the **First Mississippi Infantry** and was known for its service in several major battles, including the **Battle of Gettysburg**, where it was involved in the **Second Day's fighting** (July 2, 1863).
+The **11th Mississippi Infantry Regiment** was organized in **1861** and served in the **Confederate Army** during the Civil War. <contradictory><delete>The regiment was part of the **First Mississippi Infantry**</delete></contradictory> and was known for its service in several major battles, including the **Battle of Gettysburg**, where it was involved in the **Second Day's fighting** (July 2, 1863).
 
-The regiment was commanded by **Colonel William H. H. H. Johnson** and was part of the **Second Mississippi Infantry** during the Battle of Gettysburg. The unit suffered heavy casualties during the battle, and many of its soldiers were buried on the battlefield.
+The regiment was commanded by <entity><delete>**Colonel William H. H. H. Johnson**</delete><mark>**Colonel Francis M. Green**</mark></entity> and was part of the <entity><delete>**Second Mississippi Infantry**</delete><mark>**Davis' Brigade, Heth's Division, A.P. Hill's Corps**</mark></entity> during the Battle of Gettysburg. The unit suffered heavy casualties during the battle, and many of its soldiers were buried on the battlefield.
 
 ### The Monument
 
-The **11th Mississippi Infantry Monument** is a **stone marker** that stands near the site where the regiment was stationed during the battle. It is part of the **Gettysburg National Military Park** and is maintained by the **National Park Service**.
+The **11th Mississippi Infantry Monument** is a <entity><delete>**stone marker**</delete><mark>**monument**</mark></entity> that stands near the site where the regiment was stationed during the battle. It is part of the **Gettysburg National Military Park** and is maintained by the **National Park Service**.
 
 The monument is often visited by Civil War enthusiasts, historians, and school groups who are interested in learning more about the soldiers who fought and died in the Battle of Gettysburg. It serves as a reminder of the sacrifices made by the soldiers of the 11th Mississippi Infantry and other units during the Civil War.
 

@@ -1,10 +1,10 @@
 PROMPT: Explain AIDS (journal), including information about country, publisher
-MINUTES:
-NOTES:
+MINUTES: 6
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 AIDS (journal) is a peer-reviewed medical journal that publishes original research articles, review articles, and other scientific contributions related to the field of HIV/AIDS. 
 
-The AIDS journal was first published in 1987 by the International AIDS Society (IAS) in collaboration with the Lancet. The journal is now published by the Elsevier on behalf of the IAS.
+The AIDS journal was first published in 1987 by the International AIDS Society (IAS) <invented><delete>in collaboration with the Lancet.</delete></invented> The journal is now published by <entity><delete>the Elsevier</delete><mark>Wolters Kluwer (Lippincott Williams & Wilkins)</mark></entity> on behalf of the IAS.
 
 AIDS is an English-language journal that provides in-depth coverage of all aspects of HIV/AIDS research, including the biology of the virus, its pathogenesis, the immune response to infection, and the development of new treatments and prevention strategies.
 

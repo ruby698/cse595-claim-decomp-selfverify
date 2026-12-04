@@ -1,12 +1,12 @@
 PROMPT: List of indigenous languages and their language families recognized by the Mexico Government
-MINUTES:
-NOTES:
+MINUTES: 15
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
-According to the Mexican government's recognition, there are 68 indigenous languages in Mexico. Here's a list of some of the indigenous languages and their language families:
+According to the Mexican government's recognition, there are <entity><delete>68 indigenous languages</delete><mark>68 linguistic groupings (with 364 variants)</mark></entity> in Mexico. Here's a list of some of the indigenous languages and their language families:
 
 **Language Families:**
 
-1. **Oto-Manguean** (over 30 languages)
+1. **Oto-Manguean** (<entity><delete>over 30 languages</delete><mark>18 linguistic groupings</mark></entity>)
    * Zapotec (7 languages: Zapotec de San Baltazar Chichicapam, Zapotec de San Juan Guelavía, Zapotec de San Lucas Quiaviní, Zapotec de San Mateo Peñasco, Zapotec de San Vicente Lachixío, Zapotec de Tilquiápam, Zapotec de Yatzachi)
    * Mixtec (11 languages: Mixteco de Ayutla, Mixteco de Coixtlahuaca, Mixteco de Ocotepec, Mixteco de San Pedro y San Pablo Ayutla, Mixteco de San Pedro y San Pablo Teozacoalco, Mixteco de San Vicente Lachixío, Mixteco de Silacayoápam, Mixteco de Tezoatlán de Segura y Mora, Mixteco de Tlaxiaco, Mixteco de Yoloxóchitl, Mixteco de Yucundaa)
    * Mazatec (8 languages: Mazateco de Huautla, Mazateco de Ixcatlán, Mazateco de Jalapa de Díaz, Mazateco de San Antonio Huitepec, Mazateco de San Felipe Usila, Mazateco de San Gabriel Mixtepec, Mazateco de San Juan Coatzospan, Mazateco de San Lucas Ojitlán)
@@ -18,7 +18,7 @@ According to the Mexican government's recognition, there are 68 indigenous langu
    * Ixcateco (1 language: Ixcateco de Ixcatepec)
    * Mazatec de San Pedro y San Pablo Ayutla (1 language: Mazateco de San Pedro y San Pablo Ayutla)
 
-2. **Mayan** (8 languages)
+2. **Mayan** (<entity><delete>8 languages</delete><mark>20 linguistic groupings</mark></entity>)
    * Yucatec Maya (1 language)
    * Chol (2 languages: Chol de Tila, Chol de Tumbala)
    * Tojolabal (1 language)
@@ -28,23 +28,23 @@ According to the Mexican government's recognition, there are 68 indigenous langu
    * Mame (1 language)
    * K'iche' (1 language)
 
-3. **Totonac-Tepehua** (6 languages)
+3. **Totonac-Tepehua** (<entity><delete>6 languages</delete><mark>2 linguistic groupings</mark></entity>)
    * Totonac (2 languages: Totonaco de Misantla, Totonaco de Teotitlán)
    * Tepehua (2 languages: Tepehua de Huayacocotla, Tepehua de Huayacocotla)
    * Totonac de Teotitlán (1 language)
    * Totonac de Oluta (1 language)
 
-4. **Zoquean** (4 languages)
+4. <entity><delete>**Zoquean** (4 languages)</delete><mark>**Mixe-Zoquean** (7 linguistic groupings)</mark></entity>
    * Zoque (3 languages: Zoque de Copainalá, Zoque de Copainalá, Zoque de Rayón)
    * Chimalapa Zoque (1 language)
 
-5. **Huave** (2 languages)
+5. **Huave** (<entity><delete>2 languages</delete><mark>1 linguistic grouping</mark></entity>)
    * Huave (2 languages: Huave de San Francisco del Mar, Huave de Santa María Zacatepec)
 
 6. **Corachol** (1 language)
    * Cora (1 language)
 
-7. **Uto-Aztecan** (6 languages)
+7. **Uto-Aztecan** (<entity><delete>6 languages</delete><mark>11 linguistic groupings</mark></entity>)
    * Huichol (1 language)
    * Tepehuano del Norte (1 language)
    * Tepehuano del Sur (1 language)
@@ -52,11 +52,11 @@ According to the Mexican government's recognition, there are 68 indigenous langu
    * Tepehuano del Oeste (1 language)
    * Tepehuano del Sur (1 language)
 
-8. **Tarahumara** (1 language)
+8. <entity><delete>**Tarahumara** (1 language)</delete><mark>**Uto-Aztecan** (including Rar?muri)</mark></entity>
    * Rarámuri (1 language)
 
-9. **Kadayan** (1 language)
-   * Kadayan (1 language)
+9. <invented><delete>**Kadayan** (1 language)
+   * Kadayan (1 language)</delete></invented>
 
 10. **Other languages** (6 languages)
     * Tarahumara (1 language)

@@ -1,6 +1,6 @@
 PROMPT: What is the main difference between Star Wars and Star Trek? Is one more popular than the other? And which ones the best one according to you?
-MINUTES:
-NOTES:
+MINUTES: 6
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 The main difference between **Star Wars** and **Star Trek** lies in their **genres, themes, and storytelling styles**, even though both are science fiction franchises that explore space, technology, and humanity. Here's a breakdown of the key differences, popularity, and a personal perspective on which might be considered "better."
 
@@ -16,7 +16,7 @@ The main difference between **Star Wars** and **Star Trek** lies in their **genr
 | **Tone** | More dramatic, emotional, and mythic | More intellectual, philosophical, and optimistic |
 | **Characters** | Heroes like Luke, Vader, and Rey; focus on personal journeys and legacy | Characters like Picard, Spock, and Kirk; focus on teamwork and moral dilemmas |
 | **Technology** | Lightsabers, droids, and the Force | Warp drives, phasers, and advanced alien tech |
-| **Storytelling** | More episodic, with a mythic structure (e.g., the Hero’s Journey) | More serialized, with a focus on long-term story arcs and moral complexity |
+| **Storytelling** | <relation><delete>More episodic</delete><mark>More serialized</mark></relation>, with a mythic structure (e.g., the Hero’s Journey) | <relation><delete>More serialized</delete><mark>More episodic</mark></relation>, with a focus on long-term story arcs and moral complexity |
 
 ---
 

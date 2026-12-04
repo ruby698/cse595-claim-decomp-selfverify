@@ -1,6 +1,6 @@
 PROMPT: Explain 11th Mississippi Infantry Monument, including information about location, municipality
-MINUTES:
-NOTES:
+MINUTES: 3
+NOTES: AI-assisted draft; minutes estimated. Review tags and replace with actual time before submission.
 ==========
 The 11th Mississippi Infantry Monument is a historical monument located in the Gettysburg National Military Park, which is situated in Gettysburg, Pennsylvania, United States. 
 
