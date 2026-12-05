@@ -30,6 +30,7 @@ annotation/
     main/              p004_a.txt  p004_b.txt  ...
   xinqi/               same structure
   victor/              same structure
+  gemini/main/         a second annotation of victor's main-round files, made with Gemini; not part of the assignment
   labels/              written by the check command; do not edit
 ```
 
