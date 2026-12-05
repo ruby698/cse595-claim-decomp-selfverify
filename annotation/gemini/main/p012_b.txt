@@ -34,7 +34,7 @@ According to the Mexican government's recognition, there are 68 indigenous langu
    * <invented><delete>Totonac de Teotitlán</delete><mark>Repeated error: no Totonac variety of Teotitlán exists</mark></invented> (1 language)
    * <contradictory><delete>Totonac de Oluta</delete><mark>Oluta speaks Oluta Popoluca (Oluteco), a Mixe-Zoquean language, not Totonac</mark></contradictory> (1 language)
 
-<entity><delete>4</delete><mark>7 INALI groupings (19 variants)</mark></entity>. **<entity><delete>Zoquean</delete><mark>Mixe-Zoquean</mark></entity>** (4 languages)
+4. **<entity><delete>Zoquean</delete><mark>Mixe-Zoquean</mark></entity>** (<entity><delete>4</delete><mark>7 INALI groupings (19 variants)</mark></entity> languages)
    * Zoque (<entity><delete>3</delete><mark>8 INALI variants (5 ISO 639-3 Zoque languages)</mark></entity> languages: Zoque de Copainalá, Zoque de Copainalá, Zoque de Rayón)
    * Chimalapa Zoque (1 language)
 

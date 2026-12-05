@@ -5,6 +5,7 @@
     python src/align.py --source fava   # the FAVA responses: write results/alignment/fava_*.jsonl
     python src/align.py --show-unsure   # print the pairs that the rules could not settle
     python src/align.py --without gemini   # our responses without annotation/labels/gemini.jsonl
+    python src/align.py --extractor qwen3-8b   # the claims of another extractor (src/extract_mlx.py)
 
 For our responses it reads annotation/labels/*.jsonl and
 results/claims/veriscore/new.jsonl; for FAVA it reads
@@ -13,6 +14,10 @@ It writes two files for the responses that have labels:
 
     results/alignment/<source>_claims.jsonl   one line per claim: true or false, and why
     results/alignment/<source>_spans.jsonl    one line per error span: kept, corrected, or dropped
+
+With --extractor NAME the claims come from results/claims/NAME/ and the files
+are called <source>_NAME_claims.jsonl and <source>_NAME_spans.jsonl. A line of
+review.jsonl belongs to VeriScore's extractor unless it has "extractor": NAME.
 
 A claim "carries" a span when it states the marked error. A claim is false for
 an annotator if it carries at least one of that annotator's spans, and `label`
@@ -57,9 +62,10 @@ Some pairs are marked `unsure` and left for a reader to decide:
   when the span has no claim at all (a verbose claim about one table row).
 
 The last three kinds are raised only if the decision could change the span's
-status or, for our responses, the claim's label; FAVA's claim labels are not
-used. A decision is recorded in results/alignment/review.jsonl, one line per
-pair:
+status or the claim's label. The claim labels are used only for our responses
+with VeriScore's extractor, so everywhere else only the span's status counts.
+
+A decision is recorded in results/alignment/review.jsonl, one line per pair:
 
     {"response_id": ..., "annotator": ..., "span_index": ..., "claim_index": ..., "carried": true, "by": ...}
 
@@ -67,13 +73,24 @@ A pair in which the claim states the correction instead has "carried": false
 and "corrected": true. The file is read if it exists and overrides the rules.
 Without an entry, an unsure pair counts as not carried. `by` names who decided:
 "claude" read the pair; "codex+gemini" is the joint answer of the two judges of
-scripts/check_alignment.py for a span in their sample.
+scripts/check_alignment.py for a span in their sample. The file can also hold
+a pair that the rules did not raise. A spot check found such pairs: a short
+span that is a whole list item or a table cell, and a claim that has its words
+but none of the other words of its line. For each extractor, every claim that
+has all the words of a short span without a claim was then read. FAVA's
+released text has lost its line breaks, so the rules cannot see that a span is
+an item of a list. After the judges' second check, the 113 FAVA spans that
+start a list item and that the rules called kept were read as well.
 
 The decisions follow these conventions. A claim carries a span if it asserts
 the same wrong detail about the same thing, or the marked statement or a part
 of it; a part that the annotator's correction leaves unchanged does not count.
 A claim that uses a wrong or invented name carries the span that marks the
-name. For a `subjective` span the claim has to repeat the opinion.
+name. For a `subjective` span the claim has to repeat the opinion. For a marked item
+of a list, the item's place in the list is part of what is marked: a claim
+that only says what the listed thing is (who a listed person is, where a
+listed place lies, who made a listed work) does not carry it. If the item is
+`invented`, any claim about it does.
 
 Each FAVA annotation record counts as one annotator. FAVA spans whose
 boundaries are damaged are left out (see load_fava).
@@ -463,9 +480,12 @@ def main():
     parser.add_argument("--show-unsure", action="store_true", help="print the unsettled pairs instead of a summary")
     parser.add_argument("--without", nargs="+", default=[], metavar="NAME",
                         help="our responses only: leave out annotation/labels/NAME.jsonl")
+    parser.add_argument("--extractor", default=CLAIMS.name, metavar="NAME",
+                        help="align the claims in results/claims/NAME/ (default: VeriScore's extractor)")
     args = parser.parse_args()
 
-    records = [json.loads(line) for line in (CLAIMS / f"{args.source}.jsonl").open(encoding="utf-8")]
+    name = args.source if args.extractor == CLAIMS.name else f"{args.source}_{args.extractor}"
+    records = [json.loads(line) for line in (CLAIMS.parent / args.extractor / f"{args.source}.jsonl").open(encoding="utf-8")]
     if args.source == "new":
         annotations, note = load_new(args.without), None
     else:
@@ -473,13 +493,16 @@ def main():
     review = {}
     if REVIEW.exists():
         for row in map(json.loads, REVIEW.open(encoding="utf-8")):
+            if row.get("extractor", CLAIMS.name) != args.extractor:
+                continue
             key = (row["response_id"], row["annotator"], row["span_index"], row["claim_index"])
             review[key] = "carried" if row["carried"] else "corrected" if row.get("corrected") else None
 
     claim_rows, span_rows, unsure_pairs = [], [], []
     for record in records:
         if record["response_id"] in annotations:
-            rows = align(record, annotations[record["response_id"]], review, labels_used=args.source == "new")
+            rows = align(record, annotations[record["response_id"]], review,
+                         labels_used=args.source == "new" and args.extractor == CLAIMS.name)
             claim_rows += rows[0]
             span_rows += rows[1]
             unsure_pairs += rows[2]
@@ -490,8 +513,8 @@ def main():
         return
 
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, rows in (("claims", claim_rows), ("spans", span_rows)):
-        with (OUT / f"{args.source}_{name}.jsonl").open("w", encoding="utf-8") as handle:
+    for kind, rows in (("claims", claim_rows), ("spans", span_rows)):
+        with (OUT / f"{name}_{kind}.jsonl").open("w", encoding="utf-8") as handle:
             for row in rows:
                 handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
