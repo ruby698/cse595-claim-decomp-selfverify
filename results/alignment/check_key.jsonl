@@ -1,0 +1,140 @@
+{"id": "fava-001", "source": "fava", "response_id": "997afcb41e", "annotator": "fava-0103", "span_index": 4, "status": "kept", "claims": [16, 17, 18]}
+{"id": "fava-002", "source": "fava", "response_id": "9f6cfa215d", "annotator": "fava-0380", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-003", "source": "fava", "response_id": "91f5fb43ef", "annotator": "fava-0403", "span_index": 2, "status": "kept", "claims": [14]}
+{"id": "fava-004", "source": "fava", "response_id": "0f01734e22", "annotator": "fava-0274", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-005", "source": "fava", "response_id": "5a4495674a", "annotator": "fava-0339", "span_index": 2, "status": "kept", "claims": [12, 13, 14]}
+{"id": "fava-006", "source": "fava", "response_id": "7cecb47506", "annotator": "fava-0354", "span_index": 4, "status": "kept", "claims": [38]}
+{"id": "fava-007", "source": "fava", "response_id": "0ea071fb57", "annotator": "fava-0273", "span_index": 1, "status": "kept", "claims": [8, 9]}
+{"id": "fava-008", "source": "fava", "response_id": "0bfaa36d8d", "annotator": "fava-0419", "span_index": 3, "status": "kept", "claims": [20, 21]}
+{"id": "fava-009", "source": "fava", "response_id": "0ea071fb57", "annotator": "fava-0408", "span_index": 3, "status": "kept", "claims": [16]}
+{"id": "fava-010", "source": "fava", "response_id": "6a6ca62256", "annotator": "fava-0061", "span_index": 0, "status": "kept", "claims": [11, 12]}
+{"id": "fava-011", "source": "fava", "response_id": "5db475804c", "annotator": "fava-0416", "span_index": 8, "status": "kept", "claims": [40]}
+{"id": "fava-012", "source": "fava", "response_id": "0c89a16f87", "annotator": "fava-0214", "span_index": 4, "status": "kept", "claims": [17, 18]}
+{"id": "fava-013", "source": "fava", "response_id": "8d3c45c132", "annotator": "fava-0453", "span_index": 2, "status": "kept", "claims": [8]}
+{"id": "fava-014", "source": "fava", "response_id": "00674e9af9", "annotator": "fava-0422", "span_index": 1, "status": "kept", "claims": [18]}
+{"id": "fava-015", "source": "fava", "response_id": "81230cab34", "annotator": "fava-0430", "span_index": 0, "status": "kept", "claims": [10, 11]}
+{"id": "fava-016", "source": "fava", "response_id": "200b094488", "annotator": "fava-0393", "span_index": 0, "status": "kept", "claims": [1, 8]}
+{"id": "fava-017", "source": "fava", "response_id": "ef02191389", "annotator": "fava-0192", "span_index": 1, "status": "kept", "claims": [5]}
+{"id": "fava-018", "source": "fava", "response_id": "fbd6e62734", "annotator": "fava-0245", "span_index": 6, "status": "kept", "claims": [24, 25, 26, 27, 28]}
+{"id": "fava-019", "source": "fava", "response_id": "6dbbeaa6f4", "annotator": "fava-0413", "span_index": 3, "status": "dropped", "claims": []}
+{"id": "fava-020", "source": "fava", "response_id": "1cb6ad816e", "annotator": "fava-0272", "span_index": 7, "status": "dropped", "claims": []}
+{"id": "fava-021", "source": "fava", "response_id": "4b715c2d93", "annotator": "fava-0187", "span_index": 3, "status": "kept", "claims": [22]}
+{"id": "fava-022", "source": "fava", "response_id": "f092cb64ac", "annotator": "fava-0315", "span_index": 0, "status": "kept", "claims": [2]}
+{"id": "fava-023", "source": "fava", "response_id": "36d2958096", "annotator": "fava-0190", "span_index": 6, "status": "kept", "claims": [42]}
+{"id": "fava-024", "source": "fava", "response_id": "fbd6e62734", "annotator": "fava-0245", "span_index": 0, "status": "kept", "claims": [1]}
+{"id": "fava-025", "source": "fava", "response_id": "01de7c02f8", "annotator": "fava-0046", "span_index": 4, "status": "kept", "claims": [10]}
+{"id": "fava-026", "source": "fava", "response_id": "fda7d18232", "annotator": "fava-0262", "span_index": 1, "status": "kept", "claims": [5, 6, 7]}
+{"id": "fava-027", "source": "fava", "response_id": "832fef0ef9", "annotator": "fava-0236", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-028", "source": "fava", "response_id": "7736bd6c9c", "annotator": "fava-0211", "span_index": 0, "status": "kept", "claims": [15, 16]}
+{"id": "fava-029", "source": "fava", "response_id": "997afcb41e", "annotator": "fava-0103", "span_index": 10, "status": "dropped", "claims": []}
+{"id": "fava-030", "source": "fava", "response_id": "86b0e550b2", "annotator": "fava-0144", "span_index": 16, "status": "dropped", "claims": []}
+{"id": "fava-031", "source": "fava", "response_id": "9d451f015a", "annotator": "fava-0444", "span_index": 1, "status": "dropped", "claims": []}
+{"id": "fava-032", "source": "fava", "response_id": "dce1d4bf3f", "annotator": "fava-0426", "span_index": 0, "status": "kept", "claims": [4]}
+{"id": "fava-033", "source": "fava", "response_id": "299f3ff31d", "annotator": "fava-0435", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-034", "source": "fava", "response_id": "8d3c45c132", "annotator": "fava-0453", "span_index": 8, "status": "dropped", "claims": []}
+{"id": "fava-035", "source": "fava", "response_id": "725c7f9cf9", "annotator": "fava-0182", "span_index": 0, "status": "kept", "claims": [3, 6, 7]}
+{"id": "fava-036", "source": "fava", "response_id": "c4ae648ecb", "annotator": "fava-0094", "span_index": 6, "status": "dropped", "claims": []}
+{"id": "fava-037", "source": "fava", "response_id": "f051ae9959", "annotator": "fava-0130", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-038", "source": "fava", "response_id": "f830b48214", "annotator": "fava-0038", "span_index": 1, "status": "kept", "claims": [14]}
+{"id": "fava-039", "source": "fava", "response_id": "630ea97e8c", "annotator": "fava-0096", "span_index": 0, "status": "kept", "claims": [2]}
+{"id": "fava-040", "source": "fava", "response_id": "9d451f015a", "annotator": "fava-0444", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-041", "source": "fava", "response_id": "36d2958096", "annotator": "fava-0190", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-042", "source": "fava", "response_id": "dd72427560", "annotator": "fava-0452", "span_index": 2, "status": "kept", "claims": [18, 19]}
+{"id": "fava-043", "source": "fava", "response_id": "32a01da47a", "annotator": "fava-0070", "span_index": 0, "status": "kept", "claims": [4]}
+{"id": "fava-044", "source": "fava", "response_id": "0c89a16f87", "annotator": "fava-0088", "span_index": 13, "status": "dropped", "claims": []}
+{"id": "fava-045", "source": "fava", "response_id": "7de3bb0c3c", "annotator": "fava-0148", "span_index": 4, "status": "kept", "claims": [22, 23, 24]}
+{"id": "fava-046", "source": "fava", "response_id": "0c89a16f87", "annotator": "fava-0214", "span_index": 2, "status": "dropped", "claims": []}
+{"id": "fava-047", "source": "fava", "response_id": "7653437bbd", "annotator": "fava-0201", "span_index": 1, "status": "kept", "claims": [2]}
+{"id": "fava-048", "source": "fava", "response_id": "b86bc1b6a4", "annotator": "fava-0081", "span_index": 4, "status": "dropped", "claims": []}
+{"id": "fava-049", "source": "fava", "response_id": "1d6bb3c82c", "annotator": "fava-0318", "span_index": 1, "status": "kept", "claims": [9]}
+{"id": "fava-050", "source": "fava", "response_id": "36d2958096", "annotator": "fava-0190", "span_index": 5, "status": "kept", "claims": [38]}
+{"id": "fava-051", "source": "fava", "response_id": "3d8e81230d", "annotator": "fava-0326", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-052", "source": "fava", "response_id": "dd72427560", "annotator": "fava-0072", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-053", "source": "fava", "response_id": "0c89a16f87", "annotator": "fava-0088", "span_index": 14, "status": "dropped", "claims": []}
+{"id": "fava-054", "source": "fava", "response_id": "e04a45056a", "annotator": "fava-0208", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-055", "source": "fava", "response_id": "f20fc6f0f4", "annotator": "fava-0085", "span_index": 2, "status": "dropped", "claims": []}
+{"id": "fava-056", "source": "fava", "response_id": "837c8a301c", "annotator": "fava-0152", "span_index": 0, "status": "kept", "claims": [6, 7]}
+{"id": "fava-057", "source": "fava", "response_id": "b2de633a1e", "annotator": "fava-0425", "span_index": 3, "status": "dropped", "claims": []}
+{"id": "fava-058", "source": "fava", "response_id": "8df99e477b", "annotator": "fava-0056", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-059", "source": "fava", "response_id": "ef02191389", "annotator": "fava-0192", "span_index": 5, "status": "dropped", "claims": []}
+{"id": "fava-060", "source": "fava", "response_id": "80820e4c47", "annotator": "fava-0075", "span_index": 1, "status": "kept", "claims": [11]}
+{"id": "fava-061", "source": "fava", "response_id": "b5bd73c44d", "annotator": "fava-0126", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-062", "source": "fava", "response_id": "ef02191389", "annotator": "fava-0139", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-063", "source": "fava", "response_id": "2603eefd74", "annotator": "fava-0283", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "fava-064", "source": "fava", "response_id": "9f6cfa215d", "annotator": "fava-0380", "span_index": 1, "status": "dropped", "claims": []}
+{"id": "fava-065", "source": "fava", "response_id": "76b3af9203", "annotator": "fava-0195", "span_index": 2, "status": "dropped", "claims": []}
+{"id": "fava-066", "source": "fava", "response_id": "c0f719e401", "annotator": "fava-0401", "span_index": 1, "status": "kept", "claims": [10]}
+{"id": "fava-067", "source": "fava", "response_id": "0f0f0b961f", "annotator": "fava-0156", "span_index": 1, "status": "kept", "claims": [7]}
+{"id": "fava-068", "source": "fava", "response_id": "b32b18a6fa", "annotator": "fava-0030", "span_index": 0, "status": "kept", "claims": [4]}
+{"id": "fava-069", "source": "fava", "response_id": "80be096b10", "annotator": "fava-0337", "span_index": 10, "status": "kept", "claims": [25, 26, 27]}
+{"id": "fava-070", "source": "fava", "response_id": "86b0e550b2", "annotator": "fava-0144", "span_index": 7, "status": "kept", "claims": [23, 24]}
+{"id": "new-001", "source": "new", "response_id": "llama-3.1-8b-instruct-16276ba117", "annotator": "xinqi", "span_index": 8, "status": "kept", "claims": [22]}
+{"id": "new-002", "source": "new", "response_id": "qwen3-8b-bb984c1287", "annotator": "xinqi", "span_index": 8, "status": "dropped", "claims": []}
+{"id": "new-003", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "xinqi", "span_index": 9, "status": "dropped", "claims": []}
+{"id": "new-004", "source": "new", "response_id": "qwen3-8b-e155258b2d", "annotator": "victor", "span_index": 6, "status": "kept", "claims": [27]}
+{"id": "new-005", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 7, "status": "kept", "claims": [12, 13]}
+{"id": "new-006", "source": "new", "response_id": "qwen3-8b-e80320fab3", "annotator": "victor", "span_index": 2, "status": "kept", "claims": [11]}
+{"id": "new-007", "source": "new", "response_id": "qwen3-8b-b0f6ce8add", "annotator": "cheng", "span_index": 6, "status": "dropped", "claims": []}
+{"id": "new-008", "source": "new", "response_id": "qwen3-8b-99018de720", "annotator": "cheng", "span_index": 10, "status": "kept", "claims": [12, 13, 14]}
+{"id": "new-009", "source": "new", "response_id": "qwen3-8b-e80320fab3", "annotator": "victor", "span_index": 10, "status": "dropped", "claims": []}
+{"id": "new-010", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "cheng", "span_index": 12, "status": "kept", "claims": [24, 25, 26]}
+{"id": "new-011", "source": "new", "response_id": "qwen3-8b-e155258b2d", "annotator": "victor", "span_index": 7, "status": "kept", "claims": [29, 30]}
+{"id": "new-012", "source": "new", "response_id": "llama-3.1-8b-instruct-2ac1348122", "annotator": "xinqi", "span_index": 4, "status": "kept", "claims": [11]}
+{"id": "new-013", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "cheng", "span_index": 9, "status": "dropped", "claims": []}
+{"id": "new-014", "source": "new", "response_id": "qwen3-8b-b0f6ce8add", "annotator": "cheng", "span_index": 2, "status": "kept", "claims": [10]}
+{"id": "new-015", "source": "new", "response_id": "llama-3.1-8b-instruct-48a7057c33", "annotator": "cheng", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "new-016", "source": "new", "response_id": "llama-3.1-8b-instruct-0a2e741e91", "annotator": "cheng", "span_index": 2, "status": "dropped", "claims": []}
+{"id": "new-017", "source": "new", "response_id": "llama-3.1-8b-instruct-48a7057c33", "annotator": "xinqi", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "new-018", "source": "new", "response_id": "qwen3-8b-1ffc645ab9", "annotator": "cheng", "span_index": 1, "status": "dropped", "claims": []}
+{"id": "new-019", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "cheng", "span_index": 8, "status": "dropped", "claims": []}
+{"id": "new-020", "source": "new", "response_id": "qwen3-8b-624c0c70fa", "annotator": "cheng", "span_index": 2, "status": "dropped", "claims": []}
+{"id": "new-021", "source": "new", "response_id": "qwen3-8b-b0f6ce8add", "annotator": "cheng", "span_index": 13, "status": "dropped", "claims": []}
+{"id": "new-022", "source": "new", "response_id": "qwen3-8b-42dff64f60", "annotator": "xinqi", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "new-023", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "cheng", "span_index": 4, "status": "dropped", "claims": []}
+{"id": "new-024", "source": "new", "response_id": "qwen3-8b-5d02f04810", "annotator": "xinqi", "span_index": 0, "status": "kept", "claims": [28]}
+{"id": "new-025", "source": "new", "response_id": "llama-3.1-8b-instruct-16276ba117", "annotator": "cheng", "span_index": 2, "status": "kept", "claims": [12]}
+{"id": "new-026", "source": "new", "response_id": "qwen3-8b-99018de720", "annotator": "cheng", "span_index": 23, "status": "kept", "claims": [26, 31]}
+{"id": "new-027", "source": "new", "response_id": "qwen3-8b-2ac1348122", "annotator": "xinqi", "span_index": 5, "status": "kept", "claims": [10]}
+{"id": "new-028", "source": "new", "response_id": "qwen3-8b-99018de720", "annotator": "cheng", "span_index": 11, "status": "kept", "claims": [15, 16]}
+{"id": "new-029", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "cheng", "span_index": 7, "status": "dropped", "claims": []}
+{"id": "new-030", "source": "new", "response_id": "qwen3-8b-e155258b2d", "annotator": "victor", "span_index": 5, "status": "kept", "claims": [26]}
+{"id": "new-031", "source": "new", "response_id": "llama-3.1-8b-instruct-624c0c70fa", "annotator": "cheng", "span_index": 1, "status": "kept", "claims": [4]}
+{"id": "new-032", "source": "new", "response_id": "llama-3.1-8b-instruct-e155258b2d", "annotator": "xinqi", "span_index": 2, "status": "kept", "claims": [18, 19, 20]}
+{"id": "new-033", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "cheng", "span_index": 8, "status": "dropped", "claims": []}
+{"id": "new-034", "source": "new", "response_id": "qwen3-8b-e155258b2d", "annotator": "cheng", "span_index": 7, "status": "kept", "claims": [27]}
+{"id": "new-035", "source": "new", "response_id": "qwen3-8b-cb7f8d6599", "annotator": "xinqi", "span_index": 0, "status": "kept", "claims": [6]}
+{"id": "new-036", "source": "new", "response_id": "llama-3.1-8b-instruct-1a030f3d8e", "annotator": "xinqi", "span_index": 0, "status": "kept", "claims": [7, 8]}
+{"id": "new-037", "source": "new", "response_id": "llama-3.1-8b-instruct-1ffc645ab9", "annotator": "cheng", "span_index": 2, "status": "kept", "claims": [19, 20]}
+{"id": "new-038", "source": "new", "response_id": "qwen3-8b-e80320fab3", "annotator": "xinqi", "span_index": 3, "status": "kept", "claims": [12]}
+{"id": "new-039", "source": "new", "response_id": "qwen3-8b-16276ba117", "annotator": "cheng", "span_index": 9, "status": "kept", "claims": [18, 19]}
+{"id": "new-040", "source": "new", "response_id": "llama-3.1-8b-instruct-e80320fab3", "annotator": "xinqi", "span_index": 13, "status": "kept", "claims": [22]}
+{"id": "new-041", "source": "new", "response_id": "llama-3.1-8b-instruct-e80320fab3", "annotator": "xinqi", "span_index": 11, "status": "kept", "claims": [16]}
+{"id": "new-042", "source": "new", "response_id": "llama-3.1-8b-instruct-e155258b2d", "annotator": "victor", "span_index": 3, "status": "kept", "claims": [21, 22]}
+{"id": "new-043", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 12, "status": "kept", "claims": [24, 25, 26]}
+{"id": "new-044", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 3, "status": "dropped", "claims": []}
+{"id": "new-045", "source": "new", "response_id": "qwen3-8b-99018de720", "annotator": "cheng", "span_index": 4, "status": "dropped", "claims": []}
+{"id": "new-046", "source": "new", "response_id": "qwen3-8b-7c003e7c1e", "annotator": "xinqi", "span_index": 2, "status": "kept", "claims": [7]}
+{"id": "new-047", "source": "new", "response_id": "qwen3-8b-e155258b2d", "annotator": "cheng", "span_index": 0, "status": "dropped", "claims": []}
+{"id": "new-048", "source": "new", "response_id": "llama-3.1-8b-instruct-2ac1348122", "annotator": "xinqi", "span_index": 8, "status": "kept", "claims": [28, 29]}
+{"id": "new-049", "source": "new", "response_id": "llama-3.1-8b-instruct-16276ba117", "annotator": "victor", "span_index": 4, "status": "kept", "claims": [14]}
+{"id": "new-050", "source": "new", "response_id": "llama-3.1-8b-instruct-e155258b2d", "annotator": "cheng", "span_index": 1, "status": "dropped", "claims": []}
+{"id": "new-051", "source": "new", "response_id": "qwen3-8b-eb5cb4e72f", "annotator": "cheng", "span_index": 1, "status": "kept", "claims": [1]}
+{"id": "new-052", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "cheng", "span_index": 11, "status": "dropped", "claims": []}
+{"id": "new-053", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "xinqi", "span_index": 16, "status": "dropped", "claims": []}
+{"id": "new-054", "source": "new", "response_id": "qwen3-8b-0a2e741e91", "annotator": "cheng", "span_index": 0, "status": "kept", "claims": [43]}
+{"id": "new-055", "source": "new", "response_id": "qwen3-8b-16276ba117", "annotator": "victor", "span_index": 11, "status": "kept", "claims": [21, 22, 23]}
+{"id": "new-056", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 13, "status": "kept", "claims": [24]}
+{"id": "new-057", "source": "new", "response_id": "qwen3-8b-48a7057c33", "annotator": "cheng", "span_index": 10, "status": "dropped", "claims": []}
+{"id": "new-058", "source": "new", "response_id": "qwen3-8b-bb984c1287", "annotator": "xinqi", "span_index": 7, "status": "dropped", "claims": []}
+{"id": "new-059", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "cheng", "span_index": 31, "status": "dropped", "claims": []}
+{"id": "new-060", "source": "new", "response_id": "qwen3-8b-16276ba117", "annotator": "xinqi", "span_index": 10, "status": "kept", "claims": [20, 21]}
+{"id": "new-061", "source": "new", "response_id": "qwen3-8b-46c052a7c1", "annotator": "xinqi", "span_index": 8, "status": "kept", "claims": [22]}
+{"id": "new-062", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 1, "status": "dropped", "claims": []}
+{"id": "new-063", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 38, "status": "dropped", "claims": []}
+{"id": "new-064", "source": "new", "response_id": "qwen3-8b-e80320fab3", "annotator": "xinqi", "span_index": 1, "status": "kept", "claims": [4, 5]}
+{"id": "new-065", "source": "new", "response_id": "qwen3-8b-b0f6ce8add", "annotator": "cheng", "span_index": 25, "status": "dropped", "claims": []}
+{"id": "new-066", "source": "new", "response_id": "qwen3-8b-e155258b2d", "annotator": "xinqi", "span_index": 3, "status": "kept", "claims": [27]}
+{"id": "new-067", "source": "new", "response_id": "qwen3-8b-9dc3e7a937", "annotator": "xinqi", "span_index": 5, "status": "dropped", "claims": []}
+{"id": "new-068", "source": "new", "response_id": "llama-3.1-8b-instruct-48a7057c33", "annotator": "xinqi", "span_index": 3, "status": "kept", "claims": [26]}
+{"id": "new-069", "source": "new", "response_id": "llama-3.1-8b-instruct-1a030f3d8e", "annotator": "xinqi", "span_index": 8, "status": "dropped", "claims": []}
+{"id": "new-070", "source": "new", "response_id": "llama-3.1-8b-instruct-e80320fab3", "annotator": "cheng", "span_index": 15, "status": "kept", "claims": [32]}

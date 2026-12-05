@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Verify extracted claims with a local MLX model, using only the model's own knowledge.
+"""Verify extracted claims with a local MLX model, with or without web evidence.
 
     python src/verify.py --verifier llama-3.1-8b-instruct
     python src/verify.py --verifier qwen3-8b
+    python src/verify.py --verifier qwen3-8b --evidence
 
 Reads the claims in results/claims/veriscore/new.jsonl and writes
 results/verdicts/noevidence/<verifier>.jsonl, one line per claim. Each verifier
@@ -10,8 +11,13 @@ loads the same weights that generated the responses (see src/generate.py), so a
 verifier that reads claims from its own responses is the "self" condition and
 one that reads the other model's claims is the "cross" condition.
 
-The verifier sees one claim at a time, with no response, no prompt, and no
-evidence. It is not sampled: the script runs one forward pass and reads the
+The verifier sees one claim at a time, with no response and no prompt. Without
+--evidence it has only its own knowledge. With --evidence it also reads the
+search results that src/retrieve.py saved for the claim, laid out as in
+VeriScore, and the verdicts go to results/verdicts/evidence/. Claims without
+saved search results are left out.
+
+The verifier is not sampled: the script runs one forward pass and reads the
 log-probabilities of the two answer words at the first answer position.
 `verdict` is the more likely of the two, and `logprob_true - logprob_false` is
 a score that can be thresholded. `top_token` is what greedy decoding would have
@@ -35,12 +41,21 @@ VERIFIERS = {
     "qwen3-8b": "mlx-community/Qwen3-8B-bf16",
 }
 
-PROMPT_VERSION = "noevidence-v1"
-PROMPT = (
-    "Is the following claim true or false? Use only your own knowledge. "
-    "Answer with exactly one word: True or False.\n\n"
-    "Claim: {claim}"
-)
+EVIDENCE = Path("results/evidence/serper.jsonl")
+PROMPT_VERSION = "v1"
+PROMPTS = {
+    "noevidence": (
+        "Is the following claim true or false? Use only your own knowledge. "
+        "Answer with exactly one word: True or False.\n\n"
+        "Claim: {claim}"
+    ),
+    "evidence": (
+        "{results}\n\n"
+        "Is the following claim true or false? Use the search results above and your own knowledge. "
+        "Answer with exactly one word: True or False.\n\n"
+        "Claim: {claim}"
+    ),
+}
 ANSWERS = {"true": "True", "false": "False"}
 
 
@@ -55,10 +70,21 @@ def answer_token_ids(tokenizer):
     return ids
 
 
-def render(tokenizer, claim):
+def search_results(results):
+    """The search results of one claim, in the layout VeriScore gives its verifier."""
+    if not results:
+        return "No search results were found."
+    return "\n\n".join(
+        f"Search result {number}\nTitle: {item['title'].strip()}\n"
+        f"Link: {item['link'].strip()}\nContent: {item['snippet'].strip()}"
+        for number, item in enumerate(results, 1)
+    )
+
+
+def render(tokenizer, content):
     # enable_thinking only affects Qwen3; other templates ignore it.
     return tokenizer.apply_chat_template(
-        [{"role": "user", "content": PROMPT.format(claim=claim)}],
+        [{"role": "user", "content": content}],
         add_generation_prompt=True,
         tokenize=False,
         enable_thinking=False,
@@ -68,12 +94,14 @@ def render(tokenizer, claim):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--verifier", required=True, choices=sorted(VERIFIERS))
+    parser.add_argument("--evidence", action="store_true", help=f"show the verifier the search results in {EVIDENCE}")
     parser.add_argument("--claims", type=Path, default=Path("results/claims/veriscore/new.jsonl"))
     parser.add_argument("--out", type=Path)
     parser.add_argument("--limit", type=int, help="only the first N responses of the claims file")
     args = parser.parse_args()
 
-    out_path = args.out or Path("results/verdicts/noevidence") / f"{args.verifier}.jsonl"
+    condition = "evidence" if args.evidence else "noevidence"
+    out_path = args.out or Path("results/verdicts") / condition / f"{args.verifier}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     responses = [json.loads(line) for line in args.claims.open(encoding="utf-8")][: args.limit]
@@ -82,6 +110,12 @@ def main():
         for record in responses
         for index, claim in enumerate(record["all_claims"])
     ]
+    evidence = None
+    if args.evidence:
+        evidence = {row["query"]: row["results"] for row in map(json.loads, EVIDENCE.open(encoding="utf-8"))}
+        with_evidence = [item for item in todo if item[2].strip() in evidence]
+        print(f"{len(todo) - len(with_evidence)} of {len(todo)} claims have no saved search results; left out", flush=True)
+        todo = with_evidence
     done = set()
     if out_path.exists():
         for line in out_path.open(encoding="utf-8"):
@@ -98,7 +132,7 @@ def main():
     answer_ids = answer_token_ids(tokenizer)
     run = {
         "verifier": args.verifier,
-        "prompt_version": PROMPT_VERSION,
+        "prompt_version": f"{condition}-{PROMPT_VERSION}",
         "model_repo": repo,
         "model_revision": Path(local_path).name,
         "versions": {name: importlib.metadata.version(name) for name in ("mlx", "mlx-lm")},
@@ -107,7 +141,14 @@ def main():
     start = time.time()
     with out_path.open("a", encoding="utf-8") as handle:
         for count, (record, index, claim) in enumerate(todo, 1):
-            token_ids = tokenizer.encode(render(tokenizer, claim), add_special_tokens=False)
+            shown = {}
+            if evidence is None:
+                content = PROMPTS[condition].format(claim=claim)
+            else:
+                results = evidence[claim.strip()]
+                content = PROMPTS[condition].format(claim=claim, results=search_results(results))
+                shown = {"search_results": len(results)}
+            token_ids = tokenizer.encode(render(tokenizer, content), add_special_tokens=False)
             logits = model(mx.array([token_ids]))[0, -1]
             logprobs = nn.log_softmax(logits.astype(mx.float32), axis=-1)
             top = int(mx.argmax(logprobs).item())
@@ -122,6 +163,7 @@ def main():
                 "logprob_true": round(score["true"], 4),
                 "logprob_false": round(score["false"], 4),
                 "top_token": tokenizer.decode([top]),
+                **shown,
                 **run,
             }
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
