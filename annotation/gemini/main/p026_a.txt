@@ -1,0 +1,122 @@
+PROMPT: Explain Acura TLX, including information about assembly, engine
+MINUTES: 13
+NOTES: Reference date end of 2023. Acura TLX had two generations as of Dec 2023: Gen 1 (2014-2020, 9th-gen Accord platform, 2.4L NA K24W7 + 8DCT, 3.5L V6 J35Y6 + 9AT) and Gen 2 (2020-present, Acura-exclusive platform, 2.0L turbo K20C6 + 10AT, Type S 3.0L turbo V6 J30AC + 10AT). Never assembled in Japan; TNGA-K is a Toyota platform.
+==========
+The **Acura TLX** is a luxury compact executive sedan produced by Acura, the luxury division of Honda. It has been in production since 2014 and has gone through <entity><delete>several</delete><mark>two</mark></entity> generations. Here's an overview of the Acura TLX, including details about its **assembly** and **engine** specifications:
+
+---
+
+## 🚗 Overview of the Acura TLX
+
+### **Generations**
+- **First Generation (2014–<entity><delete>2017</delete><mark>2020</mark></entity>)**: Based on the Honda Accord platform.
+- **Second Generation (<entity><delete>2018</delete><mark>2020</mark></entity>–Present)**: <contradictory><delete>Based on the Honda Pilot platform (now called the "TNGA-K" platform in some markets).</delete><mark>Built on a dedicated Acura-exclusive platform; TNGA-K is a Toyota platform.</mark></contradictory>
+
+---
+
+## 🔧 Assembly
+
+### **Manufacturing Locations**
+- The Acura TLX is assembled at **Honda's Marysville Auto Plant** in Ohio, USA.
+- <contradictory><delete>It is also assembled at **Honda's plants in Japan** for export markets.</delete><mark>The TLX has never been assembled in Japan; all standard models are built in Marysville, Ohio, and only the China-market TLX-L was built in Guangzhou, China.</mark></contradictory>
+
+### **Platform**
+- **First Gen (2014–<entity><delete>2017</delete><mark>2020</mark></entity>)**: Based on the **Honda Accord platform** (ACCORD <entity><delete>10th</delete><mark>9th</mark></entity> generation).
+- **Second Gen (<entity><delete>2018</delete><mark>2020</mark></entity>–Present)**: <contradictory><delete>Based on the **Honda Pilot platform** (TNGA-K platform in some markets)</delete><mark>Built on a dedicated Acura-exclusive platform; TNGA-K is a Toyota platform</mark></contradictory>, offering improved rigidity, handling, and safety.
+
+### **Body Construction**
+- The TLX uses a **unibody construction** with high-strength steel for enhanced crash safety.
+- It features **multi-link rear suspension** and **adaptive suspension systems** in higher trims.
+
+---
+
+## 🏍️ Engine Options
+
+### **First Generation (2014–<entity><delete>2017</delete><mark>2020</mark></entity>)**
+- **2.4L Inline-4 <contradictory><delete>Turbocharged (K24Z7)</delete><mark>The first-generation TLX 2.4L inline-4 (K24W7) was naturally aspirated, not a turbocharged K24Z7.</mark></contradictory>**:
+  - Power: **<entity><delete>272 horsepower (203 kW)</delete><mark>206 horsepower (154 kW)</mark></entity>**
+  - Torque: **<entity><delete>280 lb-ft (380 Nm)</delete><mark>182 lb-ft (247 Nm)</mark></entity>**
+  - Transmission: <entity><delete>6-speed automatic</delete><mark>8-speed dual-clutch</mark></entity>
+  - Fuel Type: Premium gasoline
+  - Notes: <contradictory><delete>This engine was also used in the Honda Accord and Acura RLX.</delete><mark>The V6-only Acura RLX never used any 4-cylinder engine, and the 9th-generation US Honda Accord used the lower-output 2.4L K24W1 rather than the TLX's K24W7 (or K24Z7).</mark></contradictory>
+
+- **3.5L V6 (<entity><delete>K24Z7</delete><mark>J35Y6</mark></entity>)**:
+  - Power: **290 horsepower (216 kW)**
+  - Torque: **<entity><delete>262 lb-ft (356 Nm)</delete><mark>267 lb-ft (362 Nm)</mark></entity>**
+  - Transmission: <entity><delete>6-speed automatic</delete><mark>9-speed automatic</mark></entity>
+  - Fuel Type: Premium gasoline
+  - Notes: This engine was also used in the Honda Pilot and Acura MDX.
+
+### **Second Generation (<entity><delete>2018</delete><mark>2020</mark></entity>–Present)**
+- **<contradictory><delete>2.4L Inline-4 Turbocharged (K24Z7)</delete><mark>The second-generation TLX did not offer any 2.4L engine, and Honda never produced a turbocharged 2.4L K24Z7; the second-generation 4-cylinder is a 2.0L turbo (K20C6).</mark></contradictory>**:
+  - <contradictory><delete>Power: **272 horsepower (203 kW)**</delete><mark>No 2.4L engine was offered in the second-generation TLX; 272 hp (203 kW) is the output of its 2.0L turbo I-4 (K20C6), while the first-generation 2.4L I-4 made 206 hp (154 kW).</mark></contradictory>
+  - <contradictory><delete>Torque: **280 lb-ft (380 Nm)**</delete><mark>No 2.4L engine was offered in the second-generation TLX; 280 lb-ft (380 Nm) is the torque of its 2.0L turbo I-4 (K20C6), while the first-generation 2.4L I-4 made 182 lb-ft (247 Nm).</mark></contradictory>
+  - <contradictory><delete>Transmission: 9-speed automatic (with paddle shifters in higher trims)</delete><mark>All second-generation TLX models use a 10-speed automatic with standard paddle shifters on all trims (and the first-generation 2.4L I-4 used an 8-speed DCT).</mark></contradictory>
+  - Fuel Type: Premium gasoline
+  - Notes: <contradictory><delete>Same engine as in the first generation but optimized for the new platform.</delete><mark>The second-generation TLX replaced the first generation's naturally aspirated 2.4L I-4 (K24W7) with a 2.0L turbocharged I-4 (K20C6).</mark></contradictory>
+
+- **<contradictory><delete>3.5L V6 (K24Z7)</delete><mark>The 3.5L V6 (J35Y6, not K24Z7) was discontinued after the first generation (2015-2020); the second-generation V6 option is a 3.0L turbocharged V6 (J30AC) in the Type S.</mark></contradictory>**:
+  - Power: **290 horsepower (216 kW)**
+  - Torque: **<entity><delete>262 lb-ft (356 Nm)</delete><mark>267 lb-ft (362 Nm)</mark></entity>**
+  - Transmission: 9-speed automatic
+  - Fuel Type: Premium gasoline
+
+- **2.0L Inline-4 Turbocharged (<entity><delete>K20C1</delete><mark>K20C6</mark></entity>)**:
+  - Power: **<entity><delete>252 horsepower (188 kW)</delete><mark>272 horsepower (203 kW)</mark></entity>**
+  - Torque: **<entity><delete>273 lb-ft (370 Nm)</delete><mark>280 lb-ft (380 Nm)</mark></entity>**
+  - Transmission: <entity><delete>9-speed automatic</delete><mark>10-speed automatic</mark></entity>
+  - Fuel Type: Premium gasoline
+  - Notes: Introduced in <entity><delete>2022</delete><mark>2020</mark></entity>, this engine is <relation><delete>more</delete><mark>less</mark></relation> fuel-efficient and offers better performance than the previous 2.4L engine.
+
+---
+
+## 🛠️ Transmission
+
+- **First Generation**: <entity><delete>6-speed automatic</delete><mark>8-speed dual-clutch and 9-speed automatic</mark></entity>
+- **Second Generation**: <entity><delete>9-speed automatic</delete><mark>10-speed automatic</mark></entity> with paddle shifters <relation><delete>in higher trims</delete><mark>on all trims</mark></relation>
+
+---
+
+## 🛡️ Safety & Technology
+
+- The TLX is equipped with <contradictory><delete>**Honda Sensing** (now AcuraWatch)</delete><mark>Acura's driver-assist suite has been named AcuraWatch since its debut on the 2015 TLX; Honda Sensing is the equivalent suite on Honda-branded vehicles.</mark></contradictory>, a suite of driver-assist technologies including:
+  - Collision Mitigation Braking System
+  - Lane Keeping Assist
+  - Adaptive Cruise Control
+  - Road Departure Mitigation
+  - Blind Spot Information System
+
+---
+
+## 🚘 Interior & Features
+
+- The TLX offers a **luxurious interior** with premium materials, leather upholstery, and advanced infotainment systems.
+- Higher trims include:
+  - **TLX SH-AWD** (Super Handling All-Wheel Drive)
+  - **TLX Type S** (sportier variant with upgraded performance)
+  - <invented><delete>**TLX Touring** (top-tier luxury trim)</delete><mark>Acura has never offered a TLX Touring trim; the top luxury package is the Advance Package (or Platinum Elite in Canada).</mark></invented>
+
+---
+
+## 📈 Performance & Handling
+
+- The TLX is praised for its **balanced handling**, **refined ride**, and **quiet cabin**.
+- The **Type S** variant is especially noted for its sport-tuned suspension, larger wheels, and more aggressive styling.
+
+---
+
+## 📌 Summary
+
+| Feature                | Details                                                                 |
+|-----------------------|-------------------------------------------------------------------------|
+| **Manufactured At**   | Marysville Auto Plant (USA), <contradictory><delete>Honda plants (Japan)</delete><mark>Never assembled in Japan; all standard TLX models are built in Marysville, Ohio, and only the China-market TLX-L was built by Guangqi Honda in Guangzhou, China.</mark></contradictory>                     |
+| **Platform**          | Honda Accord (1st gen), <entity><delete>Honda Pilot/TNGA-K</delete><mark>Dedicated Acura platform</mark></entity> (2nd gen)                  |
+| **Engines**           | <entity><delete>2.4L Turbo I-4</delete><mark>2.4L naturally aspirated I-4</mark></entity>, 3.5L V6, 2.0L Turbo I-4 (<entity><delete>2022</delete><mark>2020</mark></entity>+)                       |
+| **Transmission**      | <entity><delete>6-speed automatic</delete><mark>8-speed DCT and 9-speed automatic</mark></entity> (1st gen), <entity><delete>9-speed automatic</delete><mark>10-speed automatic</mark></entity> (2nd gen)              |
+| **Safety Features**   | <contradictory><delete>Honda Sensing (AcuraWatch)</delete><mark>Called AcuraWatch on Acura vehicles; Honda Sensing is the name used on Honda-branded models.</mark></contradictory>, Lane Keeping Assist, Adaptive Cruise Control |
+| **Performance**       | <contradictory><delete>272–290 horsepower, 280–273 lb-ft torque, 9-speed automatic</delete><mark>Across both generations, the TLX produced 206-355 hp and 182-354 lb-ft of torque (272-355 hp and 280-354 lb-ft with a 10-speed automatic in the second generation).</mark></contradictory>            |
+| **Interior**          | Premium materials, leather, AcuraWatch, advanced infotainment         |
+
+---
+
+If you're interested in a specific model year, trim level, or feature, feel free to ask for more detailed information!

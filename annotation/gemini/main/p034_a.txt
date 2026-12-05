@@ -1,0 +1,59 @@
+PROMPT: Explain Antares (rocket), including information about final flight, launch site
+MINUTES: 9
+NOTES: Evaluated against facts as of end of 2023. Antares 230+ made its final flight on August 1, 2023 (August 2, 2023 UTC) on NG-19; NG-19 unberthed on December 22, 2023 and remained in orbit until deorbiting on January 9, 2024 (after cutoff). Antares 330 remained in development with Firefly Aerospace as of end of 2023.
+==========
+**Antares Rocket Overview**
+
+**Overview:**
+The **Antares rocket** is a two-stage launch vehicle developed by **Northrop Grumman** (<relation><delete>formerly</delete><mark>which acquired</mark></relation> Orbital ATK) for the U.S. space agency **NASA** and commercial satellite launches. It was primarily used to transport cargo to the **International Space Station (ISS)** as part of the **Commercial Resupply Services (CRS) program**. <contradictory><delete>Antares was also used for other satellite missions, including the **Cygnus spacecraft**.</delete><mark>All 18 Antares flights launched either the Cygnus cargo spacecraft to the ISS or a Cygnus mass simulator (with four secondary CubeSats on its 2013 test flight); it was not used for other dedicated satellite missions, and Cygnus is the ISS cargo spacecraft itself.</mark></contradictory>
+
+**Key Features:**
+- **Propulsion:** Antares uses **RD-181** engines (Russian design, licensed for use in the U.S.) on the first stage and **<entity><delete>Castor 5</delete><mark>Castor 30 (30A, 30B, or 30XL)</mark></entity>** solid rocket motors on the second stage.
+- **Payload Capacity:** It can carry up to **6.5 metric tons** to Low Earth Orbit (LEO).
+- **Launch Vehicles:** <contradictory><delete>The rocket was available in two versions: **Antares 110** (with a single RD-181 engine) and **Antares 130** (with two RD-181 engines).</delete><mark>Antares flew in five configurations (110, 120, 130, 230, and 230+, with 330 planned); the 100-series (110, 120, 130) used two AJ26-62 engines, the 200-series (230, 230+) used two RD-181 engines, and the second digit denoted the Castor 30 upper-stage variant rather than engine count.</mark></contradictory>
+
+---
+
+**Final Flight of Antares**
+
+**Last Launch:**
+The **final flight of the Antares rocket** took place on **<entity><delete>December 5, 2023</delete><mark>August 1, 2023 (August 2, 2023 UTC; final flight of Antares 230+)</mark></entity>**, from **NASA’s Wallops Flight Facility** in **Virginia**. This mission, designated **<entity><delete>NG-21</delete><mark>NG-19</mark></entity>**, carried the **Cygnus spacecraft** to the **International Space Station (ISS)**.
+
+**Mission Details:**
+- **Payload:** The Cygnus spacecraft delivered **<entity><delete>5,000 pounds (2,268 kg)</delete><mark>about 8,221–8,345 pounds (3,729–3,785 kg)</mark></entity>** of cargo, including **science experiments**, **spacewalk equipment**, and **supplies for the crew**.
+- **Purpose:** The mission supported ongoing research and operations aboard the ISS, including experiments in **microgravity**, **biotechnology**, and **materials science**.
+- **Outcome:** The Cygnus spacecraft successfully <relation><delete>docked</delete><mark>berthed</mark></relation> with the ISS, marking the **last mission** for the Antares rocket. The spacecraft remained at the station for several months <contradictory><delete>before being deorbited and burned up in the atmosphere</delete><mark>and unberthed on December 22, 2023, remaining in orbit as of the end of 2023 before deorbiting on January 9, 2024</mark></contradictory>.
+
+---
+
+**Launch Site: NASA’s Wallops Flight Facility**
+
+**Location:**
+- **Wallops Flight Facility** is located on **Virginia’s Eastern Shore**, approximately **150 miles (240 km)** <relation><delete>east</delete><mark>southeast</mark></relation> of **Washington, D.C.**.
+- It is one of the **oldest operational launch sites** in the United States, established in **1945**.
+
+**Facilities:**
+- The facility includes a **launch pad** (Launch Pad 0A) specifically used for Antares and Cygnus missions.
+- It also supports a variety of **scientific research**, **unmanned aerial vehicles (UAVs)**, and **space-related experiments**.
+
+**Significance:**
+- Wallops Flight Facility plays a critical role in **NASA’s human and robotic space exploration missions**.
+- <contradictory><delete>It is the only **coastal launch site** in the U.S.</delete><mark>Wallops is one of several U.S. coastal launch sites; others include Cape Canaveral Space Force Station and Kennedy Space Center in Florida (which also launch over the Atlantic Ocean) and Vandenberg Space Force Base in California.</mark></contradictory>, allowing for **launches over the Atlantic Ocean**, which is ideal for **low Earth orbit missions**.
+
+---
+
+**Legacy and Transition:**
+
+<contradictory><delete>With the final flight of Antares, Northrop Grumman has transitioned to using the **NG-22** mission, which will use the **newly developed** **NG-22** spacecraft, now part of the **Northrop Grumman Cygnus** family, launched on **United Launch Alliance (ULA)** rockets, specifically the **Atlas V**.</delete><mark>Following the final Antares 230+ flight (NG-19), Northrop Grumman contracted SpaceX's Falcon 9 (not ULA's Atlas V, which launched three earlier Cygnus missions in 2015–2017) to fly three Enhanced Cygnus missions (NG-20, NG-21, and NG-22) before transitioning to Antares 330 starting with NG-23; NG-22 is a mission designation, not a newly developed spacecraft model.</mark></contradictory>
+
+<contradictory><delete>This marks the end of the Antares rocket’s operational history</delete><mark>This ended the operational history of the Antares 200-series (230+), not the Antares program as a whole; as of end of 2023, Northrop Grumman and Firefly Aerospace were developing the Antares 330 for future ISS resupply missions.</mark></contradictory>, but its legacy remains in the **successful resupply missions** to the ISS and the **advancements in commercial spaceflight**.
+
+---
+
+**Summary:**
+- **Final Flight:** <entity><delete>December 5, 2023</delete><mark>August 1, 2023 (August 2, 2023 UTC; final flight of Antares 230+)</mark></entity> (<entity><delete>NG-21</delete><mark>NG-19</mark></entity> mission).
+- **Launch Site:** NASA’s Wallops Flight Facility, Virginia.
+- **Purpose:** Resupply of the International Space Station.
+- **Legacy:** A key player in NASA’s Commercial Resupply Services program, now replaced by newer technologies.
+
+Let me know if you'd like more details about specific missions or the technical specifications of the Antares rocket!

@@ -1,0 +1,69 @@
+PROMPT: List of indigenous languages and their language families recognized by the Mexico Government
+MINUTES: 9
+NOTES: Verified against INALI Catalogo (11 families, 68 agrupaciones, 364 variantes), ISO 639-3/Ethnologue, and Glottolog as of end of 2023. Plural counts that conflict with both INALI variants and ISO 639-3 are marked; (1 language) labels matching 1 INALI grouping are accepted.
+==========
+According to the Mexican government's recognition, there are 68 indigenous languages in Mexico. Here's a list of some of the indigenous languages and their language families:
+
+**Language Families:**
+
+1. **Oto-Manguean** (over 30 languages)
+   * Zapotec (<entity><delete>7</delete><mark>63 INALI variants (57 ISO 639-3 languages)</mark></entity> languages: Zapotec de San Baltazar Chichicapam, Zapotec de San Juan Guelavía, Zapotec de San Lucas Quiaviní, <contradictory><delete>Zapotec de San Mateo Peñasco</delete><mark>San Mateo Peñasco speaks Mixtec (mixteco de San Mateo Peñasco), not Zapotec</mark></contradictory>, Zapotec de San Vicente Lachixío, Zapotec de Tilquiápam, Zapotec de Yatzachi)
+   * Mixtec (<entity><delete>11</delete><mark>81 INALI variants (52 ISO 639-3 languages)</mark></entity> languages: Mixteco de Ayutla, Mixteco de Coixtlahuaca, Mixteco de Ocotepec, <contradictory><delete>Mixteco de San Pedro y San Pablo Ayutla</delete><mark>San Pedro y San Pablo Ayutla speaks Mixe (Mixe-Zoquean), not Mixtec</mark></contradictory>, Mixteco de San Pedro y San Pablo Teozacoalco, <contradictory><delete>Mixteco de San Vicente Lachixío</delete><mark>San Vicente Lachixío speaks Zapotec (Lachixío Zapotec), not Mixtec</mark></contradictory>, Mixteco de Silacayoápam, Mixteco de Tezoatlán de Segura y Mora, Mixteco de Tlaxiaco, Mixteco de Yoloxóchitl, <contradictory><delete>Mixteco de Yucundaa</delete><mark>Yucundaa is the abandoned pre-Columbian/colonial site of Pueblo Viejo de Teposcolula, not a living Mixtec language recognized by INALI or Ethnologue</mark></contradictory>)
+   * Mazatec (<entity><delete>8</delete><mark>16 INALI variants (9 ISO 639-3 languages)</mark></entity> languages: Mazateco de Huautla, Mazateco de Ixcatlán, Mazateco de Jalapa de Díaz, <contradictory><delete>Mazateco de San Antonio Huitepec</delete><mark>San Antonio Huitepec speaks Mixtec (mixteco de San Antonio Huitepec), not Mazatec</mark></contradictory>, <contradictory><delete>Mazateco de San Felipe Usila</delete><mark>San Felipe Usila speaks Chinantec (Usila Chinantec), not Mazatec</mark></contradictory>, <contradictory><delete>Mazateco de San Gabriel Mixtepec</delete><mark>San Gabriel Mixtepec speaks Chatino, not Mazatec</mark></contradictory>, <contradictory><delete>Mazateco de San Juan Coatzospan</delete><mark>San Juan Coatzóspam speaks Mixtec (Coatzospan Mixtec), not Mazatec</mark></contradictory>, <contradictory><delete>Mazateco de San Lucas Ojitlán</delete><mark>San Lucas Ojitlán speaks Chinantec (Ojitlán Chinantec), not Mazatec</mark></contradictory>)
+   * Otomi (<entity><delete>4</delete><mark>9</mark></entity> languages: <contradictory><delete>Otomi de Cuicateco</delete><mark>Cuicatec is a separate Oto-Manguean (Mixtecan) language, not a variety of Otomi</mark></contradictory>, <invented><delete>Otomi de Ixtlán</delete><mark>No Otomi variety of Ixtlán exists; Ixtenco Otomi is spoken in Tlaxcala, while Ixtlán de Juárez speaks Zapotec</mark></invented>, Otomi de Mezquital, <contradictory><delete>Otomi de Tepehua</delete><mark>Tepehua is a separate Totonacan language, not a variety of Otomi</mark></contradictory>)
+   * Chinantec (<entity><delete>7</delete><mark>11 INALI variants (14 ISO 639-3 languages)</mark></entity> languages: Chinanteco de Comaltepec, Chinanteco de Lealao, <invented><delete>Chinanteco de Matlatlán</delete><mark>No Chinantec variety of Matlatlán exists in INALI or ISO 639-3</mark></invented>, Chinanteco de Ojitlán, Chinanteco de Valle Nacional, <invented><delete>Chinanteco de Valle de Juárez</delete><mark>No Chinantec variety of Valle de Juárez exists in INALI or ISO 639-3</mark></invented>, <contradictory><delete>Chinanteco de Zaniza</delete><mark>Santa María Zaniza speaks Zapotec (Zaniza Zapotec), not Chinantec</mark></contradictory>)
+   * Chocho (<entity><delete>2</delete><mark>3 INALI variants (1 ISO 639-3 language)</mark></entity> languages: <invented><delete>Chocho de Chocho</delete><mark>No Chocho variety named Chocho de Chocho exists; INALI recognizes chocholteco del oeste, del sur, and del este</mark></invented>, <contradictory><delete>Chocho de Tataltepec</delete><mark>Tataltepec de Valdés speaks Chatino (Tataltepec Chatino), not Chocho</mark></contradictory>)
+   * Amuzgo (<entity><delete>2</delete><mark>4 INALI variants (3 ISO 639-3 languages)</mark></entity> languages: <contradictory><delete>Amuzgo de Coyotepec</delete><mark>Coyotepec speaks Popoloca (Puebla) or Zapotec (Oaxaca), not Amuzgo</mark></contradictory>, <contradictory><delete>Amuzgo de San Pedro Tututepec</delete><mark>Villa de Tututepec speaks Mixtec and Chatino, not Amuzgo</mark></contradictory>)
+   * Triqui (<entity><delete>2</delete><mark>4 INALI variants (3 ISO 639-3 languages)</mark></entity> languages: Triqui de Chicahuaxtla, Triqui de San Martín Itunyoso)
+   * Ixcateco (1 language: Ixcateco de <entity><delete>Ixcatepec</delete><mark>Santa María Ixcatlán</mark></entity>)
+   * <contradictory><delete>Mazatec de San Pedro y San Pablo Ayutla (1 language: Mazateco de San Pedro y San Pablo Ayutla)</delete><mark>San Pedro y San Pablo Ayutla speaks Mixe (Mixe-Zoquean), not Mazatec</mark></contradictory>
+
+2. **Mayan** (<entity><delete>8</delete><mark>20 INALI groupings (43 variants)</mark></entity> languages)
+   * Yucatec Maya (1 language)
+   * Chol (2 languages: Chol de Tila, Chol de Tumbala)
+   * Tojolabal (1 language)
+   * <contradictory><delete>Chicomuselteco</delete><mark>Chicomuceltec became extinct in the 1970s-80s and is not among the 68 living languages recognized by INALI</mark></contradictory> (1 language)
+   * Chuj (1 language)
+   * Q'eqchi' (1 language)
+   * Mame (1 language)
+   * K'iche' (1 language)
+
+3. **Totonac-Tepehua** (<entity><delete>6</delete><mark>2 INALI groupings (10 variants; 12 ISO 639-3 languages)</mark></entity> languages)
+   * Totonac (<entity><delete>2</delete><mark>7 INALI variants (9 ISO 639-3 languages)</mark></entity> languages: Totonaco de Misantla, <invented><delete>Totonaco de Teotitlán</delete><mark>No Totonac variety of Teotitlán exists; Teotitlán speaks Zapotec, Mazatec, or Nahuatl</mark></invented>)
+   * Tepehua (<entity><delete>2</delete><mark>3</mark></entity> languages: <invented><delete>Tepehua de Huayacocotla</delete><mark>INALI recognizes Tepehua in Huehuetla, Pantepec, Ixhuatlán de Madero, Tlachichilco, and Zontecomatlán, not Huayacocotla</mark></invented>, <invented><delete>Tepehua de Huayacocotla</delete><mark>Repeated error: no recognized Tepehua variety of Huayacocotla</mark></invented>)
+   * <invented><delete>Totonac de Teotitlán</delete><mark>Repeated error: no Totonac variety of Teotitlán exists</mark></invented> (1 language)
+   * <contradictory><delete>Totonac de Oluta</delete><mark>Oluta speaks Oluta Popoluca (Oluteco), a Mixe-Zoquean language, not Totonac</mark></contradictory> (1 language)
+
+<entity><delete>4</delete><mark>7 INALI groupings (19 variants)</mark></entity>. **<entity><delete>Zoquean</delete><mark>Mixe-Zoquean</mark></entity>** (4 languages)
+   * Zoque (<entity><delete>3</delete><mark>8 INALI variants (5 ISO 639-3 Zoque languages)</mark></entity> languages: Zoque de Copainalá, Zoque de Copainalá, Zoque de Rayón)
+   * Chimalapa Zoque (1 language)
+
+5. **Huave** (2 languages)
+   * Huave (2 languages: Huave de San Francisco del Mar, <contradictory><delete>Huave de Santa María Zacatepec</delete><mark>Santa María Zacatepec speaks Mixtec (Tacuate), not Huave; Huave is spoken in Santa María del Mar, San Mateo del Mar, San Dionisio del Mar, and San Francisco del Mar</mark></contradictory>)
+
+6. **<contradictory><delete>Corachol</delete><mark>Corachol is a branch of the Uto-Aztecan family, not an independent language family</mark></contradictory>** (<entity><delete>1</delete><mark>2</mark></entity> language)
+   * Cora (1 language)
+
+7. **Uto-Aztecan** (<entity><delete>6</delete><mark>11 INALI groupings (59 variants)</mark></entity> languages)
+   * Huichol (1 language)
+   * Tepehuano del Norte (1 language)
+   * Tepehuano del Sur (1 language)
+   * Pima (1 language)
+   * <entity><delete>Tepehuano del Oeste</delete><mark>Southwestern Tepehuán (tepehuano del sur bajo)</mark></entity> (1 language)
+   * Tepehuano del Sur (1 language)
+
+8. **<contradictory><delete>Tarahumara</delete><mark>Tarahumara (Rarámuri) belongs to the Uto-Aztecan family, not a separate language family</mark></contradictory>** (1 language)
+   * Rarámuri (1 language)
+
+9. **<contradictory><delete>Kadayan</delete><mark>Kadayan (Kedayan) is an Austronesian (Malayic) dialect of Brunei and Malaysia (Borneo), not a Mexican indigenous language family</mark></contradictory>** (1 language)
+   * <contradictory><delete>Kadayan</delete><mark>Repeated error: Kadayan (Kedayan) is spoken in Borneo (Brunei/Malaysia), not an indigenous language of Mexico</mark></contradictory> (1 language)
+
+10. **Other languages** (6 languages)
+    * <contradictory><delete>Tarahumara</delete><mark>Belongs to the Uto-Aztecan family, not Other languages</mark></contradictory> (1 language)
+    * <contradictory><delete>Pame</delete><mark>Belongs to the Oto-Manguean family, not Other languages</mark></contradictory> (1 language)
+    * <contradictory><delete>Tepehua de Pánuco</delete><mark>Tepehua belongs to Totonac-Tepehua (not Other languages), and no recognized Tepehua de Pánuco variety exists in INALI or Ethnologue</mark></contradictory> (1 language)
+    * <contradictory><delete>Chontal de Tabasco</delete><mark>Belongs to the Mayan family, not Other languages</mark></contradictory> (1 language)
+    * Chontal de Oaxaca (1 language)
+    * <contradictory><delete>Tojolabal</delete><mark>Belongs to the Mayan family, not Other languages</mark></contradictory> (1 language)
+
+Note: This list is not exhaustive, and some sources may group languages differently.

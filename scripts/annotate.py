@@ -12,6 +12,8 @@ Layout (the guidelines are in annotation/README.md):
     annotation/<name>/calibration/      ranks 1-3, the same six files for every annotator
     annotation/<name>/main/             that annotator's share of ranks 4-35
     annotation/labels/<name>.jsonl      written by `check` from the finished files
+    annotation/gemini/main/             a second annotation of victor's main-round files, made with Gemini;
+                                        `check` validates and exports it like an annotator's folder
 
 `make` never overwrites a file that exists. A file is finished once its MINUTES
 line is filled. `check` accepts a file whose editor removed spaces at line ends
@@ -39,6 +41,7 @@ SAMPLE = ROOT / "sample.jsonl"
 LABELS = ROOT / "labels"
 
 ANNOTATORS = ("cheng", "xinqi", "victor")
+SECOND_ANNOTATIONS = ("gemini",)  # checked and exported, but not part of the plan
 CALIBRATION_RANKS = (1, 2, 3)  # every annotator gets these
 LAST_RANK = 35                 # claims are extracted for ranks 1-35
 SECOND_EVERY = 5               # every fifth prompt of the main round gets a second annotator
@@ -235,7 +238,7 @@ def cmd_make(args):
 def cmd_check(args):
     responses, sample = load_responses(), load_sample()
     problems = 0
-    for name in ANNOTATORS:
+    for name in ANNOTATORS + SECOND_ANNOTATIONS:
         if args.annotator and name != args.annotator:
             continue
         finished, progress = [], []
@@ -310,7 +313,7 @@ def main():
         command.add_argument("--last", type=int, default=LAST_RANK, help="last rank of the main round")
         command.set_defaults(run=run)
     check = commands.add_parser("check", help="validate annotation files and export finished ones")
-    check.add_argument("--annotator", choices=ANNOTATORS, help="only this annotator's folder")
+    check.add_argument("--annotator", choices=ANNOTATORS + SECOND_ANNOTATIONS, help="only this folder")
     check.add_argument("--all", action="store_true", help="also list files that are not started")
     check.set_defaults(run=cmd_check)
     args = parser.parse_args()

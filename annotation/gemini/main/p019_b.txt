@@ -1,0 +1,13 @@
+PROMPT: Which languages are spoken in Costa Rica?
+MINUTES: 3
+NOTES: Evaluated as of end of 2023. Costa Rica's deaf community uses Costa Rican Sign Language (LESCO), not Nicaraguan Sign Language. Awkward phrasing in 'Other indigenous languages' and plural 'Some Creole languages' were not marked as factual errors.
+==========
+The official language of Costa Rica is Spanish. However, there are several other languages spoken in the country, including:
+
+1. **<entity><delete>Nicaraguan Sign Language</delete><mark>Costa Rican Sign Language</mark></entity>**: Spoken by the deaf community in Costa Rica, it is a manual language that uses hand gestures and facial expressions to communicate.
+
+2. **English**: Many Costa Ricans, particularly in the tourism industry, speak some English, especially in areas that cater to tourists.
+
+3. **Other indigenous languages**: There are several indigenous groups in Costa Rica, including the Bribri, Cabécar, Boruca, and Ngäbe, each with their own languages. These languages are not widely spoken outside of their respective communities.
+
+4. **Creoles**: Some Creole languages are spoken in coastal areas, particularly by Afro-Caribbean communities.

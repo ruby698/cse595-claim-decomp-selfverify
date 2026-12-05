@@ -1,0 +1,23 @@
+PROMPT: Explain Antares (rocket), including information about final flight, launch site
+MINUTES: 4
+NOTES: Evaluated against facts as of end of 2023. Northrop Grumman Innovation Systems was reorganized into Northrop Grumman Space Systems effective January 1, 2020. Antares 230+ flew its final mission (NG-19, S.S. Laurel Clark) on August 1, 2023 (August 2, 2023 UTC), while Antares 330 remained in development with Firefly Aerospace; OmegA was cancelled in September 2020.
+==========
+Antares is a medium-lift launch vehicle designed and manufactured by <entity><delete>Northrop Grumman Innovation Systems</delete><mark>Northrop Grumman Space Systems</mark></entity> (formerly Orbital ATK). It is primarily used for launching cargo <contradictory><delete>and satellites</delete><mark>Antares was used almost exclusively to launch Cygnus cargo spacecraft to the ISS rather than dedicated satellite missions, aside from four secondary CubeSats on its 2013 test flight.</mark></contradictory> into low Earth orbit (LEO) for <entity><delete>various government and commercial missions</delete><mark>NASA's Commercial Resupply Services (CRS) missions to the International Space Station</mark></entity>.
+
+**Design and Characteristics:**
+
+Antares is a two-stage launch vehicle, with <contradictory><delete>the first stage being a modified Castor 30XL solid rocket booster</delete><mark>The first stage is a liquid-fueled (RP-1/LOX) core powered by two AJ26-62 (100-series) or two RD-181 (200-series) engines; the Castor 30XL solid rocket motor is the second stage, not the first stage.</mark></contradictory>, and <invented><delete>the second stage being the New Glenn-derived Nova stage, which is powered by a Russian RD-181 engine</delete><mark>No "New Glenn-derived Nova stage" exists (New Glenn is an unrelated Blue Origin rocket). Antares's second stage is a Castor 30-series (30A, 30B, or 30XL) solid rocket motor, while two Russian RD-181 engines powered the Antares 200-series first stage.</mark></invented>. The vehicle has a payload capacity of up to <entity><delete>5,500 kg (12,100 lbs)</delete><mark>8,000 kg (18,000 lb)</mark></entity> to LEO.
+
+**Launch Site:**
+
+Antares typically launches from Pad 0A at the Mid-Atlantic Regional Spaceport (MARS) on Wallops Island, Virginia, USA. This launch site is operated by the Virginia Commercial Space Flight Authority.
+
+**Final Flight:**
+
+The final flight of an Antares rocket occurred on <entity><delete>November 15, 2022</delete><mark>August 1, 2023 (August 2, 2023 UTC; final flight of Antares 230+)</mark></entity> (Mission <entity><delete>NG-17</delete><mark>NG-19</mark></entity>). The mission launched a Cygnus spacecraft, named the <entity><delete>SS Kalpana Chawla</delete><mark>S.S. Laurel Clark (NG-19; S.S. Kalpana Chawla was NG-14, and NG-17 was S.S. Piers Sellers)</mark></entity>, carrying cargo to the International Space Station (ISS) for NASA.
+
+**Note:** Although the Antares rocket has completed its final flight, <entity><delete>Northrop Grumman Innovation Systems</delete><mark>Northrop Grumman Space Systems</mark></entity> has announced plans to upgrade the vehicle <contradictory><delete>with a new second stage engine, potentially using the Aeon engine, which is currently under development</delete><mark>Northrop Grumman partnered with Firefly Aerospace in August 2022 to develop a new first stage (Antares 330) powered by seven Firefly Miranda engines while retaining the Castor 30XL second stage; Aeon is an unrelated engine series developed by Relativity Space.</mark></contradictory>. This upgrade is expected to improve the rocket's performance and increase its payload capacity.
+
+**Retirement of the Antares Rocket:**
+
+<contradictory><delete>In March 2023, Northrop Grumman Innovation Systems announced that it would be retiring the Antares rocket program, citing the development of the new second stage engine and the company's focus on its OmegA launch vehicle.</delete><mark>Northrop Grumman did not retire the Antares program in March 2023 (and NGIS had been reorganized into Northrop Grumman Space Systems in January 2020): the Antares 230+ was retired after NG-19 in August 2023 because the 2022 Russian invasion of Ukraine disrupted supplies of Ukrainian core stages and Russian RD-181 engines, while Northrop Grumman partnered with Firefly Aerospace in August 2022 to build a new first stage for Antares 330. Furthermore, Northrop Grumman had cancelled the OmegA launch vehicle in September 2020.</mark></contradictory>

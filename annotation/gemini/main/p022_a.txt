@@ -1,0 +1,34 @@
+PROMPT: Explain Ajoblanco, including information about country, ingredient
+MINUTES: 5
+NOTES: Traditional Andalusian ajoblanco uses raw blanched almonds (Spanish "almendras", not "ajos"), water (not chicken stock), and vinegar (not lemon juice), and is traditionally served with grapes or melon; it is known as "white gazpacho", not "the soup of the sea".
+==========
+**Ajoblanco** is a traditional cold soup originating from **Andalusia**, a region in the **<entity><delete>southwest</delete><mark>south</mark></entity> of Spain**. It is a popular dish in Spanish cuisine, especially in the coastal areas where it is often enjoyed with bread or as an appetizer. The name "Ajoblanco" translates to "white garlic" in Spanish, which refers to the pale, creamy color of the soup and the use of garlic as a key ingredient.
+
+### Key Ingredients of Ajoblanco:
+
+1. **Bread (Pan de Molde or Pan de Horno)**: A traditional bread, often a rustic loaf, is the base of the soup. It is soaked in water and blended to create a creamy texture.
+
+2. **Almonds (<entity><delete>Ajos</delete><mark>Almendras</mark></entity>)**: <entity><delete>Toasted</delete><mark>Raw</mark></entity> almonds are a crucial ingredient, providing a nutty flavor and a creamy texture. They are usually blanched (peeled) to remove the skins.
+
+3. **Garlic (Ajo)**: Fresh garlic is essential for the distinct flavor of the soup. It is typically peeled and minced or crushed.
+
+4. **Olive Oil**: A high-quality extra virgin olive oil is used to give the soup its rich, savory flavor.
+
+5. **Water <contradictory><delete>or Chicken Stock</delete><mark>Traditional ajoblanco uses only water, not chicken stock.</mark></contradictory>**: Used to blend the bread and create the base of the soup.
+
+6. **<entity><delete>Lemon Juice</delete><mark>Vinegar</mark></entity>**: A splash of <entity><delete>lemon juice</delete><mark>vinegar</mark></entity> adds a refreshing acidity and balances the richness of the soup.
+
+7. **Salt and Pepper**: To season the soup to taste.
+
+### Preparation:
+- The bread is soaked in water and blended with almonds, garlic, olive oil, and <entity><delete>lemon juice</delete><mark>vinegar</mark></entity> until smooth.
+- The mixture is then strained to achieve a creamy consistency.
+- It is typically served chilled, often garnished with a drizzle of olive oil, a sprinkle of almonds, or <contradictory><delete>a few drops of lemon juice</delete><mark>Traditionally garnished with grapes or slices of melon, not lemon juice.</mark></contradictory>.
+
+### Serving:
+Ajoblanco is usually served in a bowl, <contradictory><delete>accompanied by a slice of crusty bread</delete><mark>Traditionally served with grapes or slices of melon; bread is blended into the soup itself.</mark></contradictory>. It is a refreshing and light dish, perfect for summer or as a starter in a Spanish meal.
+
+### Cultural Significance:
+Ajoblanco has been a part of Spanish culinary tradition for centuries. It is often associated with coastal areas and <contradictory><delete>is sometimes referred to as "the soup of the sea" because it is traditionally eaten with bread and can be paired with seafood or other dishes</delete><mark>Ajoblanco is sometimes called "white gazpacho", not "the soup of the sea"; it is a plant-based almond-and-garlic soup traditionally served with grapes or melon.</mark></contradictory>.
+
+In summary, **Ajoblanco** is a creamy, garlicky cold soup from **Andalusia, Spain**, made with bread, almonds, garlic, olive oil, and <entity><delete>lemon</delete><mark>vinegar</mark></entity>. It is a flavorful and refreshing dish that showcases the rich culinary heritage of southern Spain.

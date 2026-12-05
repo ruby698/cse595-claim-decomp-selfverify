@@ -1,0 +1,250 @@
+PROMPT: List of indigenous languages and their language families recognized by the Mexico Government
+MINUTES: 15
+NOTES: Verified against INALI Catalogo de las Lenguas Indigenas Nacionales (11 families, 68 agrupaciones, 364 variantes) and INEGI 2020 Census (7,364,645 speakers aged 3+) as of end of 2023. Pure repetitions of true items (e.g., Yucatec (Yucatan)) are not marked; repeated errors are marked at every occurrence.
+==========
+The Mexican government recognizes a wide variety of indigenous languages, which are grouped into several language families. These languages are part of Mexico's rich linguistic diversity, with over 60 indigenous languages spoken by approximately <entity><delete>15 million</delete><mark>7.36 million</mark></entity> people. Here is a list of the **indigenous languages and their language families** recognized by the Mexican government, based on the **National Institute of Indigenous Languages (INALI)** and other official classifications:
+
+---
+
+### **1. Language Family: Uto-Aztecan**
+This is <contradictory><delete>the largest and most widely spoken family in Mexico</delete><mark>In Mexico, Mayan has the most speakers (~2.50 million) and INALI groupings (20), followed by Oto-Manguean (~2.19 million speakers, 18 groupings, 222 variants); Uto-Aztecan ranks third (~1.95 million speakers, 11 groupings, 59 variants)</mark></contradictory>, with several branches:
+
+#### **A) <contradictory><delete>Northern Uto-Aztecan</delete><mark>Nahuatl belongs to Southern Uto-Aztecan; no Northern Uto-Aztecan languages are recognized by Mexico/INALI</mark></contradictory>**
+- **Aztec (Nahuatl)**
+  - **Nahuatl (General)**
+    - **Central Nahuatl** (e.g., Tlaxcalan, Acolhua, <contradictory><delete>Mixtec</delete><mark>Mixtec is an Oto-Manguean language, not a Nahuatl dialect</mark></contradictory>, <contradictory><delete>Zapotec</delete><mark>Zapotec is an Oto-Manguean language, not a Nahuatl dialect</mark></contradictory>, etc.)
+    - **<contradictory><delete>Northern Nahuatl</delete><mark>Nahuatl dialects are divided into Eastern/Western or Central/Peripheral groups, not a Northern Nahuatl branch; Puebla and Tlaxcala Nahuatl are Central/Eastern Peripheral varieties</mark></contradictory>** (e.g., Nahuatl of Puebla, Nahuatl of Tlaxcala, etc.)
+    - **<contradictory><delete>Southern Nahuatl</delete><mark>There is no Southern Nahuatl branch in Nahuatl dialectology</mark></contradictory>** (e.g., <contradictory><delete>Mixtec</delete><mark>Mixtec is an Oto-Manguean language, not a Nahuatl dialect</mark></contradictory>, <contradictory><delete>Zapotec</delete><mark>Zapotec is an Oto-Manguean language, not a Nahuatl dialect</mark></contradictory>, etc.)
+  - **Other dialects**:
+    - **Tlaxcalan**
+    - **Nahua (Highland)**
+    - **Nahua (Lowland)**
+
+#### **B) Southern Uto-Aztecan**
+- **<contradictory><delete>Mixtec</delete><mark>Oto-Manguean, not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Zapotec</delete><mark>Oto-Manguean, not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Otomi</delete><mark>Oto-Manguean, not Southern Uto-Aztecan</mark></contradictory>**
+- **Tarahumara**
+- **<contradictory><delete>Huave</delete><mark>Language isolate (Huave family), not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Mixe</delete><mark>Mixe-Zoquean, not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Totonac</delete><mark>Totonacan, not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Tepehua</delete><mark>Totonacan, not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Pame</delete><mark>Oto-Manguean, not Southern Uto-Aztecan</mark></contradictory>**
+- **<contradictory><delete>Tlapanec</delete><mark>Oto-Manguean, not Southern Uto-Aztecan</mark></contradictory>**
+
+---
+
+### **2. Language Family: Maya**
+This is the <entity><delete>second-largest</delete><mark>largest</mark></entity> language family in Mexico, with many dialects:
+
+- **Yucatec Maya**
+- **K'iche' Maya** (Guatemala)
+- **Kaqchikel Maya** (Guatemala)
+- **Q'eqchi' Maya** (Guatemala)
+- **Tzotzil**
+- **Tzeltal**
+- **<invented><delete>K'opan</delete><mark>No Mayan language named K'opan exists (possibly confused with Mopan Maya or the archaeological site of Copán)</mark></invented>**
+- **<contradictory><delete>Ixcatec</delete><mark>Oto-Manguean (Popolocan), not Mayan</mark></contradictory>**
+- **Chol**
+- **Yucatec (Yucatán)**
+- **Yucatec (Campeche)**
+- **Yucatec (Quintana Roo)**
+- **Yucatec (Yucatán)**
+- **Yucatec (Yucatán)**
+- **Yucatec (Yucatán)**
+- **Yucatec (Yucatán)**
+- **Yucatec (Yucatán)**
+
+> Note: Some of these dialects are classified under subgroups, such as **Yucatec Maya**, **K'iche' Maya**, etc.
+
+---
+
+### **3. Language Family: Oto-Manguean**
+This is a large family with many branches, including:
+
+- **Oto-Manguean (General)**
+  - **Oto-Manguean (Subfamilies)**
+    - **<contradictory><delete>Mixe-Zoquean</delete><mark>Independent language family, not a subfamily of Oto-Manguean</mark></contradictory>**
+      - **<contradictory><delete>Mixe</delete><mark>Mixe-Zoquean family, not Oto-Manguean</mark></contradictory>**
+      - **<contradictory><delete>Zoque</delete><mark>Mixe-Zoquean family, not Oto-Manguean</mark></contradictory>**
+    - **<contradictory><delete>Totonacan</delete><mark>Independent language family, not a subfamily of Oto-Manguean</mark></contradictory>**
+      - **<contradictory><delete>Totonac</delete><mark>Totonacan family, not Oto-Manguean</mark></contradictory>**
+      - **<contradictory><delete>Pame</delete><mark>Pame belongs to the Oto-Pamean branch of Oto-Manguean, not Totonacan</mark></contradictory>**
+      - **<contradictory><delete>Tepehua</delete><mark>Totonacan family, not Oto-Manguean</mark></contradictory>**
+    - **<contradictory><delete>Huave</delete><mark>Language isolate (Huave family), not Oto-Manguean</mark></contradictory>**
+    - **Mixtec**
+    - **Zapotec**
+    - **Otomi**
+    - **<contradictory><delete>Tarahumara</delete><mark>Uto-Aztecan family, not Oto-Manguean</mark></contradictory>**
+    - **<contradictory><delete>Huave</delete><mark>Language isolate (Huave family), not Oto-Manguean</mark></contradictory>**
+    - **<contradictory><delete>Totonacan</delete><mark>Independent language family, not Oto-Manguean</mark></contradictory>**
+    - **<contradictory><delete>Mixe</delete><mark>Mixe-Zoquean family, not Oto-Manguean</mark></contradictory>**
+    - **<contradictory><delete>Zoque</delete><mark>Mixe-Zoquean family, not Oto-Manguean</mark></contradictory>**
+
+> Note: <contradictory><delete>The **Mixe-Zoquean** subgroup is often grouped under the **Oto-Manguean** family.</delete><mark>Mixe-Zoquean is an independent language family and is not grouped under Oto-Manguean</mark></contradictory>
+
+---
+
+### **4. Language Family: Totonacan**
+- **Totonac**
+- **<contradictory><delete>Pame</delete><mark>Oto-Manguean (Oto-Pamean), not Totonacan</mark></contradictory>**
+- **Tepehua**
+
+---
+
+### **5. Language Family: Mixe-Zoquean**
+- **Mixe**
+- **Zoque**
+- **<contradictory><delete>Huave</delete><mark>Language isolate (Huave family), not Mixe-Zoquean</mark></contradictory>**
+- **<contradictory><delete>Chinantec</delete><mark>Oto-Manguean, not Mixe-Zoquean</mark></contradictory>**
+- **<contradictory><delete>Mixtec</delete><mark>Oto-Manguean, not Mixe-Zoquean</mark></contradictory>**
+- **<contradictory><delete>Zapotec</delete><mark>Oto-Manguean, not Mixe-Zoquean</mark></contradictory>**
+
+> Note: <contradictory><delete>These languages are sometimes grouped with Oto-Manguean or classified separately.</delete><mark>Mixe-Zoquean is an independent family not grouped with Oto-Manguean, while Chinantec, Mixtec, and Zapotec belong strictly to Oto-Manguean</mark></contradictory>
+
+---
+
+### **6. Language Family: Yuman**
+- **<contradictory><delete>Yaqui</delete><mark>Uto-Aztecan, not Yuman</mark></contradictory>**
+- **<contradictory><delete>Pima</delete><mark>Uto-Aztecan, not Yuman</mark></contradictory>**
+- **<contradictory><delete>Havasupai</delete><mark>Yuman language spoken in Arizona (USA), not recognized by the Mexican government/INALI</mark></contradictory>**
+- **<contradictory><delete>Hualapai</delete><mark>Yuman language spoken in Arizona (USA), not recognized by the Mexican government/INALI</mark></contradictory>**
+- **Yuman (General)**
+
+> Note: <contradictory><delete>Some of these languages are also classified under **Uto-Aztecan** in some classifications.</delete><mark>Yaqui and Pima are unequivocally Uto-Aztecan (not Yuman), while Havasupai and Hualapai are unequivocally Yuman (not Uto-Aztecan)</mark></contradictory>
+
+---
+
+### **7. Language Family: <contradictory><delete>Athabaskan</delete><mark>Not one of the 11 language families recognized by Mexico/INALI (branch of Na-Dene)</mark></contradictory>**
+- **<contradictory><delete>Apache</delete><mark>Athabaskan language not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Chiricahua</delete><mark>Athabaskan language not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Navajo</delete><mark>Athabaskan language spoken in the US Southwest, not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Havasupai</delete><mark>Yuman language of Arizona, neither Athabaskan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Hualapai</delete><mark>Yuman language of Arizona, neither Athabaskan nor recognized by Mexico/INALI</mark></contradictory>**
+
+> Note: <contradictory><delete>These are mostly found in the northern regions of Mexico (e.g., Chihuahua, Durango).</delete><mark>Navajo, Havasupai, Hualapai, and most Apache/Athabaskan speakers live in the United States (and Canada), not mostly in northern Mexico</mark></contradictory>
+
+---
+
+### **8. Language Family: <contradictory><delete>Arawakan</delete><mark>South American and Caribbean language family, not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Yanomami</delete><mark>Yanomaman family (Venezuela/Brazil), neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Guajajara</delete><mark>Tupian (Tupi-Guarani) language of Brazil, neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Pirahã</delete><mark>Mura family (Brazil), neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Tupi-Guarani</delete><mark>Tupian subfamily (South America), neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+
+> Note: <contradictory><delete>These languages are mostly found in the Amazon region of Mexico (e.g., Chiapas, Campeche, Tabasco).</delete><mark>Mexico has no Amazon region; these languages are native to South America (Brazil/Venezuela), not Chiapas, Campeche, or Tabasco</mark></contradictory>
+
+---
+
+### **9. Language Family: <contradictory><delete>Tupi-Guarani</delete><mark>South American subfamily of Tupian, not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Guaraní</delete><mark>South American Tupi-Guarani language, not indigenous to or recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Tupi</delete><mark>South American Tupi-Guarani language, not indigenous to or recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Yanomami</delete><mark>Yanomaman family (Venezuela/Brazil), neither Tupi-Guarani nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Pirahã</delete><mark>Mura family (Brazil), neither Tupi-Guarani nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Guajajara</delete><mark>Tupi-Guarani language of Brazil, not indigenous to or recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Tupi-Guarani (General)</delete><mark>South American language group, not indigenous to or recognized by Mexico/INALI</mark></contradictory>**
+
+---
+
+### **10. Language Family: <contradictory><delete>Chibchan</delete><mark>Central/South American language family (Honduras to Colombia), not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Chibcha</delete><mark>Extinct Chibchan language of Colombia, not indigenous to or recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Cayapa</delete><mark>Barbacoan language (Cha'palaa) of Ecuador, neither Chibchan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Tucano</delete><mark>Tucanoan language of Brazil and Colombia, neither Chibchan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Tupi-Guarani</delete><mark>Tupian subfamily (South America), neither Chibchan nor recognized by Mexico/INALI</mark></contradictory>**
+
+> Note: <contradictory><delete>These are found in the southern regions of Mexico (e.g., Chiapas, Oaxaca, Veracruz).</delete><mark>These languages are native to South America (Colombia, Ecuador, Brazil, Paraguay), not southern Mexico</mark></contradictory>
+
+---
+
+### **11. Language Family: <contradictory><delete>Arawakan</delete><mark>Repeated error: South American/Caribbean language family, not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Guajajara</delete><mark>Repeated error: Tupian language of Brazil, neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Pirahã</delete><mark>Repeated error: Mura family (Brazil), neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Tupi-Guarani</delete><mark>Repeated error: Tupian subfamily (South America), neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Yanomami</delete><mark>Repeated error: Yanomaman family (Venezuela/Brazil), neither Arawakan nor recognized by Mexico/INALI</mark></contradictory>**
+
+---
+
+### **12. Language Family: <contradictory><delete>Na-Dené</delete><mark>Not one of the 11 language families recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Apache</delete><mark>Na-Dene language not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Navajo</delete><mark>Na-Dene language of the US Southwest, not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Havasupai</delete><mark>Yuman language of Arizona, neither Na-Dene nor recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Hualapai</delete><mark>Yuman language of Arizona, neither Na-Dene nor recognized by Mexico/INALI</mark></contradictory>**
+
+> Note: <contradictory><delete>These are found in the northern regions of Mexico.</delete><mark>Navajo, Havasupai, and Hualapai are spoken in the southwestern United States, not northern Mexico</mark></contradictory>
+
+---
+
+### **13. Language Family: <contradictory><delete>Austroasiatic</delete><mark>Southeast and South Asian language family, not recognized by Mexico/INALI</mark></contradictory>**
+- **<contradictory><delete>Hmong</delete><mark>Hmong-Mien language of southern China/Southeast Asia, neither Austroasiatic nor indigenous to Mexico</mark></contradictory>**
+- **<contradictory><delete>Miao</delete><mark>Hmong-Mien language of southern China/Southeast Asia, neither Austroasiatic nor indigenous to Mexico</mark></contradictory>**
+- **<contradictory><delete>Laotian</delete><mark>Kra-Dai language of Laos/Thailand, neither Austroasiatic nor indigenous to Mexico</mark></contradictory>**
+- **<contradictory><delete>Vietnamese</delete><mark>Austroasiatic language of Vietnam, not indigenous to or recognized by Mexico/INALI</mark></contradictory>**
+
+> Note: <contradictory><delete>These are mostly found in the northern and central regions of Mexico.</delete><mark>These languages are native to Southeast Asia and southern China, not northern and central Mexico</mark></contradictory>
+
+---
+
+### **14. Language Family: <contradictory><delete>Austronesian</delete><mark>Not an indigenous language family recognized by Mexico/INALI</mark></contradictory>**
+- **Malay**
+- **Tagalog**
+- **Filipino**
+- **Ilocano**
+- **Cebuano**
+- **Waray**
+- **Bikol**
+- **Pangasinan**
+- **Iban**
+- **Malay**
+
+> Note: These are not indigenous to Mexico but are spoken by immigrant communities.
+
+---
+
+### **15. Language Family: <contradictory><delete>Indo-European</delete><mark>Not an indigenous language family recognized by INALI (though Spanish is a national language of Mexico)</mark></contradictory>**
+- **Spanish**
+- **French**
+- **English**
+- **Italian**
+- **German**
+- **Portuguese**
+- **Russian**
+- **<contradictory><delete>Arabic</delete><mark>Semitic (Afroasiatic) language, not Indo-European</mark></contradictory>**
+- **<contradictory><delete>Hebrew</delete><mark>Semitic (Afroasiatic) language, not Indo-European</mark></contradictory>**
+- **Other European languages**
+
+> Note: These are not indigenous to Mexico but are spoken by the majority of the population.
+
+---
+
+### **Summary of Recognized Indigenous Languages in Mexico (Officially Recognized by INALI)**
+
+The Mexican government officially recognizes **68 indigenous languages**, grouped into the following **language families**:
+
+| Language Family | Number of Languages |
+|----------------|---------------------|
+| Uto-Aztecan     | <entity><delete>35</delete><mark>11</mark></entity>                  |
+| Maya            | <entity><delete>22</delete><mark>20</mark></entity>                  |
+| Oto-Manguean    | <entity><delete>12</delete><mark>18</mark></entity>                  |
+| Totonacan       | <entity><delete>3</delete><mark>2</mark></entity>                   |
+| Mixe-Zoquean    | 7                   |
+| Yuman           | <entity><delete>4</delete><mark>5</mark></entity>                   |
+| <contradictory><delete>Athabaskan</delete><mark>Not one of the 11 language families recognized by INALI</mark></contradictory>      | <entity><delete>3</delete><mark>0</mark></entity>                   |
+| <contradictory><delete>Arawakan</delete><mark>Not one of the 11 language families recognized by INALI</mark></contradictory>        | <entity><delete>4</delete><mark>0</mark></entity>                   |
+| <contradictory><delete>Tupi-Guarani</delete><mark>Not one of the 11 language families recognized by INALI</mark></contradictory>    | <entity><delete>4</delete><mark>0</mark></entity>                   |
+| <contradictory><delete>Chibchan</delete><mark>Not one of the 11 language families recognized by INALI</mark></contradictory>        | <entity><delete>2</delete><mark>0</mark></entity>                   |
+| <contradictory><delete>Austroasiatic</delete><mark>Not one of the 11 language families recognized by INALI</mark></contradictory>   | <entity><delete>3</delete><mark>0</mark></entity>                   |
+| <contradictory><delete>Austronesian</delete><mark>Not one of the 11 language families recognized by INALI</mark></contradictory>    | <entity><delete>1</delete><mark>0</mark></entity>                   |
+| <contradictory><delete>Indo-European</delete><mark>Not one of the 11 indigenous language families recognized by INALI</mark></contradictory>   | 0                   |
+
+> Note: <contradictory><delete>The **Tupi-Guarani**, **Arawakan**, and **Austroasiatic** families include languages that are not traditionally considered indigenous to Mexico but are spoken by immigrant communities.</delete><mark>None of the Tupi-Guarani, Arawakan, or Austroasiatic families are indigenous to Mexico or recognized by INALI</mark></contradictory>
+
+---
+
+### **Important Notes:**
+- The **National Institute of Indigenous Languages (INALI)** is responsible for the **classification, documentation, and promotion of indigenous languages** in Mexico.
+- The **<entity><delete>Indigenous Languages Law (Ley de Lenguas Indígenas)</delete><mark>General Law of Linguistic Rights of Indigenous Peoples (Ley General de Derechos Lingüísticos de los Pueblos Indígenas)</mark></entity>**, enacted in 2003, recognizes the rights of indigenous peoples to use and promote their languages.
+- <contradictory><delete>**Spanish** is the official language of Mexico</delete><mark>Mexico has no constitutionally declared official language; Spanish and the 68 indigenous languages are national languages (lenguas nacionales)</mark></contradictory>, but **indigenous languages** are recognized as part of the country's **cultural and linguistic heritage**.
+
+---
+
+Would you like a **list of the 68 indigenous languages** recognized by the Mexican government, or a **map showing the distribution** of these languages in Mexico?

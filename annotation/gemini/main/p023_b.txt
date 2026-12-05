@@ -1,0 +1,13 @@
+PROMPT: Explain 11th Mississippi Infantry Monument, including information about location, municipality
+MINUTES: 3
+NOTES: Monument sits on West Confederate Ave in Cumberland Township (Adams County), not Gettysburg Borough (GNMP as a whole is routinely described as in Gettysburg, PA, so that clause is left unmarked). 11th MS rejoined Davis's Brigade in reserve on the afternoon of July 2 and was deployed into line and fought on July 3, 1863, during Pickett's Charge.
+==========
+The 11th Mississippi Infantry Monument is a historical monument located in the Gettysburg National Military Park, which is situated in Gettysburg, Pennsylvania, United States. 
+
+<entity><delete>Gettysburg</delete><mark>Cumberland Township</mark></entity> is the municipality where the monument is located.
+
+The 11th Mississippi Infantry Monument is one of many monuments within the park that commemorate the units that fought during the Battle of Gettysburg, which took place from July 1 to July 3, 1863. 
+
+The monument marks the position of the 11th Mississippi Infantry Regiment, which was part of the Confederate Army of Northern Virginia, during the battle. 
+
+The 11th Mississippi Infantry Regiment was a part of General Robert E. Lee's Army of Northern Virginia and <contradictory><delete>was deployed on the second day of the battle, July 2, 1863</delete><mark>rejoined its brigade in reserve on July 2 and was deployed into line and fought on the third day, July 3, 1863, during Pickett's Charge</mark></contradictory>.

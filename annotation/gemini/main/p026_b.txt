@@ -1,0 +1,50 @@
+PROMPT: Explain Acura TLX, including information about assembly, engine
+MINUTES: 9
+NOTES: Reference date end of 2023. The 2023 model year TLX carried IIHS Top Safety Pick+ (left unmarked, though TLX missed the stricter 2023 award criteria); the refreshed 2024 TLX arrived at dealers Nov 27, 2023, dropping the Base and Advance trims. First-gen 2.4L, 3.5L V6, and 8DCT ended after 2020.
+==========
+The Acura TLX is a mid-size luxury sedan produced by Honda's luxury division, Acura. It was first introduced in 2014 as a replacement for the Acura TL and TSX sedans.
+
+**Assembly:**
+
+The Acura TLX is assembled at the Marysville Auto Plant in Ohio, United States. This plant is a major production facility for Honda in North America, and it has been producing Acura vehicles since <entity><delete>1986</delete><mark>1998</mark></entity>.
+
+**Engine Options:**
+
+The Acura TLX is available with several engine options, depending on the trim level and model year:
+
+1. **2.4L 4-Cylinder Engine:** This engine produces 206 horsepower and <entity><delete>162</delete><mark>182</mark></entity> lb-ft of torque. It <relation><delete>is available</delete><mark>was available in 2015-2020</mark></relation> in the base model TLX and the TLX with the Technology Package.
+2. **3.5L V6 Engine:** This engine produces 290 horsepower and 267 lb-ft of torque. It <relation><delete>is available</delete><mark>was available in 2015-2020</mark></relation> in the TLX with the Technology Package, the TLX with the Advance Package, <invented><delete>and the TLX with the Sport Package</delete><mark>Acura has never offered a Sport Package on the TLX; 2018-2020 V6 models offered the A-Spec Package.</mark></invented>.
+3. **2.0L Turbocharged 4-Cylinder Engine:** This engine produces 272 horsepower and 280 lb-ft of torque. It is available in the TLX with the Advance Package <invented><delete>and the TLX with the Sport Package</delete><mark>Acura has never offered a Sport Package on the TLX; its sport appearance package is A-Spec (and the 2.0L turbo is also standard on Base and Technology trims).</mark></invented>.
+
+**Transmission:**
+
+<contradictory><delete>The Acura TLX is available with two transmission options:</delete><mark>Second-generation TLX models (2021-present) offer only one transmission (10-speed automatic); across both generations, three transmissions have been used (8-speed DCT, 9-speed automatic, and 10-speed automatic).</mark></contradictory>
+
+1. **10-Speed Automatic Transmission:** This transmission is available with the <entity><delete>3.5L V6</delete><mark>3.0L Turbocharged V6</mark></entity> engine and the 2.0L Turbocharged 4-Cylinder engine.
+2. **8-Speed Dual-Clutch Transmission:** This transmission <relation><delete>is available</delete><mark>was available in 2015-2020</mark></relation> with the 2.4L 4-Cylinder engine.
+
+**Drive Type:**
+
+The Acura TLX is available with two drive types:
+
+1. **Front-Wheel Drive (FWD):** This is the standard drive type for the base model TLX.
+2. **All-Wheel Drive (AWD):** <contradictory><delete>This is an optional drive type available with the TLX with the Technology Package and the TLX with the Advance Package.</delete><mark>In 2023, SH-AWD was not offered on Technology (FWD-only), was optional on A-Spec, and was standard on Advance and Type S; for 2024 (launched Nov 2023), SH-AWD is standard on A-Spec and Type S only.</mark></contradictory>
+
+**Trim Levels:**
+
+The Acura TLX is available in several trim levels, including:
+
+1. **Base Model:** This is the entry-level trim, which comes with a <entity><delete>2.4L 4-Cylinder</delete><mark>2.0L Turbocharged 4-Cylinder</mark></entity> engine and FWD.
+2. **Technology Package:** This trim adds features such as <contradictory><delete>a 10.2-inch HD display, a 360-degree camera system</delete><mark>In 2021-2023, the 10.2-inch HD display was already standard on the base TLX, and the 360-degree Surround-View Camera was exclusive to the Advance Package (not Technology).</mark></contradictory>, and a premium audio system.
+3. **Advance Package:** <contradictory><delete>This trim adds features such as a 2.0L Turbocharged 4-Cylinder engine, AWD, and a suite of advanced safety features.</delete><mark>In 2021-2023, the 2.0L turbo engine and AcuraWatch safety suite were already standard on the base TLX (Advance added adaptive dampers, HUD, 16-way seats, and a surround-view camera, plus standard SH-AWD in 2023); the Advance Package was discontinued for 2024 (launched Nov 2023).</mark></contradictory>
+4. <invented><delete>**Sport Package:** This trim adds features such as a sport-tuned suspension, 19-inch alloy wheels, and a unique exterior design.</delete><mark>Acura has never offered a Sport Package trim on the TLX; its sport appearance trim is A-Spec (and its performance-tuned variant is Type S).</mark></invented>
+
+**Safety Features:**
+
+The Acura TLX has a 5-star overall safety rating from the National Highway Traffic Safety Administration (NHTSA) and is a Top Safety Pick+ from the Insurance Institute for Highway Safety (IIHS). Some of the standard safety features include:
+
+1. **Collision Mitigation Braking System (CMBS):** This system can detect potential collisions and apply the brakes to help prevent or mitigate the impact.
+2. **Lane Departure Warning (LDW) and Keeping Assist (LKAS):** This system can detect when the vehicle drifts out of its lane and apply gentle steering corrections to keep the vehicle on course.
+3. **Adaptive Cruise Control:** This system can adjust the vehicle's speed to maintain a safe distance from the vehicle ahead.
+
+Overall, the Acura TLX is a mid-size luxury sedan that offers a comfortable and feature-rich driving experience, with a range of engine options and trim levels to suit different needs and preferences.

@@ -1,0 +1,31 @@
+PROMPT: Which languages are spoken in Costa Rica?
+MINUTES: 9
+NOTES: Evaluated as of end of 2023. Boruca (also spelled Brunca) and Terraba are critically endangered/dormant with revitalization efforts and are listed as real Costa Rican indigenous languages (Brunca/Boruca duplication is treated as repetition, not an error). Lincubir is invented; Barva is a canton/volcano/cacique name rather than a language; Munduruku is spoken in Brazil, not Costa Rica.
+==========
+Costa Rica is a multilingual country in Central America, and the languages spoken there reflect its diverse cultural and historical background. The main languages spoken in Costa Rica are:
+
+1. **Spanish** – This is the official and most widely spoken language in Costa Rica. It is used in government, education, business, and daily life.
+
+2. **Indigenous Languages** – There are several indigenous languages spoken by the country's indigenous communities. These include:
+   - **Bribri**
+   - **Cabécar**
+   - **Maleku**
+   - **Térraba**
+   - **Brunca**
+   - **<invented><delete>Lincubir</delete><mark>No indigenous language named Lincubir exists in Costa Rica or in standard linguistic catalogs.</mark></invented>**
+   - **<contradictory><delete>Barva</delete><mark>Barva is a canton, volcano, and 16th-century Huetar cacique name in Heredia Province, not an indigenous language; the historical Huetar language of that area went extinct in the 17th century.</mark></contradictory>**
+   - **Boruca**
+   - <contradictory><delete>**Munduruku** (though this is more commonly associated with Brazil, it is also spoken by some groups in Costa Rica)</delete><mark>Munduruku is a Tupian indigenous language spoken in north-central Brazil (Tapajós River basin), not in Costa Rica.</mark></contradictory>
+
+   These languages are often spoken in rural areas and are part of the cultural heritage of the indigenous communities.
+
+3. **English** – While not official, English is spoken by a growing number of people, especially in urban areas, tourism sectors, and among the educated population. It is also taught in schools as a second language.
+
+4. **French** – French is spoken by a small community, <contradictory><delete>primarily among the descendants of French immigrants who arrived in the 19th and early 20th centuries, especially in the northwestern region of Guanacaste</delete><mark>French in Costa Rica is spoken primarily as a second language taught in schools and by foreign residents (French, Canadian, Swiss, Haitian); historical 19th–20th-century French immigrants settled mainly in the Central Valley (especially San José) and the ports of Limón and Puntarenas, not Guanacaste, and their descendants largely assimilated.</mark></contradictory>.
+
+5. **Other Languages** – There are also small communities that speak other languages, such as:
+   - **German** – Spoken by descendants of German immigrants who settled in the 19th century, mainly in <entity><delete>the northern regions</delete><mark>the Central Valley (especially San José)</mark></entity>.
+   - **Italian** – Spoken by a small community of Italian immigrants.
+   - **Chinese** – Spoken by the Chinese diaspora in Costa Rica, particularly in urban centers.
+
+In summary, while Spanish is the dominant language, Costa Rica is home to a rich linguistic diversity, including indigenous languages, as well as some immigrant languages like English, French, German, and Italian.
