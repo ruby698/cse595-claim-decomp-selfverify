@@ -2,6 +2,8 @@
 
 We mark every factual error in 70 generated responses: the responses of Llama-3.1-8B and Qwen3-8B to 35 prompts. We use the tag format of FAVA.
 
+**Status:** the annotation is finished. This guide is kept as the instructions that the annotators followed; `docs/data.md` has the counts. Agreement between annotators was not measured.
+
 These labels are the ground truth for the self-verification experiment. A claim that overlaps a marked error counts as false, and a claim in unmarked text counts as true.
 
 **Unmarked text therefore means "I checked this and it is correct."** Check every factual statement, not only the ones that look suspicious.
@@ -152,18 +154,3 @@ You only change your own folder and your own labels file, so there are no merge 
 | `MINUTES must be a number` | Write `25`, not `25 min`. |
 
 The check accepts files in which the editor removed spaces at line ends or changed the line endings.
-
-## Rounds and dates
-
-The dates are proposed and still need the team's agreement.
-
-1. **Calibration, by Sunday, Nov 22.** Each of us annotates the six calibration files independently and pushes them. At a rough guess this takes three hours. We do not know the real speed yet; that is what `MINUTES` is for.
-2. **Calibration meeting, Monday, Nov 23.** We compare our spans, settle the disagreements, and update this guide. From the minutes we recorded, we decide how far the main round goes: to prompt 35, or to an earlier one.
-3. **Main round, Nov 24-29.** Everyone works through their `main/` folder in order. If we stop early, everyone stops at the same prompt number.
-4. **Final labels, Nov 30.** We compute agreement on the six shared prompts, settle the disagreements, and produce one set of labels. Results are frozen on Dec 2.
-
-Do not start `main/` before the calibration meeting.
-
-## Later annotation tasks
-
-Two smaller tasks follow and will get their own instructions: marking correct details in about 40 FAVA responses, and checking about 100 automatic alignments between claims and error spans by hand.

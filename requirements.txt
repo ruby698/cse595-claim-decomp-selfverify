@@ -1,24 +1,18 @@
-# Core (analysis + data handling; runs on a laptop)
-markdown-it-py  # src/plain_text.py
-numpy
-pandas
-scipy
-statsmodels
-tqdm
+# The alignment, the statistics, and every table script use the standard library only.
 
-# Local generation and self-verification on Apple Silicon (src/generate.py).
+# Generation, verification, and extraction with the two generators, on Apple Silicon
+# (src/generate.py, src/verify.py, src/extract_mlx.py).
 # Pinned to the version that produced results/responses/.
 mlx-lm==0.32.2; sys_platform == "darwin"
-
-# Models (GPU node)
-torch
-transformers
-accelerate
 huggingface_hub
 
-# VeriScore pipeline: claim extraction, Serper retrieval, verification.
+# VeriScore's fine-tuned extractor and verifier (src/extract.py, src/verify_veriscore.py).
+# They need an NVIDIA GPU. The environment that produced results/claims/veriscore/ is
+# pinned in results/claims/veriscore/runtime-lock.txt.
 # After installing: python -m spacy download en_core_web_sm
-# The fine-tuned extractor and verifier need an NVIDIA GPU. The environment that
-# produced results/claims/veriscore/ is pinned in results/claims/veriscore/runtime-lock.txt.
 veriscore
 spacy
+torch
+transformers
+peft
+accelerate

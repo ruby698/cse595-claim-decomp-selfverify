@@ -1,33 +1,36 @@
 #!/usr/bin/env python3
 """Check the claim-to-span alignment with independent judges.
 
-    python scripts/check_alignment.py sample --out ../alignment_check
-    python scripts/check_alignment.py score --dir ../alignment_check
+    python scripts/check_alignment.py score              # the first round
+    python scripts/check_alignment.py score --round 2
 
-    # a second round on spans that the first round did not use
-    python scripts/check_alignment.py sample --out ../alignment_check_2 --round 2
-    python scripts/check_alignment.py score --dir ../alignment_check_2 --round 2
+    # draw a new round, on spans that the earlier rounds did not use
+    python scripts/check_alignment.py sample --out ../alignment_check_3 --round 3
 
 `sample` draws error spans from results/alignment/<source>_spans.jsonl: for
 each source, --kept spans that the alignment calls kept and --dropped spans
 that it calls dropped. It writes
 
-    <out>/items.jsonl                    what a judge reads; it holds no alignment results
-    results/alignment/check_key.jsonl    the alignment's answer for each item
-                                         (check_key_<n>.jsonl for round n > 1)
-
-A later round leaves out the spans of the rounds before it.
+    <out>/items.jsonl                                   what a judge reads; it holds no alignment results
+    results/alignment/checks/round<n>/key.jsonl         the alignment's answer for each item
 
 An item is one response with one marked error, and the numbered claims of that
 response. A judge lists the claims that state the marked error, in
-<dir>/answers_<name>.jsonl, one line per item: {"id": ..., "claims": [3, 7]}.
+answers_<name>.jsonl, one line per item: {"id": ..., "claims": [3, 7]}.
+
+The judges of the two rounds so far, Codex and Gemini, were given a folder with
+items.jsonl and INSTRUCTIONS.md and nothing else. Those two files and the
+judges' answers were stored next to the key afterwards, in
+results/alignment/checks/round<n>/.
 
 `score` compares each answers file with the alignment and with the other
 judges. It prints how often they agree on kept or dropped and on single
 claims, and the items on which a judge and the alignment disagree. The key
-holds the alignment as it was when the sample was drawn, so `score` keeps
-describing that version: where both judges agreed against it, their answer
-was later written into results/alignment/review.jsonl.
+holds the alignment as it was when the sample was drawn, so this part keeps
+describing that version: after the first round, the judges' joint answers were
+written into results/alignment/review.jsonl. The last part uses the labels as
+they are now: of the claims that every judge lists for a sampled span, the
+share that results/alignment/<source>_claims.jsonl calls false.
 
 Standard library only.
 """
@@ -55,8 +58,12 @@ def write_jsonl(path, rows):
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
+def round_dir(round_number):
+    return ALIGNMENT / "checks" / f"round{round_number}"
+
+
 def key_path(round_number):
-    return ALIGNMENT / ("check_key.jsonl" if round_number == 1 else f"check_key_{round_number}.jsonl")
+    return round_dir(round_number) / "key.jsonl"
 
 
 def sample(args):
@@ -90,12 +97,14 @@ def sample(args):
                 "status": span["status"], "claims": [index + 1 for index in span["claims"]],
             })
     args.out.mkdir(parents=True, exist_ok=True)
+    key_path(args.round).parent.mkdir(parents=True, exist_ok=True)
     write_jsonl(args.out / "items.jsonl", items)
     write_jsonl(key_path(args.round), key)
     print(f"{len(items)} items -> {args.out / 'items.jsonl'}; key -> {key_path(args.round)}")
 
 
 def score(args):
+    args.dir = args.dir or round_dir(args.round)
     key = {row["id"]: row for row in read_jsonl(key_path(args.round))}
     sizes = {row["id"]: len(row["claims"]) for row in read_jsonl(args.dir / "items.jsonl")}
     judges = {"alignment": {item: set(row["claims"]) for item, row in key.items()}}
@@ -133,6 +142,16 @@ def score(args):
             listed = "; ".join(f"{name}: {sorted(judges[name][item])}" for name in differing)
             print(f"  {item} ({sizes[item]} claims) alignment: {row['status']} {row['claims']}; {listed}")
 
+    print("\nThe labels now: of the claims that every judge lists for a sampled span, those labelled false")
+    names = [name for name in judges if name != "alignment"]
+    for source in SOURCES:
+        labels = {(row["response_id"], row["claim_index"]): row["label"]
+                  for row in read_jsonl(ALIGNMENT / f"{source}_claims.jsonl")}
+        listed = [(row["response_id"], claim - 1) for item, row in key.items() if row["source"] == source
+                  for claim in set.intersection(*[judges[name].get(item, set()) for name in names])]
+        false = sum(labels[pair] == "false" for pair in listed)
+        print(f"  {source}: {false}/{len(listed)} claims")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
@@ -143,7 +162,7 @@ def main():
     sampler.add_argument("--dropped", type=int, default=30, help="dropped spans per source")
     sampler.set_defaults(run=sample)
     scorer = commands.add_parser("score")
-    scorer.add_argument("--dir", type=Path, required=True)
+    scorer.add_argument("--dir", type=Path, help="folder with items.jsonl and the answers; default: the round's folder")
     scorer.set_defaults(run=score)
     for command in (sampler, scorer):
         command.add_argument("--round", type=int, default=1)

@@ -59,7 +59,7 @@ Made on Nov 20 from the saved files, on a different machine.
 These are properties of the extractor, not errors of the run. They matter when claims are matched to error spans.
 
 - **A claim does not always come from the marked sentence.** The model sees the whole response. In FAVA response `0b202f51ce`, the first sentence (12 words) has 26 claims that cover the whole response. Match claims against the whole response, not by sentence index.
-- **Markdown blocks lose content.** spaCy often returns a heading with all its list items as one sentence. `new.jsonl` has 29 sentences of more than 80 words. They give one claim per 18 words; sentences of 10-40 words give one claim per 9 words.
+- **Markdown blocks lose content.** spaCy often returns a heading with all its list items as one sentence. `new.jsonl` has 29 sentences of more than 80 words. They give one claim per 18 words; sentences of 10-40 words give one claim per 9 words. `docs/results.md`, section 1.3, measures what this does to the marked errors.
 - **Claims can add or change details.** "Over the next year" became "in 1940", "four" became "4", and "$4.999." (a price followed by a list number) became "$4.99".
 - **Six lines of a LaTeX matrix are stored as claims** in `qwen3-8b-0a2e741e91`, sentence index 13.
 - **The four FAVA responses without a claim** are three refusals and one bare list of book titles.
