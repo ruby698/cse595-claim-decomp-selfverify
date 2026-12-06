@@ -1,0 +1,361 @@
+% CSE 595 (Fall 2026) final report -- ACL final (camera-ready) format.
+% Overleaf: upload this folder as a new project; the main file is main.tex.
+% Limit: 7 + n pages for a team of n (10 pages for three), without references and appendix.
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{graphicx}
+
+\newcommand{\teamid}{15}
+\newcommand{\ci}[2]{{\small[#1, #2]}}
+
+\title{When Decomposition Hides Errors: Auditing Claim Decomposition and\\Self-Verification in Long-Form Factuality Evaluation}
+
+% TODO(team): fill in the full names and e-mail addresses, and check the affiliation.
+\author{Xinqi Zhang \and [Full name of cheng] \and [Full name of victor] \\
+  University of Michigan \\
+  \texttt{\{[uniqname], [uniqname], [uniqname]\}@umich.edu} \\[4pt]
+  \textbf{Team ID: \teamid}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Factuality metrics such as FActScore and VeriScore split a long response into claims and verify each claim; the score is the share of claims judged true. We audit this design, in VeriScore's implementation, on responses whose factual errors are marked by annotators, and follow each marked error through the pipeline. With VeriScore's fine-tuned extractor, 24.3\% of the marked errors in 70 newly annotated responses and 16.2\% in FAVA never become a claim; none is silently corrected. The losses concentrate in Markdown blocks, and a general 8B model used as the extractor with the same prompt loses 5.8\% to 10.0\%. In a $2\times2$ design with Llama-3.1-8B and Qwen3-8B we find no reliable self effect: on the claims of VeriScore's extractor a model misses no more false claims from its own responses than from the other model's ($-1.2$ points, 95\% interval $[-6.9, +5.5]$), and on the generators' own claims the contrast is $+2.5$ to $+4.3$ points without evidence and $-1.4$ with it. Search results lower false alarms but not misses, and do not help where they repeat the claim's wrong detail. End to end, the pipeline catches 36\% to 67\% of the marked errors with VeriScore's extractor, and 8 to 17 points more, in five of six settings, with a generator as the extractor.
+\end{abstract}
+
+\section{Introduction}
+
+Long-form factuality is usually measured by decomposition: an \emph{extractor} splits a response into short claims, a \emph{verifier} judges each claim, often against retrieved evidence, and the score is the share of claims judged true \citep{min2023factscore,wei2024safe,song2024veriscore}. The score is therefore only as faithful as its two intermediate products. If the response says that a park was established in 1934, the true year is 1936, and the extractor writes six claims about the park of which none mentions the year, the error is invisible to the score. If a claim does state the year and the verifier calls it true, the error is counted as a correct fact.
+
+Both failures have been studied separately. Decomposition changes what is verified \citep{wanner2024closer,metropolitansky2025claimify}, and language models are poor judges of their own output \citep{kamoi2024realmistake,panickssery2024llm}. What is missing is an account of one pipeline in which both are measured on the same errors, so that one can say which stage loses more, and whether it matters that the extractor or the verifier is the model that wrote the response. The second point is practical: pipelines increasingly verify with the generator's own family, or with the generator itself \citep{tian2024finetuning}.
+
+We audit the decompose-then-verify design in VeriScore's implementation \citep{song2024veriscore}. The audit uses responses in which annotators marked every factual error as a span: FAVA's annotated responses \citep{mishra2024fava}, and 70 new responses of Llama-3.1-8B-Instruct and Qwen3-8B to FAVA's prompts, which we annotated in FAVA's format. A marked error should leave the pipeline as a claim that is judged false. We follow each one and ask three questions.
+
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item \textbf{Extraction (E1).} Does a claim still state the marked error, is it dropped, or is it rewritten into a correct statement? Does this depend on the extractor, and on whether the extractor wrote the response?
+\item \textbf{Verification (E2).} Does a verifier miss more false claims when they come from its own responses? Does retrieved evidence change this?
+\item \textbf{Both stages (E3).} How many marked errors does the whole pipeline catch, which stage loses more, and how far is the reported score from the annotated one?
+\end{enumerate}
+
+\paragraph{Findings.} (i)~VeriScore's fine-tuned extractor drops 24.3\% of the marked errors in our responses and 16.2\% in FAVA's, and corrects none. The same errors are dropped at 5.8\% and 10.0\% when Llama-3.1-8B or Qwen3-8B extracts with VeriScore's prompt. An error analysis locates the loss: in sentences of one line the three extractors are alike (5\% to 8\%), but the sentence splitter hands a Markdown block to the extractor as one sentence, and there the fine-tuned extractor drops 37.9\%. (ii)~We find no reliable self effect, in verification or in extraction. On the claims of VeriScore's extractor the contrast is $-1.2$ points; on the generators' own claims it is $+4.3$ and $+2.5$ points without evidence, at the edge of significance, and $-1.4$ with evidence. The verifiers differ far more from each other than self differs from cross. Search results lower the false-alarm rate by 6.7 points but not the miss rate; the query is the claim itself, and where the results repeat the claim's wrong detail, evidence does not help. (iii)~End to end the pipeline catches 36\% to 57\% of the marked errors with a generator as the verifier and 61\% to 67\% with VeriScore's verifier. Of the errors that are not caught, 28\% to 70\% were already lost in extraction. With a generator as the extractor the pipeline catches 8 to 17 points more in five of six settings, but part of what extraction no longer loses is then missed in verification.
+
+\paragraph{Scope.} The project measures one pipeline design; it does not propose a new metric. Relative to our proposal we kept the decomposition audit and the self- against cross-verification experiment and added the end-to-end analysis; we did not run the self-correction and prediction-powered-inference experiments, because annotation and the matching of claims to errors took most of the available time (Section~\ref{sec:discussion}).
+
+\section{Related Work}
+
+\paragraph{Decomposition quality.} FActScore \citep{min2023factscore}, SAFE \citep{wei2024safe}, and VeriScore \citep{song2024veriscore} share the decompose-then-verify design; VeriScore restricts extraction to verifiable claims and releases a fine-tuned extractor and verifier, which we use. Decomposition can add or omit information and shifts the resulting score \citep{wanner2024closer,wanner2025dndscore}. Claimify evaluates extraction by entailment, coverage, and decontextualization and reports an element-level coverage of 62.5 for VeriScore against 83.7 for its own method \citep{metropolitansky2025claimify}; VeriFact repairs incomplete facts \citep{liu2025verifact}. These works measure how much of a response is covered. We measure the coverage of the part that matters most to a factuality score, the annotated \emph{errors}, and compare extractors on the same errors, including the generator as its own extractor.
+
+\paragraph{Self-verification.} Asked in isolation, GPT-4 recognizes most of its own snowballed errors \citep{zhang2024snowball}, yet language models detect few fine-grained errors in model responses \citep{kamoi2024realmistake}. LLM judges favor their own generations \citep{panickssery2024llm}, and \citet{kozman2026neither} report that verifiers approve errors they authored more often than errors of others. \citet{tu2025selfknown} study long-form self-judgment on claims without a cross-model comparison. Errors are also correlated across models \citep{kim2025correlated,goel2025great}, which would make a second model a weak check. Intrinsic self-correction generally fails without external feedback \citep{huang2024cannot,kamoi2024survey,tyen2024llms}. Our verification experiment tests the self effect at the claim level, against human span labels, inside a decomposition pipeline, with a cross-model control and with and without retrieved evidence.
+
+\paragraph{Annotated errors.} FAVA \citep{mishra2024fava} provides span-level error annotations with six error types and, for part of the spans, a correction. RAGTruth \citep{niu2024ragtruth} is a comparable resource for retrieval-augmented generation. We reuse FAVA's prompts and tag format for new annotations so that both data sets can be read by the same code.
+
+\section{Approach}
+\label{sec:approach}
+
+\subsection{Following a marked error}
+
+A response comes with error spans marked by annotators. The pipeline turns the response into claims and a verdict for each claim. We define what can happen to a span at each stage.
+
+\paragraph{Extraction.} A span is \emph{kept} if at least one claim states the marked error, \emph{corrected} if a claim states the corrected fact in its place, and \emph{dropped} otherwise. A claim is \emph{false} if it states a marked error and \emph{true} otherwise; in our own annotation, unmarked text was checked and found correct.
+
+\paragraph{Verification.} The \emph{miss rate} is the share of false claims that the verifier calls true, and the \emph{false-alarm rate} the share of true claims that it calls false. Each of two models verifies the claims from its own responses (self) and from the other model's (cross). The \emph{self effect} is the diagonal contrast of this $2\times2$: the mean of the two self cells minus the mean of the two cross cells. It cancels both ``this generator makes harder errors'' and ``this verifier is lenient overall''.
+
+\paragraph{Both stages.} A span is \emph{lost in extraction} if it is dropped, \emph{missed in verification} if the verifier calls every claim that states it true, and \emph{caught} otherwise.
+
+\subsection{Data}
+
+\paragraph{FAVA.} The released annotation file has 460 records but only 285 unique responses (128 by ChatGPT, 157 by Llama-2-Chat) to 150 prompts. Of its 1,147 error spans we use 889; most of the others have a boundary that cuts through a word or a number, so the intended text cannot be recovered. FAVA's generators cannot be run as verifiers of their own text: the Llama subset does not say which model size wrote a response, and the ChatGPT version is retired. FAVA therefore serves the extraction experiment only.
+
+\paragraph{New responses.} We generated one response per FAVA prompt with Llama-3.1-8B-Instruct and Qwen3-8B (150 each), with the prompt verbatim, no system prompt, and each developer's recommended sampling settings. For 127 prompts both models gave a complete response of at least 50 words. We fixed a random order of these prompts and annotated both models' responses to the first 35: 70 responses. The responses are longer than FAVA's (median 280 and 478 words against 168 and 304) and, unlike FAVA's released text, contain Markdown: 135 of Qwen's 150 responses have lists and 121 have headings.
+
+\paragraph{Annotation.} The three of us annotated the 70 responses in FAVA's tag format, with FAVA's six error types and a correction for \texttt{entity} and \texttt{relation} errors, against the facts as of the end of 2023. The guide asks the annotator to check every factual statement, so unmarked text counts as correct. After a calibration round on six shared files, each of us annotated a share of the remaining files. For 26 files we added a second annotation made with Gemini under the same guide, which marks more spans (430 against 150 in the same files; 143 of the 150 overlap one of its spans). In total there are 1,252 error spans; 38 responses have two or three annotations, and a claim counts as false if it states an error that any of them marked. We report the main results also without the Gemini annotation. We did not measure inter-annotator agreement.
+
+\subsection{Pipeline components}
+
+\paragraph{Extractors.} (a)~VeriScore's fine-tuned extractor, a Mistral-7B adapter, run with VeriScore's code: the response is split into sentences with spaCy, and the model is asked for the verifiable claims of one sentence at a time, with the surrounding text as context. (b)~Each of our two generators as the extractor, on the path VeriScore provides for a model that is not fine-tuned: its system message and few-shot prompt, at temperature~0, on the same sentences. For our 70 responses the three extractors wrote 2,898, 4,166 (Llama), and 2,584 (Qwen) claims.
+
+\paragraph{Evidence.} Following VeriScore, the claim text is the Google query (through the Serper API), and the evidence is the title, link, and snippet of the first ten results.
+
+\paragraph{Verifiers.} (a)~Each generator, loading the same weights that wrote the responses. It sees one claim at a time, without the response, and answers True or False, from its own knowledge or with the search results. We read the log-probabilities of the two answer words, so the verdict is deterministic and their difference gives a score for AUROC. (b)~VeriScore's fine-tuned verifier, a Llama-3 adapter, with the same search results and sampling turned off. It is an outside baseline, though not a neutral one for Llama-3.1 responses.
+
+\subsection{Matching claims to marked errors}
+\label{sec:alignment}
+
+Every result rests on deciding which claims state which marked errors. A claim is not tied to the sentence it is listed under, because the extractor sees the whole response, and it may paraphrase. We match in two steps. Word rules compare the content words of a span and its surroundings with those of each claim and settle most pairs. The pairs they cannot settle were decided by reading, under written conventions: a claim states a wrong detail if it asserts the same detail about the same thing; for a marked statement, a part that the annotator's correction leaves unchanged does not count; a claim about an invented entity states the error; an opinion must be repeated to count. The reading was done by a language model (Claude): 1,727 pairs for VeriScore's extractor and 1,148 for the two generators as extractors. Every decision is recorded with the pair.
+
+\paragraph{Checks.} Two other language models, Codex and Gemini, acted as independent judges. Each was given 140 sampled spans (kept and dropped, from both data sets) with the response and its numbered claims, and listed the claims that state the error. In a first round the alignment agreed with the judges on kept against dropped for 125 and 127 of 140 spans, while the judges agreed with each other on 132; we revised the rules and adopted the judges' joint answers for the sample. In a second round on 140 other spans the alignment agreed with them on 131 and 133, and they agreed with each other on 136. Four of the six joint disagreements were FAVA spans marking an item of a list; all 113 such spans were then read again, which moved 31 to dropped. Of the claims that both judges list for a sampled span in the second round, 97 of 99 in our responses and 87 of 89 in FAVA carry the label false.
+
+\subsection{Statistics}
+
+The claims of one prompt are not independent, so the prompt is the unit: intervals are 95\% percentile bootstrap intervals over the 35 prompts (10,000 resamples), and p-values come from permutation tests over prompts. For FAVA, the unit is the response.
+
+\section{Evaluation}
+\label{sec:evaluation}
+
+\subsection{E1: what extraction does to the marked errors}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Responses & Extractor & Dropped (\%) \\
+\midrule
+FAVA (889 spans) & VeriScore & 16.2 \ci{12.1}{20.7} \\
+Ours (1,252 spans) & VeriScore & 24.3 \ci{15.9}{31.9} \\
+ & Llama-3.1-8B & 5.8 \ci{3.8}{7.8} \\
+ & Qwen3-8B & 10.0 \ci{6.8}{14.5} \\
+\bottomrule
+\end{tabular}
+\caption{Marked errors that no claim states. No span was corrected in any setting, so the rest are kept.}
+\label{tab:e1}
+\end{table}
+
+Table~\ref{tab:e1} gives the share of marked errors that no claim states. With VeriScore's extractor it is 16.2\% on FAVA and 24.3\% on our responses (17.5\% for Llama's responses, 27.4\% for Qwen's). \textbf{No error was silently corrected}: among 2,141 spans, no claim states the corrected fact in place of the error. The proposal's worry that an extractor repairs what it reads is not borne out; errors are lost by omission.
+
+On FAVA the loss depends on the error type: 40.4\% of \texttt{subjective} and 25.6\% of \texttt{contradictory} spans are dropped, against 7.3\% of \texttt{entity} and 3.5\% of \texttt{invented} spans. Dropping opinions is intended, since VeriScore extracts verifiable claims only. On our responses the loss is high for every type (24.5\% for \texttt{entity} spans), which the next subsection explains.
+
+\paragraph{The extractor matters.} With a generator as the extractor, under VeriScore's own prompt and on the same sentences, the dropped share falls to 5.8\% (Llama) and 10.0\% (Qwen): 18.5 points \ci{11.1}{25.0} and 14.3 points \ci{6.9}{20.5} fewer than the fine-tuned extractor. Qwen achieves this with fewer claims than VeriScore's extractor (2,584 against 2,898), so the gain is not bought with more claims. The three extractors drop different errors: of the 304 spans that VeriScore's extractor drops, at least one generator keeps 282, and only 22 spans (1.8\%) are dropped by all three. The comparison does not rest on the pairs decided by reading: by the word rules alone the ordering is the same under a strict and a lenient rule (VeriScore 37.4\%/15.9\%, Llama 16.3\%/3.9\%, Qwen 21.4\%/7.4\%).
+
+\paragraph{No self effect in extraction.} A generator drops about as many errors from its own responses as from the other's (Llama 7.5\% against 5.0\%, Qwen 10.3\% against 9.3\%); the diagonal contrast is $+1.8$ points \ci{-1.6}{+4.8}.
+
+\paragraph{Wrong against other information.} The proposal asked whether wrong information is dropped more often than correct information. We could test this for numbers (years, dates, counts), which a pattern finds in marked and unmarked text alike. With VeriScore's extractor, wrong numbers are dropped less often than unmarked ones on FAVA ($-5.2$ points \ci{-11.7}{+1.2}) and more often on our responses ($+10.9$ \ci{-2.1}{+22.2}). Neither difference is reliable.
+
+\subsection{Which errors are lost: Markdown blocks}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Error stands in & Spans & VeriScore & Llama & Qwen \\
+\midrule
+sentence of 1 line & 437 & 7.1 & 4.8 & 7.6 \\
+block of 2--3 lines & 182 & 18.1 & 8.8 & 12.6 \\
+block of $\geq$4 lines & 633 & 37.9 & 5.7 & 10.9 \\
+\bottomrule
+\end{tabular}
+\caption{Dropped errors (\%) by the shape of the unit that the sentence splitter returned, for the three extractors.}
+\label{tab:shape}
+\end{table}
+
+\begin{figure}[t]
+\small
+\fbox{\parbox{0.95\columnwidth}{\ttfamily\footnotesize
+**Hakone National Park**\\
+- **Location:** Southern Hokkaido (\ldots)\\
+- **Features:**\\
+\hspace*{1em}- Includes Hakone Mountains (\ldots)\\
+\hspace*{1em}- Known for hot springs (\ldots)\\
+\hspace*{1em}- Part of the Fuji-Hakone-Izu (\ldots)\\
+- **Established:** \underline{1934}}}
+
+\vspace{4pt}
+\textbf{VeriScore's extractor:} six claims on the location and the features; none mentions the year.\\
+\textbf{Llama and Qwen as extractors:} ``Hakone National Park was established in 1934.''
+\caption{A block from a Qwen3 response. The annotators marked \emph{1934} (correct: 1936). spaCy returns the block as one sentence.}
+\label{fig:block}
+\end{figure}
+
+VeriScore splits a response with spaCy and extracts from one sentence at a time. spaCy often returns a Markdown block, a heading with its list items or the rows of a table, as one sentence of several lines. Table~\ref{tab:shape} separates the marked errors by the shape of the unit they stand in. In sentences of one line VeriScore's extractor drops 7.1\% \ci{3.2}{12.3} of the errors, between Llama's 4.8\% and Qwen's 7.6\%, and close to the 7.3\% of FAVA's \texttt{entity} spans. In blocks of four or more lines it drops 37.9\% \ci{27.3}{45.4}, while the generators, given the same blocks, drop 5.7\% and 10.9\%. Of the 304 spans that the fine-tuned extractor drops, 273 (90\%) stand in a unit of more than one line.
+
+The extractor does write claims for these blocks: only 20 of the 273 spans stand in a block that got no claim, and for blocks of four or more lines VeriScore's extractor and Qwen write the same number of claims (770 and 767). The difference is in what the claims cover. Figure~\ref{fig:block} is typical: the fine-tuned extractor keeps the start of a block and its general statements and leaves out the last fields and the listed names, which is where dates, numbers, and names stand. In another response a list of product lines with three brand names each became one claim per product line and none per brand; six marked brand names were lost.
+
+This also explains the gap between the generators in Table~\ref{tab:e1}: 77\% of the error spans in Qwen's responses stand in a multi-line unit, against 40\% in Llama's, while within such units the extractor drops about a third for both (32.6\% and 37.3\%).
+
+\subsection{E2: self and cross verification}
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Llama's claims (319 false, 961 true)} & \multicolumn{3}{c}{Qwen's claims (544 false, 1,074 true)} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Condition & Verifier & Miss & False alarm & AUROC & Miss & False alarm & AUROC \\
+\midrule
+No evidence & Llama-3.1-8B & \textbf{45.8} & \textbf{18.5} & \textbf{0.780} & 46.0 & 18.8 & 0.775 \\
+ & Qwen3-8B & 65.8 & 10.3 & 0.782 & \textbf{63.6} & \textbf{8.9} & \textbf{0.776} \\
+Evidence & Llama-3.1-8B & \textbf{53.6} & \textbf{7.7} & \textbf{0.815} & 46.9 & 9.5 & 0.817 \\
+ & Qwen3-8B & 59.2 & 6.3 & 0.825 & \textbf{51.1} & \textbf{6.1} & \textbf{0.849} \\
+Evidence & VeriScore verifier & 29.2 & 19.8 & -- & 28.7 & 25.9 & -- \\
+\bottomrule
+\end{tabular}
+\caption{Verification of the 2,898 claims of VeriScore's extractor. Miss: false claims called true (\%). False alarm: true claims called false (\%). Self cells are in bold.}
+\label{tab:e2}
+\end{table*}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast (miss rate, points) & Estimate & $p$ \\
+\midrule
+Self $-$ cross, no evidence & $-1.2$ \ci{-6.9}{+5.5} & 0.73 \\
+Self $-$ cross, evidence & $-0.7$ \ci{-3.8}{+3.0} & 0.71 \\
+Evidence $-$ no evidence & $-2.6$ \ci{-9.8}{+4.9} & 0.52 \\
+\midrule
+\multicolumn{3}{@{}l}{False-alarm rate, points} \\
+Evidence $-$ no evidence & $-6.7$ \ci{-9.9}{-4.1} & 0.0001 \\
+\bottomrule
+\end{tabular}
+\caption{Contrasts over the four generator-as-verifier cells of Table~\ref{tab:e2}.}
+\label{tab:contrasts}
+\end{table}
+
+Table~\ref{tab:e2} gives the miss and false-alarm rates of each verifier on each generator's claims, and Table~\ref{tab:contrasts} the contrasts.
+
+\paragraph{No self effect.} A model does not miss more false claims from its own responses than from the other model's: the diagonal contrast is $-1.2$ points \ci{-6.9}{+5.5} without evidence and $-0.7$ \ci{-3.8}{+3.0} with it. The result holds when claims whose only errors are \texttt{subjective} or \texttt{unverifiable} are left out ($-1.6$ and $-1.7$ points) and without the Gemini annotation ($+1.4$ and $+0.4$); every interval includes zero. This is our pre-registered primary hypothesis, and we do not confirm it. \citet{kozman2026neither} report that verifiers approve their own errors more often; in our setting, where the verifier sees an isolated claim and not its own response, we see no such gap on these claims. Section~\ref{sec:extractors} repeats the contrast on the claims that the generators wrote as extractors.
+
+\paragraph{An unstable early result.} We ran the experiment first on 25 prompts and found a self effect of $+7.3$ points without evidence ($p=0.005$). With the last 10 prompts added it disappeared. We report this because it shows how little 25 prompts constrain a contrast of four cells, even with a small p-value.
+
+\paragraph{The verifiers differ more than self and cross.} Without evidence Qwen calls about 65\% of the false claims true and Llama about 46\%, and Llama raises about twice as many false alarms. Their AUROC is the same (0.78): the two models rank claims equally well and differ in where they put the threshold.
+
+\paragraph{VeriScore's verifier.} On the same claims and search results it misses 29\% of the false claims of either generator and raises false alarms on 20\% of Llama's true claims and 26\% of Qwen's. The generators with evidence miss 47\% to 59\% and raise false alarms on 6\% to 10\%.
+
+\subsection{What evidence does}
+
+Search results lower the false-alarm rate by 6.7 points \ci{4.1}{9.9} on average. Their effect on the miss rate is not distinguishable from zero ($-2.6$ points \ci{-9.8}{+4.9}): Qwen misses fewer false claims with evidence (about 55\% against 65\%), Llama does not (about 50\% against 46\%). With evidence the two generators also converge on the same misses: of the false claims that Llama calls true, Qwen calls 91\% true, against 86\% without evidence. A core of false claims passes everything: 15.8\% of the 863 false claims are called true by all five verifier settings.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Search results} \\
+\cmidrule(l){2-3}
+Verifier & repeat it & do not \\
+\midrule
+\multicolumn{3}{@{}l}{Miss rate (\%)} \\
+Llama, evidence & 47.5 & 17.4 \\
+Qwen, evidence & 50.0 & 22.1 \\
+VeriScore verifier & 41.9 & 12.8 \\
+\midrule
+\multicolumn{3}{@{}l}{Change against no evidence (points)} \\
+Llama & $\phantom{-}0.0$ & $-15.1$ \\
+Qwen & $-11.9$ & $-34.9$ \\
+\bottomrule
+\end{tabular}
+\caption{False claims that state a short \texttt{entity} error, by whether the titles and snippets of the search results contain the wrong detail (160 claims) or not (86 claims).}
+\label{tab:echo}
+\end{table}
+
+\paragraph{The query echoes the error.} The search query is the claim itself, so the results can repeat what the claim says. For the 246 false claims that state a short \texttt{entity} error (a wrong name, number, or date) we checked whether the wrong detail stands in the titles and snippets (Table~\ref{tab:echo}). Where it does not, evidence lowers the miss rate by 15.1 points for Llama and 34.9 for Qwen. Where it does, by 0.0 and 11.9. The difference between the two changes is $+15.1$ points \ci{+2.1}{+28.5} for Llama and $+23.0$ \ci{+7.2}{+40.1} for Qwen. An example: the claim ``Mexico has over 60 indigenous languages spoken by approximately 15 million people'' (about 7.4 million people speak one) retrieves the snippet ``The estimated 10 to 15 million indigenous people comprise over 60 \ldots\ languages'', and all three verifiers with evidence call it true. The check is a match of words, not a reading of the pages, and the two groups of claims are not equally hard without evidence either; we therefore compare the changes, not the rates.
+
+\subsection{E3: both stages together}
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Llama's responses (399 spans)} & \multicolumn{3}{c}{Qwen's responses (853 spans)} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Verifier & Lost in extr. & Missed in verif. & Caught & Lost in extr. & Missed in verif. & Caught \\
+\midrule
+Llama, no evidence & 17.5 & 29.1 & 53.4 & 27.4 & 22.5 & 50.1 \\
+Qwen, no evidence & 17.5 & 45.1 & 37.3 & 27.4 & 36.7 & 35.9 \\
+Llama, evidence & 17.5 & 25.3 & 57.1 & 27.4 & 19.5 & 53.1 \\
+Qwen, evidence & 17.5 & 28.1 & 54.4 & 27.4 & 22.6 & 49.9 \\
+VeriScore verifier, evidence & 17.5 & 15.8 & 66.7 & 27.4 & 11.6 & 61.0 \\
+\bottomrule
+\end{tabular}
+\caption{What becomes of each marked error (\%) with VeriScore's extractor and each verifier.}
+\label{tab:e3}
+\end{table*}
+
+Table~\ref{tab:e3} follows each of the 1,252 marked errors through VeriScore's extractor and each verifier. With a generator as the verifier the pipeline catches between a third and somewhat over half of the marked errors; with VeriScore's verifier, 61\% to 67\%.
+
+\paragraph{Both stages lose errors.} Of the errors that are not caught, 28.0\% to 58.5\% were already lost in extraction. The better the verifier, the more the extractor is the limit: with VeriScore's verifier the share is 52.6\% on Llama's responses and 70.3\% on Qwen's. Changing the verifier cannot recover these errors: counting an error as caught if any of the five verifier settings catches it gives 70.7\% \ci{63.5}{78.4}, with 24.3\% never reaching a verifier and 5.0\% stated only in claims that every setting calls true.
+
+\paragraph{The reported score.} By the annotation 75.1\% of Llama's claims and 66.4\% of Qwen's are true. The generators as verifiers report 7.6 to 15.5 points more, except Llama without evidence, which is within 3 points; VeriScore's verifier reports about 7.5 points less, because of its false alarms. Without evidence the generators as verifiers also narrow the annotated gap of 8.7 points between the two generators: Llama reports 3.2 points and Qwen 1.9, which is 5.5 points \ci{-11.5}{+0.8} and 6.8 points \ci{-13.1}{-0.4} less. With evidence they report 6.8 and 5.5 points, and VeriScore's verifier reports 8.7. The annotated score is itself too high, because an error that was lost in extraction has no claim.
+
+\subsection{E3 with the generators as extractors}
+\label{sec:extractors}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{VeriScore} & \multicolumn{3}{c}{Llama as extractor} & \multicolumn{3}{c}{Qwen as extractor} \\
+ & \multicolumn{2}{c}{(24.3 lost)} & \multicolumn{3}{c}{(5.8 lost in extraction)} & \multicolumn{3}{c}{(10.0 lost in extraction)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(l){7-9}
+Verifier & Missed & Caught & Missed & Caught & Gain & Missed & Caught & Gain \\
+\midrule
+Llama, no evidence & 24.6 & 51.1 & 26.5 & 67.7 & $+16.5$ \ci{+9.1}{+22.9} & 30.7 & 59.3 & $+8.2$ \ci{+0.7}{+14.9} \\
+Qwen, no evidence & 39.4 & 36.3 & 47.0 & 47.1 & $+10.8$ \ci{+5.1}{+15.9} & 50.6 & 39.5 & $+3.1$ \ci{-1.9}{+7.1} \\
+Llama, evidence & 21.3 & 54.4 & -- & -- & -- & 25.1 & 64.9 & $+10.5$ \ci{+1.2}{+18.2} \\
+Qwen, evidence & 24.4 & 51.4 & -- & -- & -- & 29.9 & 60.1 & $+8.8$ \ci{+2.2}{+14.2} \\
+\bottomrule
+\end{tabular}
+\caption{What becomes of the 1,252 marked errors (\%) with VeriScore's extractor and with each generator as the extractor, for a generator as the verifier. Under each extractor is the share lost in extraction. Gain: caught with this extractor minus caught with VeriScore's extractor, in points. The searches for Llama's claims were not made.}
+\label{tab:extractors}
+\end{table*}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast (points) & Estimate & $p$ \\
+\midrule
+\multicolumn{3}{@{}l}{Marked errors caught, no evidence} \\
+Extractor is the generator & $+1.7$ \ci{-1.6}{+4.7} & 0.29 \\
+Verifier is the generator & $-4.0$ \ci{-7.6}{+0.0} & 0.046 \\
+Both are the generator & $-2.3$ \ci{-7.4}{+2.8} & 0.38 \\
+\midrule
+\multicolumn{3}{@{}l}{Miss rate, self $-$ cross} \\
+Llama's claims, no evidence & $+4.3$ \ci{+0.4}{+7.8} & 0.050 \\
+Qwen's claims, no evidence & $+2.5$ \ci{-1.0}{+6.9} & 0.28 \\
+Qwen's claims, evidence & $-1.4$ \ci{-3.6}{+0.9} & 0.25 \\
+\bottomrule
+\end{tabular}
+\caption{Self against cross when a generator wrote the claims. Upper part: each response was split by each generator and verified by each generator; a row is the role held by the model that wrote the response, minus the other model in that role. Lower part: the contrast of Table~\ref{tab:contrasts} on the claims of each generator as the extractor.}
+\label{tab:roles}
+\end{table}
+
+Table~\ref{tab:e3} rests on the claims of VeriScore's extractor. To see whether an extractor that keeps more errors also leads to more errors caught, we verified the claims that the two generators wrote as extractors: without evidence, each generator verified both sets of claims; with evidence, Qwen's claims only, because the searches for Llama's 4,143 distinct claims were beyond our budget. VeriScore's verifier was not run on these claims.
+
+\paragraph{A better extractor catches more errors.} With a generator as the extractor the pipeline catches 8.2 to 16.5 points more of the marked errors in five of the six settings of Table~\ref{tab:extractors}, each with an interval that excludes zero. Llama as extractor and verifier, with no search, catches 67.7\% \ci{62.3}{72.4}, about as many as VeriScore's two fine-tuned models with search (62.8\% \ci{54.1}{72.1}); both call about 23\% of the true claims false.
+
+\paragraph{The verifier caps the gain.} Extraction loses 18.5 (Llama) and 14.3 (Qwen) points fewer, but the share missed in verification rises by 1.9 to 11.2 points: an error that reaches the verifier is still missed at the verifier's usual rate. That rate hardly depends on the extractor. Without evidence Llama misses 45.9\%, 40.3\%, and 44.0\% of the false claims of VeriScore's extractor, of Llama, and of Qwen, and Qwen misses 64.4\%, 64.1\%, and 63.7\%. So with Qwen as extractor and as verifier without evidence, 11.2 of the 14.3 points move from lost to missed, and the gain is 3.1 points \ci{-1.9}{+7.1}.
+
+\paragraph{One model in every role.} Without evidence each response was split into claims by each generator and verified by each generator, which gives eight pipelines and lets us ask whether a pipeline is easier on the model that runs it (Table~\ref{tab:roles}). Whether the extractor wrote the response makes no difference to what is caught. A verifier catches 4.0 points fewer of the marked errors in its own responses \ci{-7.6}{+0.0}, and at the level of claims its miss rate is 4.3 points higher on its own claims when Llama extracted and 2.5 points higher when Qwen did. We read this as weak evidence of a self effect, not as a finding: the two smallest p-values are at 0.05, the contrasts of this section and of Table~\ref{tab:contrasts} are not corrected for their number, the same contrast is $-1.2$ points on the claims of VeriScore's extractor, and with evidence it is negative on both sets of claims that have evidence. If there is an effect, it is about 4 points, against about 20 points between the two verifiers.
+
+\paragraph{The score.} With Qwen without evidence as the verifier, the reported scores no longer separate the two generators, whichever extractor wrote the claims: the reported gap is $+1.9$, $-2.1$, and $+0.6$ points on the claims of VeriScore's extractor, Llama, and Qwen, against annotated gaps of 8.7, 5.1, and 7.4 points, and each narrowing (6.8, 7.2, and 6.8 points) has an interval that excludes zero. With evidence on Qwen's claims both generators report a gap within one point of the annotated one.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{What we learned about the pipeline.} The extraction stage deserves the scrutiny that the verifier usually gets. On plain sentences VeriScore's fine-tuned extractor loses few errors, and it never repairs one. But current models answer in Markdown, the sentence splitter was not built for it, and a fine-tuned extractor that saw sentences in training compresses a block of list items into a few general claims. The details that carry most factual errors, dates, numbers, and names at the end of a list line, are what it leaves out. Two cheap remedies follow from the analysis. One we tested: a general instruction-following model as the extractor, with the same prompt, raises the share of errors caught by 8 to 17 points in five of six settings, as far as the verifier allows. The other, splitting Markdown blocks by line before extraction, remains to be tested.
+
+\paragraph{What we learned about self-verification.} We expected a model to share its own blind spots. For extraction we did not find it. For verification we did not find it on the claims of VeriScore's extractor, and found a contrast of about 4 points, at the edge of significance, on the generators' own claims without evidence; with evidence it is gone. One reading is that a claim taken out of its response gives the verifier little to recognize as its own. Whatever the size of the effect, it is small against the difference between two verifiers of the same size. What we do see is that both small models are weak verifiers with different thresholds, and that evidence retrieved with the claim as the query can confirm the claim's error. A verifier that searched for the subject instead of the claim, or that read the pages and not the snippets, might behave differently.
+
+\paragraph{What we learned about the process.} Three things cost more than planned. The annotation finished later than scheduled. Matching claims to marked errors is itself a judgement: our first alignment disagreed with two independent judges on about 10\% of the sampled spans, and only a second round of checks told us where it was still wrong (items of lists in FAVA). And an early significant result on 25 prompts did not survive the last 10. We therefore dropped the self-correction and prediction-powered-inference experiments of the proposal and spent the time on the checks.
+
+\paragraph{Limitations.} The study has 35 prompts and two 8B generators, and the intervals are wide. It covers one pipeline design. A whole marked statement makes every claim from it false, also a claim that states a true part of it. The matching of claims to errors relies on a language model for the pairs that rules could not settle, checked on two samples by two other models, and part of the annotation was made with a language model; no human agreement was measured. The generators' claims were verified by the generators only, and Llama's claims without evidence. The contrasts between self and cross are not corrected for their number. The sentence-shape and search-result analyses are observational. The search results are from December 2026, while the annotation takes the facts as of the end of 2023.
+
+\section{Conclusion}
+
+We followed annotated factual errors through a decompose-then-verify pipeline. A quarter of the errors in Markdown-rich responses never become a claim with VeriScore's fine-tuned extractor, no error is silently corrected, and a general model with the same prompt loses far fewer. We find no reliable sign that a verifier is more lenient with claims from its own responses; both small verifiers are simply weak, and search results retrieved with the claim as the query reduce false alarms without reducing misses. End to end, between a third and two thirds of the marked errors are caught, and more with an extractor that keeps the errors as claims. For users of such metrics the practical points are to check what the extractor does with the format of the responses being scored, and to read the score as an upper bound on factual precision.
+
+\section{Division of Work}
+
+% TODO(team): check and complete. Only what the repository shows is filled in.
+All three members annotated responses (cheng 32 files, xinqi 30, victor 32) and took part in the calibration round. \textbf{Xinqi Zhang:} generation of the responses; the VeriScore extraction and verifier runs; the verification experiments (E2), the matching of claims to errors and its checks, the statistics, the end-to-end and error analyses; the second annotation with Gemini. \textbf{[cheng]:} [data preparation, decomposition analysis (E1), \ldots]. \textbf{[victor]:} [annotation coordination, \ldots]. All members contributed to the presentation and the report.
+
+\paragraph{Use of AI tools.} Language models were used as components of the study, as described in Section~\ref{sec:approach}: Gemini for a second annotation of 26 responses, Claude for the reading step of the alignment, and Codex and Gemini as independent judges of the alignment. Claude was also used as a coding assistant for the scripts in the repository and for drafting this report.
+
+\section{Code}
+
+\url{https://github.com/ruby698/cse595-claim-decomp-selfverify}
+
+\bibliography{custom}
+
+\end{document}

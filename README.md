@@ -137,6 +137,8 @@ results/
   verdicts/claims_<generator>/   the same for the claims of a generator as the extractor
   tables/                   e1_*.md, e2_*.md, e3_*.md, error_analysis.md
 
+report/                     the draft of the final report: main.tex (ACL format), custom.bib, main.pdf
+
 data/                       not in git; rebuilt by scripts/prepare_fava.py
 logs/                       not in git
 private/                    not in git; course handouts, the proposal, personal notes
@@ -187,7 +189,7 @@ Remaining:
 
 - [ ] Slides by Dec 6; presentation on Dec 7 or 9
 - [ ] Reviews of two presentations by Dec 11 (individual)
-- [ ] Final report in ACL format, 10 pages for a team of three, with the Team ID after the author list and a link to this repository
+- [ ] Final report in ACL format, 10 pages for a team of three, with the Team ID after the author list and a link to this repository. The draft is in `report/` (`latexmk -pdf main.tex`); the names, e-mail addresses, and the Division of Work are still to be filled in
 - [ ] Repository made public; report submitted to OpenReview and Canvas by Dec 16
 
 ## Acknowledgments
