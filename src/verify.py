@@ -6,7 +6,9 @@
     python src/verify.py --verifier qwen3-8b --evidence
 
 Reads the claims in results/claims/veriscore/new.jsonl and writes
-results/verdicts/noevidence/<verifier>.jsonl, one line per claim. Each verifier
+results/verdicts/noevidence/<verifier>.jsonl, one line per claim. With
+--extractor NAME it reads the claims that a generator wrote as the extractor,
+results/claims/NAME/new.jsonl, and writes to results/verdicts/claims_NAME/. Each verifier
 loads the same weights that generated the responses (see src/generate.py), so a
 verifier that reads claims from its own responses is the "self" condition and
 one that reads the other model's claims is the "cross" condition.
@@ -95,16 +97,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--verifier", required=True, choices=sorted(VERIFIERS))
     parser.add_argument("--evidence", action="store_true", help=f"show the verifier the search results in {EVIDENCE}")
-    parser.add_argument("--claims", type=Path, default=Path("results/claims/veriscore/new.jsonl"))
+    parser.add_argument("--extractor", default="veriscore", metavar="NAME",
+                        help="whose claims: veriscore, or a generator used as the extractor")
+    parser.add_argument("--claims", type=Path, help="a claims file, in place of the extractor's")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--limit", type=int, help="only the first N responses of the claims file")
     args = parser.parse_args()
 
     condition = "evidence" if args.evidence else "noevidence"
-    out_path = args.out or Path("results/verdicts") / condition / f"{args.verifier}.jsonl"
+    verdicts = Path("results/verdicts")
+    if args.extractor != "veriscore":
+        verdicts = verdicts / f"claims_{args.extractor}"
+    out_path = args.out or verdicts / condition / f"{args.verifier}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    responses = [json.loads(line) for line in args.claims.open(encoding="utf-8")][: args.limit]
+    claims_path = args.claims or Path("results/claims") / args.extractor / "new.jsonl"
+    responses = [json.loads(line) for line in claims_path.open(encoding="utf-8")][: args.limit]
     todo = [
         (record, index, claim)
         for record in responses

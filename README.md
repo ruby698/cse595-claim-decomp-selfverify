@@ -37,12 +37,13 @@ Full tables, intervals, examples, and limits are in [`docs/results.md`](docs/res
 | VeriScore's verifier, with search results | 29.2% | 28.7% |
 
 - Self minus cross is -1.2 points [-6.9, +5.5] without evidence and -0.7 [-3.8, +3.0] with it. The verifiers differ far more from each other than self differs from cross.
+- On the claims that the generators wrote as extractors, the contrast is +4.3 points [+0.4, +7.8] and +2.5 [-1.0, +6.9] without evidence and -1.4 [-3.6, +0.9] with it. We read this as weak evidence of a small self effect without evidence, not as a finding: the p-value is 0.05, and five contrasts were tested.
 - Search results lower false alarms by 6.7 points [4.1, 9.9]. They do not lower the miss rate reliably. The query is the claim itself, and where the results repeat the claim's wrong detail, evidence does not help.
 - VeriScore's verifier misses fewer false claims and raises false alarms on 20% to 26% of the true ones, against 6% to 10% for the generators.
 
-**3. The whole pipeline catches about half of the marked errors.**
+**3. The whole pipeline catches about half of the marked errors, and more with a better extractor.**
 
-| Verifier | Marked errors caught, in Llama's / Qwen's responses |
+| Verifier, on the claims of VeriScore's extractor | Marked errors caught, in Llama's / Qwen's responses |
 |---|---:|
 | A generator, no evidence | 37% to 53% / 36% to 50% |
 | A generator, with search results | 54% to 57% / 50% to 53% |
@@ -50,7 +51,8 @@ Full tables, intervals, examples, and limits are in [`docs/results.md`](docs/res
 
 - Of the errors that are not caught, 28% to 70% were already lost in extraction. The better the verifier, the more the extractor is the limit.
 - Counting an error as caught if any of the five verifier settings catches it gives 70.7%.
-- The reported score is 8 to 16 points above the annotated one with a generator as the verifier, except Llama without evidence, and about 7.5 points below it with VeriScore's verifier.
+- With a generator as the extractor the pipeline catches 8 to 17 points more of the marked errors in five of six settings, and 3.1 points more [-1.9, +7.1] in the sixth. Part of what extraction no longer loses is missed in verification. Llama as extractor and verifier, without search, catches 67.7% [62.3, 72.4]; VeriScore's two fine-tuned models with search catch 62.8% [54.1, 72.1].
+- The reported score is 8 to 16 points above the annotated one with a generator as the verifier, except Llama without evidence, and about 7.5 points below it with VeriScore's verifier. With Qwen without evidence as the verifier, the scores no longer separate the two generators: the reported gap is about 7 points smaller than the annotated one, whichever extractor wrote the claims.
 
 ## Design
 
@@ -78,7 +80,7 @@ All of these are components of one pipeline design, VeriScore's. The results des
 |---|---|---|---|
 | **E1 Extraction** | FAVA's and ours | VeriScore's extractor; each generator as the extractor | Share of marked errors kept, dropped, or silently corrected |
 | **E2 Verification** | Ours | Llama-3.1-8B-Instruct and Qwen3-8B as verifiers of their own and of each other's claims; VeriScore's verifier as an outside baseline | Miss rate on false claims and false-alarm rate on true claims, self vs. cross, without and with evidence |
-| **E3 Both stages** | Ours | The claims of VeriScore's extractor with each verifier of E2 | Share of marked errors lost in extraction, missed in verification, or caught; reported score against annotated score |
+| **E3 Both stages** | Ours | The claims of VeriScore's extractor with each verifier of E2; the claims of each generator as the extractor with each generator as the verifier | Share of marked errors lost in extraction, missed in verification, or caught; reported score against annotated score |
 
 E2 is a 2x2 cross: each model verifies claims from its own responses and from the other model's, on the same labelled claims. The self effect is the diagonal contrast, which cancels "this generator makes harder errors" and "this verifier is lenient overall".
 
@@ -120,6 +122,7 @@ src/                        tables
   e2_table.py               E2: the measures, and a quick look at the four cells
   stats.py                  E2: the tables, with bootstrap intervals and permutation tests
   pipeline_table.py         E3: each marked error through both stages, and the score
+  pipeline_extractors_table.py   E3 with three extractors, and one model in every role
   error_analysis.py         which errors are lost: sentence shape, search results, overlap of the verifiers
 
 annotation/                 the guide (README.md), one folder per annotator, a second annotation (gemini/), exported labels
@@ -131,7 +134,8 @@ results/
   alignment/checks/         the two checks by independent judges: items, instructions, answers, and the key
   evidence/                 the saved search results
   verdicts/                 noevidence/, evidence/, and veriscore/: one line per claim and verifier
-  tables/                   e1_*.md, e2_*.md, e3_pipeline.md, error_analysis.md
+  verdicts/claims_<generator>/   the same for the claims of a generator as the extractor
+  tables/                   e1_*.md, e2_*.md, e3_*.md, error_analysis.md
 
 data/                       not in git; rebuilt by scripts/prepare_fava.py
 logs/                       not in git
@@ -151,8 +155,8 @@ Nothing has to be rerun: the outputs of the finished steps are in `results/`. Ev
 | Annotate | `python scripts/annotate.py check --annotator NAME` | Any machine; see `annotation/README.md` |
 | Align | `python src/align.py`, with `--source fava`, and with `--extractor NAME` for a generator as the extractor | Any machine |
 | Check the alignment | `python scripts/check_alignment.py score`, and with `--round 2` | Any machine |
-| Retrieve evidence | `python src/retrieve.py` | A Serper key in `.env` (copy `.env.example`); one credit per search |
-| Verify | `python src/verify.py --verifier qwen3-8b` and `--verifier llama-3.1-8b-instruct`, each also with `--evidence` | Apple Silicon Mac with `mlx-lm==0.32.2`; a few minutes per verifier without evidence, about 25 minutes with evidence |
+| Retrieve evidence | `python src/retrieve.py`, and with `--extractor qwen3-8b` | A Serper key in `.env` (copy `.env.example`); one credit per search |
+| Verify | `python src/verify.py --verifier qwen3-8b` and `--verifier llama-3.1-8b-instruct`, each also with `--evidence`, and with `--extractor NAME` for the claims of a generator as the extractor | Apple Silicon Mac with `mlx-lm==0.32.2`; 5 to 12 minutes per verifier without evidence, 20 to 50 minutes with evidence |
 | VeriScore verifier | `python src/verify_veriscore.py` | NVIDIA GPU, same setup as extraction; about 13 seconds per claim on a 12 GB laptop GPU |
 
 The table scripts print Markdown. Each file in `results/tables/` is the output of one command:
@@ -164,6 +168,7 @@ The table scripts print Markdown. Each file in `results/tables/` is the output o
 | `e1_retention.md` | `python src/retention_table.py` |
 | `e2_stats.md`, `e2_stats_strict.md`, `e2_stats_without_gemini.md` | `python src/stats.py`, with `--strict`, with `--without gemini` (a few minutes each) |
 | `e3_pipeline.md` | `python src/pipeline_table.py` |
+| `e3_extractors.md` | `python src/pipeline_extractors_table.py` |
 | `error_analysis.md` | `python src/error_analysis.py` |
 
 ## Team and status
@@ -176,7 +181,7 @@ The roles follow the proposal. They were assigned at random on Nov 20. All three
 | **B** | xinqi | Verification experiments (E2) |
 | **C** | victor | Annotation coordination, metrics, statistics |
 
-As of Dec 5, the experiments of the proposal are done: E1 on FAVA and on our responses, E1 with three extractors, E2 without and with evidence, the VeriScore verifier baseline, E3, and the error analysis. The source-span checker and the self-correction experiment, the proposal's stretch goals, are not planned.
+As of Dec 5, the experiments of the proposal are done: E1 on FAVA and on our responses, E1 with three extractors, E2 without and with evidence, the VeriScore verifier baseline, E3 with three extractors, and the error analysis. The source-span checker and the self-correction experiment, the proposal's stretch goals, are not planned.
 
 Remaining:
 

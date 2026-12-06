@@ -9,8 +9,8 @@ What the experiments in `docs/results.md` are run on, in the order of the pipeli
 | Claims | `results/claims/<extractor>/` | 7,607 for FAVA; 2,898, 4,166, and 2,584 for our 70 responses |
 | Marked errors in our responses | `annotation/` | 1,252 spans |
 | Claims matched to errors | `results/alignment/` | one status per span, one label per claim |
-| Search results | `results/evidence/serper.jsonl` | 2,879 searches |
-| Verdicts | `results/verdicts/` | 5 verifier settings, 2,898 claims each |
+| Search results | `results/evidence/serper.jsonl` | 4,809 searches |
+| Verdicts | `results/verdicts/` | 5 verifier settings on the 2,898 claims of VeriScore's extractor; 6 on the claims of the generators as extractors |
 
 ## 1. FAVA
 
@@ -101,7 +101,15 @@ The alignment was checked by two independent judges, Codex and Gemini (`scripts/
 
 ## 6. Search results
 
-`src/retrieve.py` follows VeriScore: the claim text is the Google query, sent through Serper, and the evidence is the title, link, and snippet of the first ten results. The 2,879 searches for the distinct claims of VeriScore's extractor were made on Dec 4 and 5, 2026 and are saved in `results/evidence/serper.jsonl`. They are not repeated: a search costs one Serper credit and its results change over time.
+`src/retrieve.py` follows VeriScore: the claim text is the Google query, sent through Serper, and the evidence is the title, link, and snippet of the first ten results. The searches are saved in `results/evidence/serper.jsonl`, one line per distinct claim text, and are not repeated: a search costs one Serper credit and its results change over time.
+
+| Claims of | Distinct claims | Searches | Made on |
+|---|---:|---:|---|
+| VeriScore's extractor | 2,879 | 2,879 | Dec 4 and 5, 2026 |
+| Qwen3-8B as the extractor | 2,572 | 1,930; the other 642 claims have the text of a claim above | Dec 5, 2026 |
+| Llama-3.1-8B as the extractor | 4,143 | none; 1,260 claims have the text of a claim above | |
+
+For 11 claims of VeriScore's extractor and 11 of Qwen's the search returned no result; a verifier with evidence is told so and judges the claim without results.
 
 ## 7. Verifiers
 

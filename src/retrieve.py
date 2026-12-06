@@ -4,13 +4,14 @@
     python src/retrieve.py              # the claims of the annotated responses
     python src/retrieve.py --all        # the claims of all 70 responses
     python src/retrieve.py --limit 20   # at most 20 new searches
+    python src/retrieve.py --extractor qwen3-8b   # the claims of a generator as the extractor
 
 Follows VeriScore: the claim text is the search query, and the evidence is the
 title, link, and snippet of the first ten results. A search costs one Serper
 credit and its results change over time, so every search is saved and never
 repeated:
 
-    results/evidence/serper.jsonl   one line per distinct claim text; what the verifiers read
+    results/evidence/serper.jsonl   one line per distinct claim text of any extractor; what the verifiers read
     data/cache/serper_raw.jsonl     the complete API responses; not in git
 
 The key is read from SERPER_KEY_PRIVATE, in the environment or in .env.
@@ -28,8 +29,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-CLAIMS = Path("results/claims/veriscore/new.jsonl")
-LABELS = Path("results/alignment/new_claims.jsonl")
+CLAIMS = Path("results/claims")
+ALIGNMENT = Path("results/alignment")
 OUT = Path("results/evidence/serper.jsonl")
 RAW = Path("data/cache/serper_raw.jsonl")
 URL = "https://google.serper.dev/search"
@@ -93,12 +94,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--all", action="store_true", help="every claim, not only those of annotated responses")
     parser.add_argument("--limit", type=int, help="at most N new searches")
+    parser.add_argument("--extractor", default="veriscore", metavar="NAME",
+                        help="whose claims: veriscore, or a generator used as the extractor")
     args = parser.parse_args()
 
     if args.all:
-        claims = [claim for line in CLAIMS.open(encoding="utf-8") for claim in json.loads(line)["all_claims"]]
+        path = CLAIMS / args.extractor / "new.jsonl"
+        claims = [claim for line in path.open(encoding="utf-8") for claim in json.loads(line)["all_claims"]]
     else:
-        claims = [json.loads(line)["claim"] for line in LABELS.open(encoding="utf-8")]
+        name = "new" if args.extractor == "veriscore" else f"new_{args.extractor}"
+        claims = [json.loads(line)["claim"] for line in (ALIGNMENT / f"{name}_claims.jsonl").open(encoding="utf-8")]
     queries = list(dict.fromkeys(claim.strip() for claim in claims))
 
     done = set()
