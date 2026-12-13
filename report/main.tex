@@ -23,16 +23,18 @@
 \title{Where Factual Errors Disappear: Auditing Claim Extraction and\\Self-Verification in Long-Form Factuality Evaluation}
 
 % TODO(team): fill in the full names and e-mail addresses, and check the affiliation.
-\author{Xinqi Zhang \and [Full name of cheng] \and [Full name of victor] \\
+\author{Xinqi Zhang \and Cheng Yang \and Victor Pan \\
   University of Michigan \\
-  \texttt{\{[uniqname], [uniqname], [uniqname]\}@umich.edu} \\[4pt]
+  \texttt{\{dadaaa, yclmir, jcpan\}@umich.edu} \\[4pt]
   \textbf{Team ID: \teamid}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Long-form factuality evaluation often decomposes a response into claims and verifies them individually. This process can fail before verification begins: an extractor may omit an incorrect detail, leaving no claim through which a verifier can detect it. We audit extraction and verification using annotated factual errors in FAVA and 70 newly generated responses from Llama-3.1-8B-Instruct and Qwen3-8B. We track whether each marked error survives extraction, whether a verifier identifies the corresponding claims as false, and whether the complete pipeline catches the error. VeriScore's fine-tuned extractor omits 24.3\% of annotated error spans in our responses, compared with 5.8\% and 10.0\% for the two generators used as extractors. These omissions concentrate in multi-line Markdown blocks. A crossed verification experiment finds no consistent evidence that models are more lenient toward claims originating from their own responses. Retrieved evidence reduces false alarms but does not reliably reduce missed errors. End to end, pipelines using VeriScore's extractor catch 36.3\%--62.8\% of annotated error spans across the tested verifier settings. Replacing the extractor improves detection, although verification failures absorb part of the gain. Our results show why extraction coverage and verification accuracy should be evaluated separately when interpreting factuality scores.
+In long-form factuality evaluation, claim extraction can omit many factual errors before a verifier has a chance to detect them. We traced annotated errors through extraction and verification in FAVA and in newly generated responses. VeriScore's fine-tuned extractor omitted nearly a quarter of the annotated error spans in the new responses, mostly in multi-line Markdown blocks. Using Llama or Qwen as the extractor preserved more errors and generally improved end-to-end detection.
+
+We found no consistent evidence that models were more likely to miss false claims from their own responses than from another model's. Retrieved evidence reduced false alarms but did not reliably reduce misses. Interpreting factuality scores therefore requires measuring both how many errors survive extraction and how many of those the verifier detects.
 \end{abstract}
 
 \section{Introduction}
@@ -445,6 +447,8 @@ This conclusion is specific to isolated-claim verification. A model evaluating a
 
 Annotation and alignment required more work than model inference. Matching a claim to an erroneous passage involved decisions about paraphrases, list membership, partial statements, and contextual meaning. Independent checks exposed errors that were difficult to detect from aggregate tables.
 
+While checking factual claims, we sometimes found different accounts of the same fact. Some differed only in wording and could all be correct. Others directly contradicted one another. Even after consulting multiple sources, we could not always determine which account to use when judging a response.
+
 The project also illustrated sensitivity to sample composition. An earlier analysis on 25 prompts suggested a positive self effect that did not persist after expansion to 35 prompts. This experience supports treating small-sample findings cautiously and distinguishing planned comparisons from exploratory analyses.
 
 Relative to the original project plan, we prioritized completing and checking the extraction, verification, and end-to-end analyses. The self-correction and prediction-powered-inference experiments of the proposal were left outside the completed scope.
@@ -454,6 +458,8 @@ Relative to the original project plan, we prioritized completing and checking th
 \paragraph{Dataset size and selection.} The new evaluation covers 35 prompts and two 8B generators. Claims within a prompt are dependent, and intervals remain wide. Requiring both models to produce complete, substantive responses also excludes refusals and short answers.
 
 \paragraph{Annotation quality.} The labels combine human annotations with an additional model annotation on part of the data. Inter-annotator agreement was not measured. E2 sensitivity analyses reduce concern about one source of labels, but they do not establish their factual correctness.
+
+\paragraph{Uncertainty in reference answers.} Our binary claim labels cannot represent unresolved disagreements among sources, and our evaluation provides no way to determine which conflicting source is more credible. If an annotator and a verifier reach opposite conclusions based on different sources, we count the disagreement as a miss or a false alarm. In such cases, disagreement with the annotation alone does not establish that the verifier made a factual error.
 
 \paragraph{Alignment uncertainty.} Rules and language-model review approximate semantic correspondence. Broad error spans can cause a partially correct claim to receive a false label. Conversely, an extracted claim introducing a new error may be labeled true if it matches no annotated source error.
 
@@ -475,12 +481,7 @@ We find no consistent evidence of a self-verification disadvantage across the te
 
 All three team members contributed human error annotations. Cheng completed 32 annotation files, Xinqi completed 30, and Victor completed 32; these counts include shared calibration and overlapping assignments.
 
-% TODO(team): replace the bracketed sentence with each member's confirmed contributions.
-% The earlier draft listed, from what the repository shows: "Xinqi Zhang: generation of the
-% responses; the VeriScore extraction and verifier runs; the verification experiments (E2), the
-% matching of claims to errors and its checks, the statistics, the end-to-end and error analyses;
-% the second annotation with Gemini."
-\textbf{[Add each member's confirmed contributions to data preparation, generation, extraction, verification, alignment, statistical analysis, presentation, and report writing.]}
+Xinqi led the main research approach including the generation, extraction, verification. Cheng contributed to idea proposal, data preparation, and presentation. Victor contributed to statistical analysis, presentation, and report writing.
 
 Language models were used as experimental components and research assistants. Gemini supplied an additional annotation of 26 responses. Claude reviewed ambiguous alignment pairs, while Codex and Gemini checked sampled alignments. Claude also assisted with coding and drafting. These uses are distinct from the human annotation contributions described above.
 
