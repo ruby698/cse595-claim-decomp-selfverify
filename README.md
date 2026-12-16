@@ -137,7 +137,7 @@ results/
   verdicts/claims_<generator>/   the same for the claims of a generator as the extractor
   tables/                   e1_*.md, e2_*.md, e3_*.md, error_analysis.md
 
-report/                     the draft of the final report: main.tex (ACL format), custom.bib, main.pdf
+report/                     the final report: main.tex (ACL format), custom.bib, main.pdf
 
 data/                       not in git; rebuilt by scripts/prepare_fava.py
 logs/                       not in git
@@ -173,24 +173,11 @@ The table scripts print Markdown. Each file in `results/tables/` is the output o
 | `e3_extractors.md` | `python src/pipeline_extractors_table.py` |
 | `error_analysis.md` | `python src/error_analysis.py` |
 
-## Team and status
+## Team
 
-The roles follow the proposal. They were assigned at random on Nov 20. All three of us annotated.
+Xinqi Zhang, Cheng Yang, and Victor Pan. Who did what is in the Division of Work section of the report (`report/main.pdf`). All three of us annotated responses.
 
-| Role | Who | Work |
-|---|---|---|
-| **A** | cheng | Data, extraction, decomposition analysis (E1) |
-| **B** | xinqi | Verification experiments (E2) |
-| **C** | victor | Annotation coordination, metrics, statistics |
-
-As of Dec 5, the experiments of the proposal are done: E1 on FAVA and on our responses, E1 with three extractors, E2 without and with evidence, the VeriScore verifier baseline, E3 with three extractors, and the error analysis. The source-span checker and the self-correction experiment, the proposal's stretch goals, are not planned.
-
-Remaining:
-
-- [ ] Slides by Dec 6; presentation on Dec 7 or 9
-- [ ] Reviews of two presentations by Dec 11 (individual)
-- [ ] Final report in ACL format, 10 pages for a team of three, with the Team ID after the author list and a link to this repository. The draft is in `report/` (`latexmk -pdf main.tex`); the names, e-mail addresses, and the Division of Work are still to be filled in
-- [ ] Repository made public; report submitted to OpenReview and Canvas by Dec 16
+Of the experiments in our proposal, the source-span checker, the self-correction experiment, and the prediction-powered-inference correction were not carried out.
 
 ## Acknowledgments
 

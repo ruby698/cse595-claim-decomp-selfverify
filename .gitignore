@@ -32,6 +32,7 @@ report/*.fdb_latexmk
 report/*.fls
 report/*.log
 report/*.out
+report/*.synctex.gz
 
 # OS / editor
 .DS_Store
