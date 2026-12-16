@@ -461,21 +461,15 @@ Relative to the original project plan, we prioritized completing and checking th
 
 \subsection{Limitations}
 
-\paragraph{Dataset size and selection.} The new evaluation covers 35 prompts and two 8B generators. Claims within a prompt are dependent, and intervals remain wide. Requiring both models to produce complete, substantive responses also excludes refusals and short answers.
+Several limits affect how broadly we can interpret these results. We tested 35 prompts with two 8B models. Answers to the same prompt are related, which leaves uncertainty in our estimates. We also included only prompts for which both models gave a complete answer of at least 50 words. The findings may not apply to refusals or shorter answers.
 
-\paragraph{Annotation quality.} The labels combine human annotations with an additional model annotation on part of the data. Inter-annotator agreement was not measured. E2 sensitivity analyses reduce concern about one source of labels, but they do not establish their factual correctness.
+The labels are uncertain as well. Team members annotated the responses, and Gemini supplied a second annotation for 26 responses. We did not measure how often annotators agreed. Our labels also cannot represent disagreements among reliable sources. When a verifier's answer differs from an annotation in such a case, we count it as a miss or a false alarm, though the disagreement alone does not show that the verifier is wrong.
 
-\paragraph{Uncertainty in reference answers.} Our binary claim labels cannot represent unresolved disagreements among sources, and our evaluation provides no way to determine which conflicting source is more credible. If an annotator and a verifier reach opposite conclusions based on different sources, we count the disagreement as a miss or a false alarm. In such cases, disagreement with the annotation alone does not establish that the verifier made a factual error.
+Matching claims to marked errors required judgment. A marked passage can include both correct and incorrect details, so a partly correct claim may be labeled false. An extractor can also add a wrong detail that annotators did not mark. Since that claim does not match a marked error, our method may label it true.
 
-\paragraph{Alignment uncertainty.} Rules and language-model review approximate semantic correspondence. Broad error spans can cause a partially correct claim to receive a false label. Conversely, an extracted claim introducing a new error may be labeled true if it matches no annotated source error.
+The extractor comparisons vary in more than the model. They use different prompts and output rules, and the models differ in design and training. We cannot tell which difference explains the results. We also did not test evidence-based verification on Llama-extracted claims or VeriScore's verifier on claims from the other extractors. In the secondary analyses, we did not control Markdown layout or search results, and we did not adjust for the number of comparisons.
 
-\paragraph{Configuration differences.} Extractor comparisons include differences in templates, output handling, model architecture, and training. They identify useful configuration differences without isolating the contribution of each factor.
-
-\paragraph{Incomplete configuration coverage.} Evidence-based verification was not run on Llama-extracted claims, and VeriScore's verifier was evaluated only on VeriScore-extracted claims.
-
-\paragraph{Exploratory analyses.} Markdown shape and search-result repetition were not experimentally manipulated. Multiple secondary contrasts were tested without multiplicity correction.
-
-\paragraph{Temporal mismatch.} Annotation uses an end-of-2023 reference date, while evidence was retrieved in December 2026. Time-sensitive claims may therefore receive evidence inconsistent with the annotation policy.
+There is also a difference in reference dates. Annotators judged facts as of the end of 2023, while we collected search results in December 2026. For facts that changed over time, the annotations and search results may reflect different versions of the facts.
 
 \section{Conclusion}
 
