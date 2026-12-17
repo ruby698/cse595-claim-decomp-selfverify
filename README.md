@@ -137,8 +137,6 @@ results/
   verdicts/claims_<generator>/   the same for the claims of a generator as the extractor
   tables/                   e1_*.md, e2_*.md, e3_*.md, error_analysis.md
 
-report/                     the final report: main.tex (ACL format), custom.bib, main.pdf
-
 data/                       not in git; rebuilt by scripts/prepare_fava.py
 logs/                       not in git
 private/                    not in git; course handouts, the proposal, personal notes
@@ -175,7 +173,7 @@ The table scripts print Markdown. Each file in `results/tables/` is the output o
 
 ## Team
 
-Xinqi Zhang, Cheng Yang, and Victor Pan. Who did what is in the Division of Work section of the report (`report/main.pdf`). All three of us annotated responses.
+Xinqi Zhang, Cheng Yang, and Victor Pan. Who did what is in the Division of Work section of our final report, which is not part of this repository. All three of us annotated responses.
 
 Of the experiments in our proposal, the source-span checker, the self-correction experiment, and the prediction-powered-inference correction were not carried out.
 

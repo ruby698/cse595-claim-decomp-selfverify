@@ -24,15 +24,8 @@ logs/
 # Course handouts, the proposal, personal notes
 private/
 
-# LaTeX build files of the report
-report/*.aux
-report/*.bbl
-report/*.blg
-report/*.fdb_latexmk
-report/*.fls
-report/*.log
-report/*.out
-report/*.synctex.gz
+# The report, written on Overleaf
+report/
 
 # OS / editor
 .DS_Store
