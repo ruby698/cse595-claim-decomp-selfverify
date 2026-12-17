@@ -43,11 +43,11 @@ In the verification phase, we found no compelling evidence to suggest that model
 
 Evaluating the factual accuracy of long-form LLM outputs is challenging because such responses often contain a mix of correct and incorrect statements. For instance, a response might accurately describe an organization's mission while misstating its founding year, or it might correctly summarize a product’s features while confusing it with another brand. Assigning a single judgment to an entire response fails to capture specific errors and does not constitute a fair or effective evaluation method.
 
-Claim-based evaluation approaches decompose a response into shorter, discrete statements, which are then verified individually against existing knowledge or retrieved evidence. FActScore measures factual precision at the level of "atomic facts" \citep{min2023factscore}, while VeriScore focuses on extracting and verifying claims that can be substantiated through external sources \citep{song2024veriscore}. These methods make evaluation results easier to interpret; furthermore, specific characteristics within the intermediate extraction and verification stages can directly influence the final evaluation outcomes.
+Claim-based evaluation approaches decompose a response into shorter, discrete statements, which are then verified individually against existing knowledge or retrieved evidence. FActScore measures factual precision at the level of ``atomic facts'' \citep{min2023factscore}, while VeriScore focuses on extracting and verifying claims that can be substantiated through external sources \citep{song2024veriscore}. These methods make evaluation results easier to interpret; furthermore, specific characteristics within the intermediate extraction and verification stages can directly influence the final evaluation outcomes.
 
 Consider a scenario where an LLM is asked for information about a national park and provides an incorrect year of establishment. If the extraction component fails to generate a claim regarding the establishment year, the subsequent verification component will never have the opportunity to flag this error. Alternatively, the extractor might successfully capture the incorrect year, but the verifier might fail to detect the error during the subsequent check. In both cases, a factual error goes undetected; therefore, when conducting an end-to-end factual evaluation, it is essential to track how errors propagate—or fail to be caught—through these stages.
 
-An additional issue arises when the model that generates the response also participates in the evaluation. The "knowledge gaps" that led the model to generate an error in the first place may persist when it attempts to verify the resulting claims. Moreover, a model might treat claims derived from its own output differently than those from other sources. However, a model that generally misses many errors does not necessarily perform worse when verifying its own responses. To disentangle these factors, one must compare the performance of "self-verification" against "cross-verification," while accounting for the differences between various generators and verifiers.
+An additional issue arises when the model that generates the response also participates in the evaluation. The ``knowledge gaps'' that led the model to generate an error in the first place may persist when it attempts to verify the resulting claims. Moreover, a model might treat claims derived from its own output differently than those from other sources. However, a model that generally misses many errors does not necessarily perform worse when verifying its own responses. To disentangle these factors, one must compare the performance of ``self-verification'' against ``cross-verification,'' while accounting for the differences between various generators and verifiers.
 
 Taking a broader view of this pipeline, we recognize that while the goal of factual evaluation is to improve the generator, the model's inherent knowledge gaps inevitably influence the evaluation process itself. Does bias emerge when different models are used, or is it more effective to use the same model throughout the entire pipeline? Since a model's knowledge gaps cannot be observed directly, we can only infer them indirectly by comparing self-verification and cross-verification results.
 
@@ -229,7 +229,7 @@ For paired comparisons on the new data, we use 95\% percentile bootstrap interva
 
 \subsection{E1: Which Errors Survive Extraction?}
 
-VeriScore's fine-tuned extractor drops 16.2\% of eligible FAVA error spans and 24.3\% of the span records in our new responses. The two general instruction-following models retain more of the errors in the new data (Table~\ref{tab:e1}).
+Table~\ref{tab:e1} shows how many marked errors never make it into a claim. VeriScore's extractor loses 16.2\% of them on FAVA and 24.3\% on our responses. When we used Llama or Qwen as the extractor instead, the loss on our responses fell to 5.8\% and 10.0\%. This is not just because they write more claims: Qwen writes fewer claims than VeriScore's extractor and still keeps more of the errors.
 
 \begin{table}[t]
 \centering\small
@@ -247,15 +247,9 @@ New & VeriScore & 2,898 & 24.3 \ci{15.9}{31.9} \\
 \label{tab:e1}
 \end{table}
 
-On the new responses, Llama reduces the dropped share by 18.5 percentage points relative to VeriScore's extractor, and Qwen reduces it by 14.3 points. Both paired intervals exclude zero.
+We did not find any error that was silently corrected. Errors disappear because the extractor leaves them out, not because it fixes them. Counting overlapping annotations only once barely changes the result (25.5\% instead of 24.3\%).
 
-The improvement is not explained solely by producing more claims. Qwen produces fewer claims than VeriScore's extractor while preserving more annotated errors. What matters is which details the claims cover.
-
-The counting convention has a modest effect on the principal result. Merging overlapping annotations changes VeriScore's dropped share from 24.3\% to 25.5\%. The substantial extraction loss therefore remains under this alternative denominator.
-
-Our procedure identifies no silently corrected spans. Within its detection limits, omission is the observed mechanism through which marked errors disappear.
-
-\paragraph{Markdown Blocks Concentrate the Losses.} The strongest extraction pattern concerns the units produced by sentence segmentation. spaCy sometimes returns a heading together with multiple list items or table rows as one multi-line ``sentence.'' Table~\ref{tab:shape} separates the span records by the shape of the unit in which they stand.
+\paragraph{Most Losses Happen in Markdown Blocks.} spaCy sometimes treats a heading and the list under it as one long ``sentence.'' On one-line sentences, all three extractors lose a similar share of errors (Table~\ref{tab:shape}). On blocks of four or more lines, VeriScore's extractor loses 37.9\%, while Llama and Qwen lose only 5.7\% and 10.9\%. Of the 304 spans it drops, 273 are in units longer than one line. Figure~\ref{fig:block} shows an example: VeriScore's extractor writes claims about the park's location and features but skips the wrong year, while Llama and Qwen both keep it.
 
 \begin{table}[t]
 \centering\small
@@ -290,19 +284,13 @@ Four or more lines & 633 & 37.9 & 5.7 & 10.9 \\
 \label{fig:block}
 \end{figure}
 
-On one-line units, the extractors have similar dropped shares. The difference becomes much larger on longer blocks. Of the 304 spans dropped by VeriScore's extractor, 273 occur in units containing more than one line.
+We did not rerun the extractor with these blocks split line by line, so we cannot say for sure that the formatting itself is the cause.
 
-A representative response (Figure~\ref{fig:block}) describes Hakone National Park through fields for location, features, and establishment year. The annotated error is the year ``1934.'' VeriScore's extractor produces claims about the location and features but none about that year. Both alternative extractors preserve a claim stating the incorrect year, making it available for verification.
-
-These observations suggest that the interaction between segmentation and extraction contributes to coverage loss. They do not establish that Markdown formatting itself causes the loss: the study does not include a controlled rerun with blocks split line by line.
-
-\paragraph{Self Extraction and Preferential Omission.} A generator does not consistently drop more errors from its own responses than from the other generator's. The self-minus-cross difference is $+1.8$ points, with a 95\% interval of $[-1.6, +4.8]$.
-
-We also compare retention of incorrect and unmarked numbers. The difference in dropped shares is $-5.2$ points on FAVA and $+10.9$ points on the new responses; both intervals include zero. We therefore find no reliable evidence that incorrect numbers are preferentially omitted. This distinction matters: substantial error omission does not by itself prove preferential removal of false information.
+\paragraph{What We Did Not Find.} A model does not clearly drop more errors from its own responses than from the other model's ($+1.8$ points, 95\% interval $[-1.6, +4.8]$). Wrong numbers are not clearly dropped more often than unmarked ones either: the difference is $-5.2$ points on FAVA and $+10.9$ on our responses, and both intervals include zero.
 
 \subsection{E2: Self Verification, Cross Verification, and Evidence}
 
-For the 2,898 claims produced by VeriScore's extractor, the annotation-derived labels identify 863 false and 2,035 true claims. Table~\ref{tab:e2} gives the miss and false-alarm rates of each verifier.
+The 2,898 claims from VeriScore's extractor include 863 labeled false and 2,035 labeled true. Table~\ref{tab:e2} reports how often each verifier misses false claims or rejects true ones.
 
 \begin{table}[t]
 \centering\small
@@ -348,31 +336,19 @@ False-alarm rate & $-6.7$ \ci{-9.9}{-4.1} & 0.0001 \\
 \label{tab:contrasts}
 \end{table}
 
-\paragraph{No Consistent Self-Verification Disadvantage.} On these claims, the self-minus-cross miss-rate contrast is $-1.2$ points without evidence, with a 95\% interval of $[-6.9, +5.5]$, and $-0.7$ points with evidence, with an interval of $[-3.8, +3.0]$ (Table~\ref{tab:contrasts}).
+For claims from VeriScore's extractor, the self-minus-cross difference in miss rate was $-1.2$ points without evidence (95\% interval $[-6.9, +5.5]$) and $-0.7$ points with evidence (interval $[-3.8, +3.0]$; Table~\ref{tab:contrasts}). Both intervals include zero, so these results do not show a reliable self-verification disadvantage. They also do not rule out modest effects.
 
-These estimates provide no reliable evidence of a self-verification disadvantage in this configuration. They also do not establish equivalence: modest effects remain compatible with the intervals.
+The result was similar when we removed Gemini's annotations: the self-minus-cross differences were $+1.4$ points without evidence and $+0.4$ with evidence, and both intervals included zero. Results varied on claims extracted by the generators. Without evidence, the differences were $+4.3$ points for Llama and $+2.5$ for Qwen; only the Llama interval excluded zero, with a nominal $p$-value of 0.050. With evidence on Qwen-extracted claims, the difference was $-1.4$ points. Since we tested several related contrasts and the pattern varied by condition, we treat these comparisons as exploratory.
 
-The conclusion is similar when claims whose only marked errors are subjective or unverifiable are excluded. Removing Gemini's annotations changes the point estimates to $+1.4$ points without evidence and $+0.4$ with evidence; both intervals still include zero.
+Which verifier we used had a larger effect than whether it checked its own claims. Without evidence, Qwen missed 64\%--66\% of false claims, compared with about 46\% for Llama. Llama also rejected more claims labeled true. Yet the models had similar AUROC values, around 0.78, suggesting that their different decision thresholds help explain the gap in miss and false-alarm rates. VeriScore's verifier missed fewer false claims in the evidence condition, but it also produced more false alarms than either generator.
 
-Results depend somewhat on the extractor. On claims produced by Llama and Qwen as extractors, the no-evidence contrasts are $+4.3$ and $+2.5$ points. The former has a nominal p-value of 0.050, while the latter interval includes zero. With evidence on Qwen-extracted claims, the contrast is $-1.4$ points. Because these are multiple related comparisons and the pattern is not consistent across configurations, we treat them as exploratory indications rather than a robust self-preference finding.
+Retrieved evidence reduced false alarms by 6.7 points on average across the four generator-verifier cells (95\% interval for the reduction: 4.1 to 9.9 points). The average change in miss rate was a reduction of 2.6 points, but the interval ranged from a 9.8-point reduction to a 4.9-point increase. The overall evidence results therefore show a clearer change in false alarms than in misses.
 
-\paragraph{Verifier Differences Are Larger.} The difference between verifiers is much larger than the primary self-minus-cross contrasts. Without evidence, Qwen accepts approximately 64\%--66\% of false claims, compared with approximately 46\% for Llama.
-
-Llama also rejects more annotation-derived true claims. The two models have similar no-evidence AUROC values, around 0.78, suggesting that their operating thresholds contribute to the different miss and false-alarm rates.
-
-VeriScore's fine-tuned verifier misses fewer false claims but produces more false alarms than the generators in the evidence condition. It therefore offers a different tradeoff rather than uniformly better judgments.
-
-\paragraph{Evidence Reduces False Alarms More Reliably Than Misses.} Across the four generator-verifier cells, evidence reduces false alarms by 6.7 points, with a 95\% interval of $[4.1, 9.9]$. The average change in miss rate is $-2.6$ points, with an interval of $[-9.8, +4.9]$, providing no reliable overall reduction.
-
-To investigate this difference, we examine 246 false claims containing short entity errors. In 160 cases, retrieved titles or snippets repeat the incorrect detail; in 86, they do not.
-
-When results do not repeat the detail, evidence reduces misses by 15.1 points for Llama and 34.9 for Qwen. When results repeat it, the reductions are 0.0 and 11.9 points. This pattern is consistent with retrieval sometimes reinforcing an incorrect proposition embedded in the query.
-
-The analysis is observational. A word appearing in a snippet does not establish that the source endorses the claim, and the two groups differ in difficulty even without evidence. The result motivates investigating query construction and evidence interpretation more directly.
+We also examined 246 false claims with short entity errors. Search titles or snippets repeated the incorrect detail for 160 claims, but not for the other 86. When results did not repeat the detail, evidence reduced misses by 15.1 points for Llama and 34.9 for Qwen. When they did repeat it, the reductions were 0.0 and 11.9 points. This comparison is observational: a matching word does not show that a source supports the claim, and the two groups may differ in difficulty. The pattern suggests a question for future work about how claims are searched and how retrieved evidence is used.
 
 \subsection{E3: What Does the Complete Pipeline Catch?}
 
-With VeriScore's extractor fixed, Table~\ref{tab:e3} gives the pooled end-to-end outcomes.
+Table~\ref{tab:e3} shows how the full pipeline handles marked errors when we use VeriScore's extractor. Depending on the verifier, it catches 36.3\% to 62.8\% of the annotated spans. Extraction drops 24.3\% before verification begins. Among the errors the pipeline misses, extraction accounts for 52.6\% in Llama's responses and 70.3\% in Qwen's when we use VeriScore's verifier. A stronger verifier cannot recover an error that was never extracted as a claim.
 
 \begin{table}[t]
 \centering\small
@@ -390,10 +366,6 @@ VeriScore, evidence & 24.3 & 12.9 & 62.8 \\
 \caption{Annotated span records (\%) lost in extraction, missed in verification, or caught, with VeriScore's extractor and each verifier.}
 \label{tab:e3}
 \end{table}
-
-The pipeline catches between 36.3\% and 62.8\% of annotated span records, depending on the verifier. Extraction removes almost a quarter before verification begins.
-
-As verification improves, extraction accounts for a larger share of the remaining failures. With VeriScore's verifier, extraction explains 52.6\% of uncaught spans in Llama's responses and 70.3\% in Qwen's responses. Improving the verifier alone cannot recover information that never became a claim.
 
 \begin{table*}[t]
 \centering\small\setlength{\tabcolsep}{4.5pt}
@@ -414,21 +386,13 @@ Qwen, evidence & 24.4 & 51.4 & -- & -- & -- & 29.9 & 60.1 & $+8.8$ \ci{+2.2}{+14
 \label{tab:extractors}
 \end{table*}
 
-\paragraph{Better Coverage Improves Detection, With a Verification Bottleneck.} Replacing VeriScore's extractor improves the caught share by 8.2--16.5 points in five of six tested alternative configurations (Table~\ref{tab:extractors}). The remaining improvement is 3.1 points, with an interval of $[-1.9, +7.1]$.
+Table~\ref{tab:extractors} compares the three extractors with each generator as verifier. Using Llama or Qwen as the extractor raises the share of caught errors by 8.2 to 16.5 points in five of the six tested configurations. The remaining gain is 3.1 points, with an interval that includes zero. For example, without evidence, Llama as both extractor and verifier catches 67.7\% of marked spans, compared with 51.1\% when it verifies claims from VeriScore's extractor.
 
-For example, using Llama as both extractor and verifier without evidence catches 67.7\% of marked spans, compared with 51.1\% when the same verifier receives VeriScore-extracted claims.
+Keeping more errors does not guarantee that the verifier will catch them. With Qwen in both roles and no evidence, extraction loses 14.3 points fewer errors, but the pipeline catches only 3.1 points more. The verifier accepts many of the claims that the extractor newly preserves.
 
-However, retaining an error does not guarantee detecting it. With Qwen as both extractor and verifier without evidence, the extraction loss falls by 14.3 points, but the caught share rises by only 3.1 points. Much of the recovered information is then accepted by the verifier.
+The choice of verifier also changes the reported claim precision. For claims from VeriScore's extractor, annotations label 75.1\% of Llama's claims and 66.4\% of Qwen's as true. Without evidence, Qwen labels 83.8\% and 81.8\% as true, above those reference rates by 8.7 and 15.5 points. VeriScore's verifier labels 67.5\% and 58.8\% as true, about 7.5 points below the annotation rates because it raises more false alarms.
 
-These results show why extraction and verification improvements should be assessed jointly. A stronger extractor creates opportunities for detection; the verifier determines how many of those opportunities become successful judgments.
-
-\paragraph{Claim Precision Can Be Distorted in Either Direction.} For VeriScore-extracted claims, annotation-derived precision is 75.1\% for Llama-origin claims and 66.4\% for Qwen-origin claims.
-
-Qwen without evidence reports 83.8\% and 81.8\%, respectively, exceeding those reference values by 8.7 and 15.5 points. VeriScore's verifier instead reports 67.5\% and 58.8\%, approximately 7.5 points below the reference values because of false alarms.
-
-Verification can also compress differences between generators. The annotation-derived gap of 8.7 points becomes 1.9 points under Qwen without evidence. Thus, a verifier can make generators with different annotation-derived factual precision appear more similar.
-
-These comparisons remain conditional on the extracted claim set. They measure disagreement between verifier judgments and annotation-derived claim labels, while omitted source errors constitute a separate coverage problem.
+The verifier can also make the two generators appear more similar. The annotation-based precision gap is 8.7 points, but Qwen without evidence reports a gap of only 1.9 points. These precision comparisons cover only extracted claims. They do not include errors that the extractor omitted.
 
 \section{Discussion and Limitations}
 \label{sec:discussion}
